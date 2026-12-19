@@ -1,0 +1,128 @@
+{
+  "pr": 201414,
+  "head": "b4be6b2eed39fb4cac81f4a768a3781f15c7bee2",
+  "base": "fc38db96e1a70 (shared fix/218446 tree: upstream/main merge a8fbc4de4de68, without this PR)",
+  "headRuntime": "dist rebuilt from head b4be6b2e via scripts/build-all.mts runtime",
+  "gatewayRig": "isolated shipped Gateway per leg (openclaw.mjs gateway run --port 28794/28796), OPENCLAW_STATE_DIR + OPENCLAW_CONFIG_PATH under an isolated temp dir, stub openai-completions provider on 28795/28797, OPENCLAW_SKIP_CHANNELS unset so channels.telegram.groups is kept in the startup source/runtime config",
+  "gateway": {
+    "afterWildcard": "{\"leg\":\"wildcard\",\"roomPolicy\":{\"toolsBySender\":{\"*\":{\"deny\":[\"read\"]}}},\"sessionCreate\":{\"key\":\"agent:main:telegram:group:ops\",\"sessionIdPresent\":true},\"chatSend\":{\"runId\":\"proof-201414-room-wildcard\",\"status\":\"started\"},\"historyAssistant\":[{\"role\":\"assistant\",\"model\":\"m\",\"parts\":[{\"type\":\"text\",\"text\":\"Here is probe.txt\"},{\"type\":\"attachment\",\"label\":\"probe.txt\"}]}],\"stagedOutbound\":[{\"file\":\"probe---372ec750-6a9b-41f5-b352-f5fd9f3b6944.txt\",\"size\":17}],\"sessionsListRow\":{\"key\":\"agent:main:telegram:group:ops\",\"sessionIdPresent\":true},\"gatewayLogAutoEnabled\":true,\"configuredRoomPolicy\":{\"toolsBySender\":{\"*\":{\"deny\":[\"read\"]}}}}",
+    "afterRoomToolsDeny": "{\"leg\":\"room-tools-deny\",\"roomPolicy\":{\"tools\":{\"deny\":[\"read\"]}},\"sessionCreate\":{\"key\":\"agent:main:telegram:group:ops\",\"sessionIdPresent\":true},\"chatSend\":{\"runId\":\"proof-201414-room-room-tools-deny\",\"status\":\"started\"},\"historyAssistant\":[{\"role\":\"assistant\",\"model\":\"m\",\"parts\":[{\"type\":\"text\",\"text\":\"Here is probe.txt\"},{\"type\":\"attachment_error\",\"label\":\"probe.txt\",\"code\":\"delivery-failed\"}]}],\"stagedOutbound\":[],\"sessionsListRow\":{\"key\":\"agent:main:telegram:group:ops\",\"sessionIdPresent\":true},\"gatewayLogAutoEnabled\":true,\"configuredRoomPolicy\":{\"tools\":{\"deny\":[\"read\"]}}}",
+    "beforeWildcard": "{\"leg\":\"wildcard\",\"roomPolicy\":{\"toolsBySender\":{\"*\":{\"deny\":[\"read\"]}}},\"sessionCreate\":{\"key\":\"agent:main:telegram:group:ops\",\"sessionIdPresent\":true},\"chatSend\":{\"runId\":\"proof-201414-room-wildcard\",\"status\":\"started\"},\"historyAssistant\":[{\"role\":\"assistant\",\"model\":\"m\",\"parts\":[{\"type\":\"text\",\"text\":\"Here is probe.txt\"},{\"type\":\"attachment_error\",\"label\":\"probe.txt\",\"code\":\"delivery-failed\"}]}],\"stagedOutbound\":[],\"sessionsListRow\":{\"key\":\"agent:main:telegram:group:ops\",\"sessionIdPresent\":true},\"gatewayLogAutoEnabled\":true,\"configuredRoomPolicy\":{\"toolsBySender\":{\"*\":{\"deny\":[\"read\"]}}}}",
+    "beforeRoomToolsDeny": "{\"leg\":\"room-tools-deny\",\"roomPolicy\":{\"tools\":{\"deny\":[\"read\"]}},\"sessionCreate\":{\"key\":\"agent:main:telegram:group:ops\",\"sessionIdPresent\":true},\"chatSend\":{\"runId\":\"proof-201414-room-room-tools-deny\",\"status\":\"started\"},\"historyAssistant\":[{\"role\":\"assistant\",\"model\":\"m\",\"parts\":[{\"type\":\"text\",\"text\":\"Here is probe.txt\"},{\"type\":\"attachment_error\",\"label\":\"probe.txt\",\"code\":\"delivery-failed\"}]}],\"stagedOutbound\":[],\"sessionsListRow\":{\"key\":\"agent:main:telegram:group:ops\",\"sessionIdPresent\":true},\"gatewayLogAutoEnabled\":true,\"configuredRoomPolicy\":{\"tools\":{\"deny\":[\"read\"]}}}"
+  },
+  "harness": {
+    "denied": {
+      "leg": "denied",
+      "head": "b4be6b2eed39fb4cac81f4a768a3781f15c7bee2",
+      "productionChain": [
+        "src/agents/harness/host-capability.ts#createAgentHarnessHostCapabilities",
+        "src/agents/harness/host-media.ts#bindHarnessMedia",
+        "src/agents/harness/reply-media.ts#bindHarnessReplyMedia",
+        "src/agents/harness/reply-media-runtime.ts#prepareHarnessReplyMedia",
+        "src/media/read-capability.ts#resolveAgentScopedOutboundMediaAccess"
+      ],
+      "attempt": {
+        "messageChannel": "webchat",
+        "senderIsOwner": true,
+        "requesterOrigin": {
+          "sessionKey": "agent:main:requestchat:group:ops",
+          "messageProvider": "requestchat",
+          "senderId": "owner-1"
+        },
+        "config": {
+          "tools": {
+            "allow": [
+              "read"
+            ],
+            "toolsBySender": {
+              "*": {
+                "deny": [
+                  "read"
+                ]
+              }
+            }
+          }
+        },
+        "workspaceFile": "notes.txt"
+      },
+      "request": {
+        "kind": "payload",
+        "payload": {
+          "text": "MEDIA:./notes.txt"
+        }
+      },
+      "result": {
+        "kind": "payload",
+        "payloadText": "⚠️ Remote file: notes.txt: Delivery failed. Try sending this file again.",
+        "mediaUrls": [],
+        "mediaUrl": null,
+        "assistantMediaFailures": [
+          {
+            "code": "delivery-failed"
+          }
+        ]
+      },
+      "readWorkspaceFileCalls": [],
+      "stagedFiles": []
+    },
+    "control": {
+      "leg": "control",
+      "head": "b4be6b2eed39fb4cac81f4a768a3781f15c7bee2",
+      "productionChain": [
+        "src/agents/harness/host-capability.ts#createAgentHarnessHostCapabilities",
+        "src/agents/harness/host-media.ts#bindHarnessMedia",
+        "src/agents/harness/reply-media.ts#bindHarnessReplyMedia",
+        "src/agents/harness/reply-media-runtime.ts#prepareHarnessReplyMedia",
+        "src/media/read-capability.ts#resolveAgentScopedOutboundMediaAccess"
+      ],
+      "attempt": {
+        "messageChannel": "webchat",
+        "senderIsOwner": true,
+        "requesterOrigin": {
+          "sessionKey": "agent:main:webchat:owner",
+          "messageProvider": "webchat",
+          "senderId": "owner-1"
+        },
+        "config": {
+          "tools": {
+            "allow": [
+              "read"
+            ],
+            "toolsBySender": {
+              "*": {
+                "deny": [
+                  "read"
+                ]
+              }
+            }
+          }
+        },
+        "workspaceFile": "notes.txt"
+      },
+      "request": {
+        "kind": "payload",
+        "payload": {
+          "text": "MEDIA:./notes.txt"
+        }
+      },
+      "result": {
+        "kind": "payload",
+        "payloadText": "",
+        "mediaUrls": [
+          "<state>/media\\outbound\\notes---46772d24-7c57-4ea7-9a47-97a4a3304a64.txt"
+        ],
+        "mediaUrl": "<state>/media\\outbound\\notes---46772d24-7c57-4ea7-9a47-97a4a3304a64.txt",
+        "assistantMediaFailures": []
+      },
+      "readWorkspaceFileCalls": [
+        {
+          "relativePath": "notes.txt",
+          "maxBytes": 5242880
+        }
+      ],
+      "stagedFiles": [
+        "media\\outbound\\notes---46772d24-7c57-4ea7-9a47-97a4a3304a64.txt"
+      ]
+    }
+  }
+}
