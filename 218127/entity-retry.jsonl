@@ -1,0 +1,2 @@
+{"method":"editMessageText","payload":{"chat_id":1234,"message_id":77,"text":"<b>Proof1221</b>","reply_markup":{"inline_keyboard":[[{"text":"Next","callback_data":"proof:next"}]]},"parse_mode":"HTML"},"status":400,"body":{"ok":false,"error_code":400,"description":"Bad Request: can't parse entities: unsupported start tag"}}
+{"method":"editMessageText","payload":{"chat_id":1234,"message_id":77,"text":"Proof1221","reply_markup":{"inline_keyboard":[[{"text":"Next","callback_data":"proof:next"}]]}},"status":200,"body":{"ok":true,"result":{"message_id":77,"date":0}}}
