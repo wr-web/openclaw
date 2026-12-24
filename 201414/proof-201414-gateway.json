@@ -1,0 +1,207 @@
+{
+  "provenance": {
+    "rig": "in-process startGatewayServer (shipped src/gateway/server.ts), isolated OPENCLAW_STATE_DIR/CONFIG_PATH, port 28794, scripted OpenAI Responses stub provider on 28795",
+    "workspace": "probe.txt (17 bytes: probe.txt content)",
+    "policy": {
+      "toolsBySender": {
+        "*": {
+          "deny": [
+            "read"
+          ]
+        }
+      }
+    }
+  },
+  "legs": {
+    "preserved-origin": {
+      "dispatchError": null,
+      "chatHistory": {
+        "sessionId": "c7ab0171-9225-4ec7-9b3a-ba333ce0883c",
+        "messageCount": 5,
+        "messages": [
+          {
+            "role": "user",
+            "blocks": []
+          },
+          {
+            "role": "assistant",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "Before"
+              },
+              {
+                "type": "attachment_error",
+                "attachment": {
+                  "code": "delivery-failed",
+                  "kind": "document",
+                  "label": "probe.txt",
+                  "mimeType": "text/plain"
+                }
+              }
+            ]
+          },
+          {
+            "role": "assistant",
+            "blocks": [
+              {
+                "type": "toolCall",
+                "name": "read"
+              }
+            ]
+          },
+          {
+            "role": "toolResult",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "read is outside the tools this run allows. Do not retry read."
+              }
+            ]
+          },
+          {
+            "role": "assistant",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "Done"
+              }
+            ]
+          }
+        ]
+      },
+      "stagedMedia": []
+    },
+    "narrowed-continuation": {
+      "dispatchError": null,
+      "chatHistory": {
+        "sessionId": "475b48ea-c51e-4337-a5ff-43f780f52469",
+        "messageCount": 5,
+        "messages": [
+          {
+            "role": "user",
+            "blocks": []
+          },
+          {
+            "role": "assistant",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "Before"
+              },
+              {
+                "type": "attachment_error",
+                "attachment": {
+                  "code": "delivery-failed",
+                  "kind": "document",
+                  "label": "probe.txt",
+                  "mimeType": "text/plain"
+                }
+              }
+            ]
+          },
+          {
+            "role": "assistant",
+            "blocks": [
+              {
+                "type": "toolCall",
+                "name": "read"
+              }
+            ]
+          },
+          {
+            "role": "toolResult",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "read is outside the tools this run allows. Do not retry read."
+              }
+            ]
+          },
+          {
+            "role": "assistant",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "Done"
+              }
+            ]
+          }
+        ]
+      },
+      "stagedMedia": []
+    },
+    "internal-owner": {
+      "dispatchError": null,
+      "chatHistory": {
+        "sessionId": "f30d1040-0873-4e4a-9922-f8ce1b5f7822",
+        "messageCount": 5,
+        "messages": [
+          {
+            "role": "user",
+            "blocks": []
+          },
+          {
+            "role": "assistant",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "Before"
+              },
+              {
+                "type": "attachment",
+                "attachment": {
+                  "kind": "document",
+                  "label": "probe.txt",
+                  "mimeType": "text/plain",
+                  "artifactId": "artifact_managed_media_ec00532c-2d99-485b-945c-63ded3430cfc",
+                  "url": "/api/chat/media/outgoing/agent%3Amain%3Aprobe-internal-owner/ec00532c-2d99-485b-945c-63ded3430cfc/full",
+                  "sizeBytes": 17
+                }
+              }
+            ]
+          },
+          {
+            "role": "assistant",
+            "blocks": [
+              {
+                "type": "toolCall",
+                "name": "read"
+              }
+            ]
+          },
+          {
+            "role": "toolResult",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "export const next = 1;\n"
+              }
+            ]
+          },
+          {
+            "role": "assistant",
+            "blocks": [
+              {
+                "type": "text",
+                "text": "Done"
+              }
+            ]
+          }
+        ]
+      },
+      "stagedMedia": [
+        {
+          "path": "<state>\\media\\outbound\\probe---a36bcf99-b45c-485b-8ccd-00e3bc324622.txt",
+          "size": 17,
+          "hasProbe": true
+        },
+        {
+          "path": "<state>\\media\\outgoing\\originals\\60984f19-5870-4773-a265-c1bb43256765.txt",
+          "size": 17,
+          "hasProbe": true
+        }
+      ]
+    }
+  }
+}
