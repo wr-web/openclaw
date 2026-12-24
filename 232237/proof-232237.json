@@ -1,0 +1,67 @@
+{
+  "before": {
+    "state": {
+      "needs_rebuild": 1,
+      "active_event_count": 2,
+      "active_message_count": 2,
+      "leaf_event_id": "c31a37f2-a088-4502-a65d-4dbd63d7e5e8",
+      "indexed_seq": 2
+    },
+    "history": {
+      "ok": true,
+      "leafId": "c0056849-ab6c-48e3-80da-841bf4b52922",
+      "messageCount": 1,
+      "messages": [
+        {
+          "role": "user",
+          "textStart": "retained prompt xxxxxxxxxxxxxxxxxxxxxxxx"
+        }
+      ]
+    },
+    "boundedHistory": {
+      "ok": false,
+      "error": "SessionTranscriptProjectionUnavailableError: Session transcript projection is rebuilding: revision-rewind"
+    },
+    "rejectedSearch": {
+      "hits": 0,
+      "indexing": false
+    },
+    "retainedSearch": {
+      "hits": 1,
+      "indexing": false
+    }
+  },
+  "after": {
+    "state": {
+      "needs_rebuild": 0,
+      "active_event_count": 1,
+      "active_message_count": 1,
+      "leaf_event_id": "070fe421-5a45-4679-a449-b30baa0d71b6",
+      "indexed_seq": 3
+    },
+    "history": {
+      "ok": true,
+      "leafId": "070fe421-5a45-4679-a449-b30baa0d71b6",
+      "messageCount": 1,
+      "messages": [
+        {
+          "role": "user",
+          "textStart": "retained prompt xxxxxxxxxxxxxxxxxxxxxxxx"
+        }
+      ]
+    },
+    "boundedHistory": {
+      "ok": true,
+      "eventCount": 1,
+      "leafEntryId": "070fe421-5a45-4679-a449-b30baa0d71b6"
+    },
+    "rejectedSearch": {
+      "hits": 0,
+      "indexing": false
+    },
+    "retainedSearch": {
+      "hits": 1,
+      "indexing": false
+    }
+  }
+}
