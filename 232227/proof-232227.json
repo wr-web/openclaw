@@ -1,0 +1,213 @@
+{
+  "provenance": {
+    "repository": "<repo> (base 53a4a0d, fixed d450c5c)",
+    "packageLayout": "source tree run as package install (.git hidden for the leg)",
+    "config": "user npmrc registry=http://127.0.0.1:28797/ via NPM_CONFIG_USERCONFIG",
+    "publicRegistryBlocked": "HTTP_PROXY/HTTPS_PROXY=http://127.0.0.1:9, NO_PROXY=127.0.0.1,localhost, NODE_USE_ENV_PROXY=1; PATH omits Node directory so npm must be found beside process.execPath",
+    "mirror": {
+      "latest": "9999.0.0",
+      "beta": "9999.1.0-beta.1"
+    }
+  },
+  "cliUpdateStatusJson": {
+    "fixedStable": {
+      "installKind": "package",
+      "root": "<home>\\wt-231834",
+      "registry": {
+        "latestVersion": "9999.0.0",
+        "tag": "latest"
+      },
+      "availability": {
+        "available": true,
+        "hasGitUpdate": false,
+        "hasRegistryUpdate": true,
+        "latestVersion": "9999.0.0",
+        "gitBehind": null
+      },
+      "channel": "stable"
+    },
+    "fixedBeta": {
+      "installKind": "package",
+      "root": "<home>\\wt-231834",
+      "registry": {
+        "latestVersion": "9999.1.0-beta.1",
+        "tag": "beta"
+      },
+      "availability": {
+        "available": true,
+        "hasGitUpdate": false,
+        "hasRegistryUpdate": true,
+        "latestVersion": "9999.1.0-beta.1",
+        "gitBehind": null
+      },
+      "channel": "beta"
+    },
+    "baseStable": {
+      "installKind": "package",
+      "root": "<home>\\wt-231834-base",
+      "registry": {
+        "latestVersion": null,
+        "tag": "latest",
+        "error": "TypeError: fetch failed"
+      },
+      "availability": {
+        "available": false,
+        "hasGitUpdate": false,
+        "hasRegistryUpdate": false,
+        "latestVersion": null,
+        "gitBehind": null
+      },
+      "channel": "stable"
+    }
+  },
+  "gatewayExplicitRefreshStable": {
+    "rpcStatus": 0,
+    "result": {
+      "sentinel": null,
+      "updateAvailable": {
+        "currentVersion": "2026.12.19",
+        "latestVersion": "9999.0.0",
+        "channel": "latest"
+      },
+      "effectiveChannel": "stable",
+      "schedule": {
+        "channel": "stable",
+        "autoEnabled": false,
+        "install": {
+          "kind": "package"
+        },
+        "target": {
+          "kind": "package",
+          "version": "9999.0.0"
+        }
+      }
+    }
+  },
+  "gatewayExplicitRefreshBeta": {
+    "rpcStatus": 0,
+    "result": {
+      "sentinel": null,
+      "updateAvailable": {
+        "currentVersion": "2026.12.19",
+        "latestVersion": "9999.1.0-beta.1",
+        "channel": "beta"
+      },
+      "effectiveChannel": "beta",
+      "schedule": {
+        "channel": "beta",
+        "autoEnabled": false,
+        "install": {
+          "kind": "package"
+        },
+        "target": {
+          "kind": "package",
+          "version": "9999.1.0-beta.1"
+        }
+      }
+    }
+  },
+  "gatewayBackgroundDiscoveryStable": {
+    "rpcStatus": 0,
+    "result": {
+      "sentinel": null,
+      "updateAvailable": {
+        "currentVersion": "2026.12.19",
+        "latestVersion": "9999.0.0",
+        "channel": "latest"
+      },
+      "effectiveChannel": "stable",
+      "schedule": {
+        "channel": "stable",
+        "autoEnabled": true,
+        "install": {
+          "kind": "package"
+        },
+        "target": {
+          "kind": "package",
+          "version": "9999.0.0"
+        }
+      }
+    },
+    "updateLog": [
+      "update available (latest): v9999.0.0 (current v2026.12.19). Run: openclaw update",
+      {
+        "version": "9999.0.0",
+        "tag": "latest",
+        "applyAfter": "2026-12-25T08:15:03.111Z"
+      }
+    ]
+  },
+  "gatewayHoldStop": {
+    "heldObserved": true,
+    "holdRequest": {
+      "n": 1,
+      "method": "GET",
+      "url": "/openclaw",
+      "accept": "application/json",
+      "startedAt": "2026-12-24T21:27:04.011Z",
+      "held": true,
+      "closedAt": null,
+      "closedAfterMs": null
+    },
+    "stopMs": 2784,
+    "childExit": {
+      "exitCode": 0
+    },
+    "registryAfterStop": {
+      "ok": true,
+      "hold": true,
+      "requestCount": 1,
+      "events": [
+        {
+          "n": 1,
+          "method": "GET",
+          "url": "/openclaw",
+          "accept": "application/json",
+          "startedAt": "2026-12-24T21:27:04.011Z",
+          "held": true,
+          "closedAt": "2026-12-24T21:27:04.159Z",
+          "closedAfterMs": 148
+        }
+      ]
+    },
+    "gatewayLogUpdateLines": [],
+    "filesMentioningMirrorVersion": []
+  },
+  "mirrorRequestTimeline": [
+    "2026-12-24T21:19:58.049Z REGISTRY ready on 28797 latest=9999.0.0 beta=9999.1.0-beta.1",
+    "2026-12-24T21:20:14.689Z REQ #1 GET /openclaw accept=application/json",
+    "2026-12-24T21:20:14.690Z RESP #1 200 openclaw latest=9999.0.0 beta=9999.1.0-beta.1",
+    "2026-12-24T21:20:14.690Z REQ #2 GET /openclaw accept=application/json",
+    "2026-12-24T21:20:14.690Z RESP #2 200 openclaw latest=9999.0.0 beta=9999.1.0-beta.1",
+    "2026-12-24T21:20:31.972Z CONTROL hold=false",
+    "2026-12-24T21:21:57.307Z REQ #1 GET /openclaw accept=application/json",
+    "2026-12-24T21:21:57.308Z RESP #1 200 openclaw latest=9999.0.0 beta=9999.1.0-beta.1",
+    "2026-12-24T21:22:43.960Z CONTROL hold=false",
+    "2026-12-24T21:23:45.985Z REQ #1 GET /openclaw accept=application/json",
+    "2026-12-24T21:23:45.985Z RESP #1 200 openclaw latest=9999.0.0 beta=9999.1.0-beta.1",
+    "2026-12-24T21:23:45.987Z REQ #2 GET /openclaw accept=application/json",
+    "2026-12-24T21:23:45.988Z RESP #2 200 openclaw latest=9999.0.0 beta=9999.1.0-beta.1",
+    "2026-12-24T21:23:52.677Z REQ #3 GET /openclaw accept=application/json",
+    "2026-12-24T21:23:52.677Z RESP #3 200 openclaw latest=9999.0.0 beta=9999.1.0-beta.1",
+    "2026-12-24T21:23:52.679Z REQ #4 GET /openclaw accept=application/json",
+    "2026-12-24T21:23:52.680Z RESP #4 200 openclaw latest=9999.0.0 beta=9999.1.0-beta.1",
+    "2026-12-24T21:24:19.543Z CONTROL hold=false",
+    "2026-12-24T21:25:22.250Z REQ #1 GET /openclaw accept=application/json",
+    "2026-12-24T21:25:22.251Z RESP #1 200 openclaw latest=9999.0.0 beta=9999.1.0-beta.1",
+    "2026-12-24T21:25:57.148Z CONTROL hold=true",
+    "2026-12-24T21:27:04.011Z REQ #1 GET /openclaw accept=application/json",
+    "2026-12-24T21:27:04.012Z HOLD #1 holding /openclaw",
+    "2026-12-24T21:27:04.159Z HOLD-END #1 response-close after=148ms"
+  ],
+  "tests": {
+    "command": "node scripts/run-vitest.mjs run src/infra/update-check.test.ts src/infra/update-check-status.test.ts src/infra/update-startup-refresh.test.ts src/gateway/server-methods/update-status-schedule.test.ts src/cli/update-cli/status.deadline.test.ts src/update/target-package.test.ts",
+    "shards": [
+      "target-package 12/12",
+      "gateway update-status-schedule 35/35",
+      "infra 81/81 (update-check, update-check-status, update-startup-refresh)",
+      "cli status.deadline 8/8"
+    ],
+    "total": "136 passed, 4 shards, exit 0",
+    "note": "TAR_OPTIONS=--force-local for pre-existing Windows GNU tar path handling in target-package"
+  }
+}
