@@ -161,5 +161,30 @@
       "oxlint": "0 warnings, 0 errors",
       "oxfmt": "clean"
     }
+  },
+  "followUpHead": "24f0d23ca727",
+  "nodeChoice": {
+    "gatewayNode": "C:/Users/user/proof-231834d/gw-node/node.exe",
+    "stockLauncherNode": "C:/Users/user/proof-231834d/stock-npm/node.exe",
+    "beforeDiscovery": {
+      "probeNode": "<home>\\proof-231834d\\gw-node\\node.exe",
+      "viewNode": "<home>\\proof-231834d\\gw-node\\node.exe"
+    },
+    "afterDiscovery": {
+      "probeNode": "<home>\\proof-231834d\\stock-npm\\node.exe",
+      "viewNode": "<home>\\proof-231834d\\stock-npm\\node.exe"
+    },
+    "staging": {
+      "probeNodes": [
+        "<home>\\proof-231834d\\stock-npm\\node.exe"
+      ],
+      "cliNodes": [
+        "<home>\\proof-231834d\\stock-npm\\node.exe"
+      ]
+    },
+    "beforeDiscoveryVersion": "9999.0.0",
+    "afterDiscoveryVersion": "9999.0.0",
+    "stagingOk": true,
+    "stagingVersion": "9999.0.0"
   }
 }
