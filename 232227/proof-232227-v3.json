@@ -1,0 +1,129 @@
+{
+  "head": "41298edf6cb8c24f46f0f5237941ab6658be4018",
+  "pr": 232227,
+  "package": "openclaw-2026.12.19.tgz (npm pack --ignore-scripts from built runtime at head 41298edf); extracted to app/node_modules/openclaw, dependencies linked from build tree node_modules",
+  "selection": {
+    "beforeHead": "e11c4fb94302a33af59bf26c18aa975246e52463",
+    "scenarios": {
+      "A-npm.cmd-prefix-launcher": {
+        "beforeDiscovery": {
+          "latestVersion": "9999.0.0",
+          "viewCli": "npm-cli:ADJACENT",
+          "events": [
+            "npm-cli:ADJACENT:root -g",
+            "npm-cli:ADJACENT:prefix -g",
+            "npm-cli:ADJACENT:view openclaw@latest"
+          ],
+          "mirrorRequests": 1
+        },
+        "afterDiscovery": {
+          "latestVersion": "9999.0.0",
+          "viewCli": "npm-cli:PREFIX",
+          "events": [
+            "npm-cli:ADJACENT:root -g",
+            "npm-cli:ADJACENT:prefix -g",
+            "npm-cli:PREFIX:view openclaw@latest"
+          ],
+          "mirrorRequests": 1
+        },
+        "staging": {
+          "ok": true,
+          "version": "9999.0.0",
+          "npmCommand": "C:\\Users\\user\\proof-231834d\\node-cmd\\npm.cmd",
+          "packCli": "npm-cli:PREFIX",
+          "events": [
+            "npm-cli:PREFIX:pack openclaw@9999.0.0",
+            "npm-cli:PREFIX:--version",
+            "npm-cli:PREFIX:install --global=false"
+          ],
+          "mirrorRequests": 3
+        }
+      },
+      "B-separate-npm.exe-on-PATH": {
+        "beforeDiscovery": {
+          "latestVersion": "9999.0.0",
+          "viewCli": "npm-cli:BUNDLED",
+          "events": [
+            "npm-cli:BUNDLED:root -g",
+            "npm-cli:BUNDLED:prefix -g",
+            "npm-cli:BUNDLED:view openclaw@latest"
+          ],
+          "mirrorRequests": 1
+        },
+        "afterDiscovery": {
+          "latestVersion": "9999.0.0",
+          "viewCli": "npm-exe + npm-cli:SELECTED",
+          "events": [
+            "npm-cli:BUNDLED:root -g",
+            "npm-cli:BUNDLED:prefix -g",
+            "npm-exe:view openclaw@latest",
+            "npm-cli:SELECTED:view openclaw@latest"
+          ],
+          "mirrorRequests": 1
+        },
+        "staging": {
+          "ok": true,
+          "version": "9999.0.0",
+          "npmCommand": "C:\\Users\\user\\proof-231834d\\selected-npm\\npm.exe",
+          "packCli": "npm-exe + npm-cli:SELECTED",
+          "events": [
+            "npm-exe:pack openclaw@9999.0.0",
+            "npm-cli:SELECTED:pack openclaw@9999.0.0",
+            "npm-exe:--version",
+            "npm-cli:SELECTED:--version",
+            "npm-exe:install --global=false",
+            "npm-cli:SELECTED:install --global=false"
+          ],
+          "mirrorRequests": 3
+        }
+      }
+    }
+  },
+  "heldPrefixProbe": {
+    "probePid": 63400,
+    "probeAlive": true,
+    "refreshRunning": true,
+    "rpcWhileHeld": {
+      "method": "logs.tail",
+      "status": 0,
+      "elapsedMs": 1441,
+      "probeAliveAfter": true,
+      "refreshStillRunning": true
+    },
+    "shutdown": {
+      "gatewayExitCode": 0,
+      "stopMs": 2156,
+      "probeGoneAfterStopMs": 2421,
+      "refreshExitCode": 1,
+      "refreshError": "{\n  \"ok\": false,\n  \"error\": {\n    \"type\": \"gateway_request_error\",\n    \"code\": \"UNAVAILABLE\",\n    \"message\": \"Could not check the latest update. Try again.\",\n    \"retryable\": false\n  }\n}\n",
+      "registryRequests": 0,
+      "stateFilesMentioningMirrorVersion": [],
+      "logUpdateLines": []
+    }
+  },
+  "operatorReadLogView": {
+    "forbidden": {
+      "rpcMethod": "logs.tail",
+      "rpcStatus": 0,
+      "logViewShowsError": [
+        "Error: npm latest update check failed: registry rejected the request (E403)"
+      ],
+      "safeCauseIntact": true,
+      "privateRegistryDetailsAbsent": true,
+      "localPathAbsentFromFailureLine": true,
+      "registryRequest": "/<tenant>/<path>/openclaw"
+    },
+    "launch": {
+      "rpcMethod": "logs.tail",
+      "rpcStatus": 0,
+      "logViewShowsError": [
+        "Error: npm latest update check failed: npm launch failed (UNKNOWN)"
+      ],
+      "safeCauseIntact": true,
+      "privateRegistryDetailsAbsent": true,
+      "localPathAbsentFromFailureLine": true,
+      "registryRequest": null
+    }
+  },
+  "tests": {}
+}
