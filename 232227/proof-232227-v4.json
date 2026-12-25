@@ -1,0 +1,680 @@
+{
+  "schema": "openclaw.proof/232227/v4",
+  "date": "2026-12-26",
+  "testedHeads": {
+    "head": "79c6ed64161b3453ce086072e02c77fc914dd01a",
+    "followUpProduction": "fcfb161423718ae528e004ca60d16f2a29c7cf15",
+    "followUpTestOnlyDiff": "diff(fcfb,79c6ed) only src/cli/update-dry-run-state.process.test.ts; installed tarball excludes test files",
+    "previous": "f9ec5b30f3cc54bbdd15d73fc7e361643ef27999",
+    "beforeFixes": "c5227739e3d69f0e2d6ea03c58a84ac1016fc80c"
+  },
+  "redaction": "Local account paths, hostname, and linux home are replaced with <home>/<host>. Credentials were never recorded.",
+  "followUpHead": {
+    "launcherRegistrySettings": {
+      "before": {
+        "head": "f9ec5b30f3cc",
+        "status": 0,
+        "latestVersion": null,
+        "inspectionErrors": [
+          {
+            "section": "installation",
+            "message": "Update status timed out after 30 seconds"
+          },
+          {
+            "section": "package releases",
+            "message": "Update status timed out after 30 seconds"
+          },
+          {
+            "section": "resident release",
+            "message": "Update status timed out after 30 seconds"
+          }
+        ],
+        "registryRequests": 0,
+        "trace": [
+          {
+            "npm": "LAUNCHER",
+            "execPath": "<home>\\proof-231834e\\launcher\\node.exe",
+            "argv0": [
+              "root",
+              "-g"
+            ]
+          },
+          {
+            "npm": "LAUNCHER",
+            "execPath": "<home>\\proof-231834e\\gw-node\\node.exe",
+            "argv0": [
+              "prefix",
+              "-g"
+            ]
+          },
+          {
+            "npm": "LAUNCHER",
+            "execPath": "<home>\\proof-231834e\\launcher\\node.exe",
+            "argv0": [
+              "view",
+              "openclaw@latest"
+            ]
+          }
+        ]
+      },
+      "after": {
+        "head": "fcfb16142371",
+        "status": 0,
+        "latestVersion": "9999.0.0",
+        "registryRequests": 1,
+        "trace": [
+          {
+            "npm": "LAUNCHER",
+            "execPath": "<home>\\proof-231834e\\launcher\\node.exe",
+            "argv0": [
+              "root",
+              "-g"
+            ]
+          },
+          {
+            "npm": "LAUNCHER",
+            "execPath": "<home>\\proof-231834e\\gw-node\\node.exe",
+            "argv0": [
+              "prefix",
+              "-g"
+            ]
+          },
+          {
+            "npm": "LAUNCHER",
+            "execPath": "<home>\\proof-231834e\\launcher\\node.exe",
+            "argv0": [
+              "view",
+              "openclaw@latest"
+            ]
+          }
+        ]
+      },
+      "staging": {
+        "ok": true,
+        "version": "9999.0.0",
+        "nodeNpm": {
+          "command": "<home>\\proof-231834e\\launcher\\npm.cmd",
+          "node": "<home>/proof-231834e/gw-node/node.exe"
+        },
+        "registryRequests": 3,
+        "trace": [
+          {
+            "npm": "LAUNCHER",
+            "execPath": "<home>\\proof-231834e\\launcher\\node.exe",
+            "argv0": [
+              "pack",
+              "openclaw@9999.0.0"
+            ]
+          },
+          {
+            "npm": "LAUNCHER",
+            "execPath": "<home>\\proof-231834e\\launcher\\node.exe",
+            "argv0": [
+              "--version"
+            ]
+          },
+          {
+            "npm": "LAUNCHER",
+            "execPath": "<home>\\proof-231834e\\launcher\\node.exe",
+            "argv0": [
+              "install",
+              "--global=false"
+            ]
+          }
+        ]
+      }
+    },
+    "isolatedNpmArtifacts": {
+      "before": {
+        "status": 0,
+        "elapsedMs": 7978,
+        "registryError": "TimeoutError: request timed out",
+        "heldRequests": 3,
+        "heldEvents": [
+          {
+            "method": "GET",
+            "url": "/npm"
+          },
+          {
+            "method": "GET",
+            "url": "/openclaw"
+          },
+          {
+            "method": "GET",
+            "url": "/npm"
+          }
+        ],
+        "added": [
+          "d appdata/npm-cache",
+          "d appdata/npm-cache/_logs",
+          "f appdata/npm-cache/_logs/2026-12-25T17_13_40_666Z-debug-0.log 919",
+          "f appdata/npm-cache/_logs/2026-12-25T17_13_40_839Z-debug-0.log 921",
+          "f appdata/npm-cache/_logs/2026-12-25T17_13_40_966Z-debug-0.log 1065",
+          "f appdata/npm-cache/_update-notifier-last-checked 0"
+        ],
+        "removed": []
+      },
+      "after": {
+        "status": 0,
+        "elapsedMs": 7691,
+        "registryError": "TimeoutError: request timed out",
+        "heldRequests": 1,
+        "heldEvents": [
+          {
+            "method": "GET",
+            "url": "/openclaw"
+          }
+        ],
+        "added": [],
+        "removed": []
+      }
+    },
+    "cliProcessTimeoutTest": {
+      "passed": true,
+      "outputTail": [
+        "\u001b[2m   Start at \u001b[22m 01:25:40",
+        "\u001b[2m   Duration \u001b[22m 58.17s\u001b[2m (tests 42%, transform 33%, import 19%, setup 7%)\u001b[22m",
+        "",
+        "[vitest] retained temporary namespace <home>\\AppData\\Local\\Temp\\oc-vt-T1DSiO; descendant completion is unverified on this non-group launch. Stop the remaining writers before removing this exact directory.",
+        "[vitest-workers] verifying completed generation before cleanup",
+        "[vitest-workers] retained completed compiler outputs for reuse",
+        "[test] passed 1 Vitest shard in 68.90s",
+        "CLI_TEST_EXIT=0"
+      ]
+    },
+    "automatedChecks": {
+      "updateCheckTests": "47/47 passed",
+      "targetPackageTests": "13/13 passed",
+      "tsgoCore": "exit 0",
+      "oxlint": "0 warnings/0 errors",
+      "oxfmt": "clean"
+    }
+  },
+  "previousHeadInstalledProof": {
+    "generatedShimNormal": {
+      "discoveryBefore": {
+        "status": 0,
+        "elapsedMs": 24444,
+        "latestVersion": "9999.0.0",
+        "registryRequests": 1,
+        "trace": [
+          {
+            "npm": "GEN_SHIM",
+            "execPath": "<home>\\proof-231834e\\gen-shim\\node.exe",
+            "argv0": [
+              "root",
+              "-g"
+            ]
+          },
+          {
+            "npm": "GEN_SHIM",
+            "execPath": "<home>\\proof-231834e\\gw-node\\node.exe",
+            "argv0": [
+              "prefix",
+              "-g"
+            ]
+          },
+          {
+            "npm": "GEN_SHIM",
+            "execPath": "<home>\\proof-231834e\\gen-shim\\node.exe",
+            "argv0": [
+              "view",
+              "openclaw@latest"
+            ]
+          }
+        ]
+      },
+      "discoveryAfter": {
+        "status": 0,
+        "elapsedMs": 13382,
+        "latestVersion": "9999.0.0",
+        "registryRequests": 1,
+        "trace": [
+          {
+            "npm": "GEN_SHIM",
+            "execPath": "<home>\\proof-231834e\\gen-shim\\node.exe",
+            "argv0": [
+              "root",
+              "-g"
+            ]
+          },
+          {
+            "npm": "GEN_SHIM",
+            "execPath": "<home>\\proof-231834e\\gw-node\\node.exe",
+            "argv0": [
+              "prefix",
+              "-g"
+            ]
+          },
+          {
+            "npm": "GEN_SHIM",
+            "execPath": "<home>\\proof-231834e\\gen-shim\\node.exe",
+            "argv0": [
+              "view",
+              "openclaw@latest"
+            ]
+          }
+        ]
+      },
+      "staging": {
+        "ok": true,
+        "version": "9999.0.0",
+        "nodeNpm": {
+          "command": "<home>\\proof-231834e\\gen-shim\\npm.cmd",
+          "node": "<home>/proof-231834e/gw-node/node.exe"
+        },
+        "registryRequests": 3,
+        "trace": [
+          {
+            "npm": "GEN_SHIM",
+            "execPath": "<home>\\proof-231834e\\gen-shim\\node.exe",
+            "argv0": [
+              "pack",
+              "openclaw@9999.0.0"
+            ]
+          },
+          {
+            "npm": "GEN_SHIM",
+            "execPath": "<home>\\proof-231834e\\gen-shim\\node.exe",
+            "argv0": [
+              "--version"
+            ]
+          },
+          {
+            "npm": "GEN_SHIM",
+            "execPath": "<home>\\proof-231834e\\gen-shim\\node.exe",
+            "argv0": [
+              "install",
+              "--global=false"
+            ]
+          }
+        ]
+      }
+    },
+    "generatedShimAmpersand": {
+      "discoveryBefore": {
+        "status": 0,
+        "elapsedMs": 5101,
+        "latestVersion": null,
+        "registryError": "Error: Unsafe Windows cmd.exe argument detected: \"<home>\\\\proof-231834e\\\\R&D\\\\gen-shim\\\\npm.cmd\". Pass an explicit shell-wrapper argv at the call site instead.",
+        "registryRequests": 0,
+        "trace": []
+      },
+      "discoveryAfter": {
+        "status": 0,
+        "elapsedMs": 7542,
+        "latestVersion": "9999.0.0",
+        "registryRequests": 1,
+        "trace": [
+          {
+            "npm": "GEN_SHIM_AMP",
+            "execPath": "<home>\\proof-231834e\\R&D\\gen-shim\\node.exe",
+            "argv0": [
+              "view",
+              "openclaw@latest"
+            ]
+          }
+        ]
+      },
+      "gatewayRefreshBefore": {
+        "rpcStatus": 1,
+        "rpcError": {
+          "type": "gateway_request_error",
+          "code": "UNAVAILABLE",
+          "message": "Could not check the latest update. Try again.",
+          "retryable": false
+        },
+        "registryRequests": 0,
+        "trace": []
+      },
+      "gatewayRefreshAfter": {
+        "rpcStatus": 0,
+        "updateAvailable": {
+          "currentVersion": "2026.12.19",
+          "latestVersion": "9999.0.0",
+          "channel": "latest"
+        },
+        "scheduleTarget": {
+          "kind": "package",
+          "version": "9999.0.0"
+        },
+        "registryRequests": 1,
+        "trace": [
+          {
+            "npm": "GEN_SHIM_AMP",
+            "execPath": "<home>\\proof-231834e\\R&D\\gen-shim\\node.exe",
+            "argv0": [
+              "view",
+              "openclaw@latest"
+            ]
+          }
+        ]
+      }
+    },
+    "slowStockPrefixProbe": {
+      "discoveryBefore": {
+        "status": 0,
+        "elapsedMs": 20394,
+        "latestVersion": "9999.0.0",
+        "registryRequests": 1,
+        "trace": [
+          {
+            "npm": "PREFIX",
+            "execPath": "<home>\\proof-231834e\\stock-slow\\node.exe",
+            "argv0": [
+              "root",
+              "-g"
+            ]
+          },
+          {
+            "npm": "ADJACENT",
+            "execPath": "<home>\\proof-231834e\\gw-node\\node.exe",
+            "argv0": [
+              "prefix",
+              "-g"
+            ]
+          },
+          {
+            "npm": "ADJACENT",
+            "execPath": "<home>\\proof-231834e\\stock-slow\\node.exe",
+            "argv0": [
+              "view",
+              "openclaw@latest"
+            ]
+          }
+        ]
+      },
+      "discoveryAfter": {
+        "status": 0,
+        "elapsedMs": 17317,
+        "latestVersion": "9999.0.0",
+        "registryRequests": 1,
+        "trace": [
+          {
+            "npm": "PREFIX",
+            "execPath": "<home>\\proof-231834e\\stock-slow\\node.exe",
+            "argv0": [
+              "root",
+              "-g"
+            ]
+          },
+          {
+            "npm": "ADJACENT",
+            "execPath": "<home>\\proof-231834e\\gw-node\\node.exe",
+            "argv0": [
+              "prefix",
+              "-g"
+            ]
+          },
+          {
+            "npm": "PREFIX",
+            "execPath": "<home>\\proof-231834e\\stock-slow\\node.exe",
+            "argv0": [
+              "view",
+              "openclaw@latest"
+            ]
+          }
+        ]
+      },
+      "staging": {
+        "ok": true,
+        "version": "9999.0.0",
+        "nodeNpm": {
+          "command": "<home>\\proof-231834e\\stock-slow\\npm.cmd",
+          "node": "<home>/proof-231834e/gw-node/node.exe"
+        },
+        "registryRequests": 3,
+        "trace": [
+          {
+            "npm": "PREFIX",
+            "execPath": "<home>\\proof-231834e\\stock-slow\\node.exe",
+            "argv0": [
+              "pack",
+              "openclaw@9999.0.0"
+            ]
+          },
+          {
+            "npm": "PREFIX",
+            "execPath": "<home>\\proof-231834e\\stock-slow\\node.exe",
+            "argv0": [
+              "--version"
+            ]
+          },
+          {
+            "npm": "PREFIX",
+            "execPath": "<home>\\proof-231834e\\stock-slow\\node.exe",
+            "argv0": [
+              "install",
+              "--global=false"
+            ]
+          }
+        ]
+      },
+      "ampersandBefore": {
+        "status": 0,
+        "elapsedMs": 10552,
+        "latestVersion": "9999.0.0",
+        "registryRequests": 1,
+        "trace": [
+          {
+            "npm": "ADJACENT_AMP",
+            "execPath": "<home>\\proof-231834e\\R&D\\stock-slow\\node.exe",
+            "argv0": [
+              "view",
+              "openclaw@latest"
+            ]
+          }
+        ]
+      },
+      "ampersandAfter": {
+        "status": 0,
+        "elapsedMs": 15047,
+        "latestVersion": "9999.0.0",
+        "registryRequests": 1,
+        "trace": [
+          {
+            "npm": "PREFIX_AMP",
+            "execPath": "<home>\\proof-231834e\\R&D\\stock-slow\\node.exe",
+            "argv0": [
+              "view",
+              "openclaw@latest"
+            ]
+          }
+        ]
+      }
+    },
+    "scheduledSubprocessTimeoutLogsTail": {
+      "beforeApp": "41298edf6cb8 (before termination mapping)",
+      "before": {
+        "ready": true,
+        "waitMs": 306552,
+        "logsTailRpcStatus": 0,
+        "failureLines": [
+          "Error: npm latest update check failed: registry lookup failed"
+        ],
+        "safeTimeoutReason": false
+      },
+      "after": {
+        "app": "fcfb16142371",
+        "ready": true,
+        "waitMs": 307488,
+        "logsTailRpcStatus": 0,
+        "failureLines": [
+          "Error: npm latest update check failed: TimeoutError: request timed out"
+        ],
+        "safeTimeoutReason": true
+      }
+    },
+    "dockerUpdateRestartAuth": {
+      "lane": "update-restart-auth",
+      "status": 0,
+      "elapsedSeconds": 1527,
+      "baseline": "openclaw@2026.12.20",
+      "candidate": "openclaw@2026.12.19 tarball from f9ec5b30f3cc/f28b129b2ec4 tree",
+      "updateRestartMode": "auto-auth",
+      "passLine": "Upgrade survivor Docker E2E passed baseline=openclaw@2026.12.20 scenario=base candidate=2026.12.19 updateRestartMode=auto-auth idempotence=n/as startup=73s updateRestart=199s healthz=1s readyz=1s status=4s.",
+      "phases": [
+        "==> upgrade-survivor:install-baseline passed 112s (total 112s)",
+        "==> upgrade-survivor:update-candidate",
+        "==> upgrade-survivor:package-update-command wrapper-exit=0 elapsed=288s",
+        "==> upgrade-survivor:update-candidate passed 394s (total 591s)",
+        "==> upgrade-survivor:package-update-command wrapper-exit=0 elapsed=198s",
+        "==> upgrade-survivor:recovery-update-restart passed 208s (total 1250s)",
+        "==> upgrade-survivor:await-recovery-plugin-maintenance passed 239s (total 1489s)",
+        "==> upgrade-survivor:assert-restart-serving-turn passed 8s (total 1497s)",
+        "==> upgrade-survivor:gateway-probes passed 1s (total 1503s)",
+        "==> upgrade-survivor:gateway-status passed 4s (total 1507s)"
+      ]
+    },
+    "linuxSystemd": {
+      "summary": [
+        "install_status=0",
+        "service_install_status=0",
+        "unit_user=openclaw-gateway-proof231834e.service",
+        "unit_system=none",
+        "fragment=<home>/.config/systemd/user/openclaw-gateway-proof231834e.service",
+        "ready=1",
+        "update_log_lines=2",
+        "update_status_rc=0",
+        "uninstall_status=1",
+        "done"
+      ],
+      "unitFragment": "<home>/.config/systemd/user/openclaw-gateway-proof231834e.service",
+      "unitFile": "[Unit]\nDescription=OpenClaw Gateway (profile: proof231834e)\nAfter=network-online.target\nWants=network-online.target\nStartLimitBurst=10\nStartLimitIntervalSec=300\n\n[Service]\nExecStart=/usr/bin/node --max-old-space-size=8192 <home>/proof-systemd/app/node_modules/openclaw/dist/index.js gateway --port 28791\nRestart=always\nRestartSec=5\nRestartPreventExitStatus=78\nTimeoutStopSec=330\nTimeoutStartSec=30\nSuccessExitStatus=0 143\nOOMPolicy=continue\nKillMode=mixed\nDelegate=yes\nDelegateSubgroup=gateway\nEnvironment=OPENCLAW_SERVICE_MANAGED_ENV_KEYS=NODE_USE_ENV_PROXY,OPENCLAW_DISABLE_BONJOUR,OPENCLAW_SKIP_CANVAS_HOST,OPENCLAW_SKIP_CHANNELS,OPENCLAW_SKIP_CRON\nEnvironment=HOME=/root\nEnvironment=OPENCLAW_STATE_DIR=<home>/.openclaw-proof231834e\nEnvironment=OPENCLAW_CONFIG_PATH=<home>/.openclaw-proof231834e/openclaw.json\nEnvironment=PATH=/usr/bin:/usr/local/bin:/bin:<home>/.local/bin:<home>/.npm-global/bin:<home>/bin:<home>/.nix-profile/bin:<home>/.local/share/pnpm\nEnvironment=NODE_OPTIONS=\nEnvironment=OPENCLAW_PROFILE=proof231834e\nEnvironment=OPENCLAW_GATEWAY_PORT=28791\nEnvironment=OPENCLAW_SYSTEMD_UNIT=openclaw-gateway-proof231834e.service\nEnvironment=\"OPENCLAW_WINDOWS_TASK_NAME=OpenClaw Gateway (proof231834e)\"\nEnvironment=OPENCLAW_WINDOWS_TASK_HIDDEN_LAUNCHER=1\nEnvironment=OPENCLAW_SERVICE_MARKER=openclaw\nEnvironment=OPENCLAW_SERVICE_KIND=gateway\nEnvironment=MALLOC_ARENA_MAX=2\n\n[Install]\nWantedBy=default.target\n",
+      "properties": "Restart=always\nRestartPreventExitStatus=78\nMainPID=660\nExecStart={ path=/usr/bin/node ; argv[]=/usr/bin/node --max-old-space-size=8192 <home>/proof-systemd/app/node_modules/openclaw/dist/index.js gateway --port 28791 ; ignore_errors=no ; start_time=[Sat 2026-12-26 00:17:57 CST] ; stop_time=[n/a] ; pid=660 ; code=(null) ; status=0/0 }\nWorkingDirectory=!/root\nUser=\nId=openclaw-gateway-proof231834e.service\nActiveState=active\nSubState=running\n",
+      "updateLogLines": [
+        "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":\"update available (latest): v9999.0.0 (current v2026.12.19). Run: openclaw --profile proof231834e update\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"24.22.2\",\"hostname\":\"<host>\",\"date\":\"2026-12-25T16:18:14.233Z\",\"logLevelId\":3,\"logLevelName\":\"INFO\",\"name\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"parentNames\":[\"openclaw\"]},\"time\":\"2026-12-26T00:18:14.233+08:00\",\"hostname\":\"<host>\",\"message\":\"update available (latest): v9999.0.0 (current v2026.12.19). Run: openclaw --profile proof231834e update\"}",
+        "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":{\"version\":\"9999.0.0\",\"tag\":\"latest\",\"applyAfter\":\"2026-12-26T06:34:25.002Z\"},\"2\":\"auto-update deferred (stable rollout window active)\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"24.22.2\",\"hostname\":\"<host>\",\"date\":\"2026-12-25T16:18:14.234Z\",\"logLevelId\":3,\"logLevelName\":\"INFO\",\"name\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"parentNames\":[\"openclaw\"]},\"time\":\"2026-12-26T00:18:14.234+08:00\",\"hostname\":\"<host>\",\"message\":\"auto-update deferred (stable rollout window active)\"}"
+      ],
+      "updateStatus": {
+        "sentinel": null,
+        "updateAvailable": {
+          "currentVersion": "2026.12.19",
+          "latestVersion": "9999.0.0",
+          "channel": "latest"
+        },
+        "effectiveChannel": "stable",
+        "schedule": {
+          "channel": "stable",
+          "autoEnabled": true,
+          "install": {
+            "kind": "package"
+          },
+          "target": {
+            "kind": "package",
+            "version": "9999.0.0"
+          }
+        }
+      },
+      "registryRequests": 1
+    },
+    "windowsScheduledTask": {
+      "installStatus": 0,
+      "installResult": {
+        "action": "install",
+        "ok": true,
+        "result": "installed",
+        "message": "Gateway service installed. Runtime readiness has not been checked; startup may still be in progress. Run openclaw --profile proof231834e gateway start to wait until it is ready.",
+        "service": {
+          "label": "Scheduled Task",
+          "loaded": true,
+          "loadedText": "registered",
+          "notLoadedText": "missing"
+        }
+      },
+      "scriptPath": "<home>\\.openclaw-proof231834e\\gateway.cmd",
+      "taskScript": "@echo off\r\nrem OpenClaw Gateway (profile: proof231834e)\r\nset \"OPENCLAW_SERVICE_MANAGED_ENV_KEYS=NODE_USE_ENV_PROXY,OPENCLAW_DISABLE_BONJOUR,OPENCLAW_SKIP_CANVAS_HOST,OPENCLAW_SKIP_CHANNELS,OPENCLAW_SKIP_CRON\"\r\nset \"HOME=<home>\"\r\nset \"TMPDIR=<home>\\AppData\\Local\\Temp\"\r\nset \"OPENCLAW_STATE_DIR=<home>\\.openclaw-proof231834e\"\r\nset \"OPENCLAW_CONFIG_PATH=<home>/.openclaw-proof231834e/openclaw.json\"\r\nset \"NODE_OPTIONS=\"\r\nset \"OPENCLAW_PROFILE=proof231834e\"\r\nset \"OPENCLAW_GATEWAY_PORT=28791\"\r\nset \"OPENCLAW_SYSTEMD_UNIT=openclaw-gateway-proof231834e.service\"\r\nset \"OPENCLAW_WINDOWS_TASK_NAME=OpenClaw Gateway (proof231834e)\"\r\nset \"OPENCLAW_SERVICE_MARKER=openclaw\"\r\nset \"OPENCLAW_SERVICE_KIND=gateway\"\r\nif not defined OPENCLAW_WINDOWS_TASK_HIDDEN_LAUNCHER set \"OPENCLAW_WINDOWS_TASK_HIDDEN_LAUNCHER=cmd\"\r\n<home>\\proof-231834e\\task-node\\node.exe --max-old-space-size=12001 <home>\\proof-231834e\\app-new\\node_modules\\openclaw\\dist\\index.js gateway --port 28791 --task-supervisor < NUL\r\n",
+      "startupFallbackVbs": "��'\u0000 \u0000O\u0000p\u0000e\u0000n\u0000C\u0000l\u0000a\u0000w\u0000 \u0000G\u0000a\u0000t\u0000e\u0000w\u0000a\u0000y\u0000 \u0000(\u0000p\u0000r\u0000o\u0000f\u0000i\u0000l\u0000e\u0000:\u0000 \u0000p\u0000r\u0000o\u0000o\u0000f\u00002\u00003\u00001\u00008\u00003\u00004\u0000e\u0000)\u0000\r\u0000\n\u0000S\u0000e\u0000t\u0000 \u0000s\u0000h\u0000e\u0000l\u0000l\u0000 \u0000=\u0000 \u0000C\u0000r\u0000e\u0000a\u0000t\u0000e\u0000O\u0000b\u0000j\u0000e\u0000c\u0000t\u0000(\u0000\"\u0000W\u0000S\u0000c\u0000r\u0000i\u0000p\u0000t\u0000.\u0000S\u0000h\u0000e\u0000l\u0000l\u0000\"\u0000)\u0000\r\u0000\n\u0000s\u0000h\u0000e\u0000l\u0000l\u0000.\u0000E\u0000n\u0000v\u0000i\u0000r\u0000o\u0000n\u0000m\u0000e\u0000n\u0000t\u0000(\u0000\"\u0000P\u0000r\u0000o\u0000c\u0000e\u0000s\u0000s\u0000\"\u0000)\u0000(\u0000\"\u0000O\u0000P\u0000E\u0000N\u0000C\u0000L\u0000A\u0000W\u0000_\u0000W\u0000I\u0000N\u0000D\u0000O\u0000W\u0000S\u0000_\u0000T\u0000A\u0000S\u0000K\u0000_\u0000H\u0000I\u0000D\u0000D\u0000E\u0000N\u0000_\u0000L\u0000A\u0000U\u0000N\u0000C\u0000H\u0000E\u0000R\u0000\"\u0000)\u0000 \u0000=\u0000 \u0000\"\u0000w\u0000s\u0000c\u0000r\u0000i\u0000p\u0000t\u0000\"\u0000\r\u0000\n\u0000W\u0000S\u0000c\u0000r\u0000i\u0000p\u0000t\u0000.\u0000Q\u0000u\u0000i\u0000t\u0000 \u0000s\u0000h\u0000e\u0000l\u0000l\u0000.\u0000R\u0000u\u0000n\u0000(\u0000\"\u0000\"\u0000\"\u0000C\u0000:\u0000\\\u0000U\u0000s\u0000e\u0000r\u0000s\u0000\\\u0000l\u0000u\u0000c\u0000i\u0000e\u0000n\u0000\\\u0000.\u0000o\u0000p\u0000e\u0000n\u0000c\u0000l\u0000a\u0000w\u0000-\u0000p\u0000r\u0000o\u0000o\u0000f\u00002\u00003\u00001\u00008\u00003\u00004\u0000e\u0000\\\u0000g\u0000a\u0000t\u0000e\u0000w\u0000a\u0000y\u0000.\u0000c\u0000m\u0000d\u0000\"\u0000\"\u0000\"\u0000,\u0000 \u00000\u0000,\u0000 \u0000T\u0000r\u0000u\u0000e\u0000)\u0000\r\u0000\n\u0000",
+      "renderedShippedTaskXml": "<?xml version=\"1.0\" encoding=\"UTF-16\"?>\n<Task version=\"1.2\" xmlns=\"http://schemas.microsoft.com/windows/2004/02/mit/task\">\n  <RegistrationInfo>\n    <Description>OpenClaw Gateway (profile: proof231834e)</Description>\n  </RegistrationInfo>\n  <Triggers>\n    <LogonTrigger>\n      <Enabled>true</Enabled>\n    </LogonTrigger>\n  </Triggers>\n  <Principals>\n    <Principal id=\"Author\">\n      <GroupId>S-1-5-32-545</GroupId>\n      <RunLevel>LeastPrivilege</RunLevel>\n    </Principal>\n  </Principals>\n  <Settings>\n    <MultipleInstancesPolicy>IgnoreNew</MultipleInstancesPolicy>\n    <DisallowStartIfOnBatteries>false</DisallowStartIfOnBatteries>\n    <StopIfGoingOnBatteries>false</StopIfGoingOnBatteries>\n    <AllowHardTerminate>true</AllowHardTerminate>\n    <StartWhenAvailable>false</StartWhenAvailable>\n    <RunOnlyIfNetworkAvailable>false</RunOnlyIfNetworkAvailable>\n    <IdleSettings>\n      <StopOnIdleEnd>false</StopOnIdleEnd>\n      <RestartOnIdle>false</RestartOnIdle>\n    </IdleSettings>\n    <AllowStartOnDemand>true</AllowStartOnDemand>\n    <Enabled>true</Enabled>\n    <Hidden>false</Hidden>\n    <RunOnlyIfIdle>false</RunOnlyIfIdle>\n    <WakeToRun>false</WakeToRun>\n    <ExecutionTimeLimit>PT0S</ExecutionTimeLimit>\n    <RestartOnFailure>\n      <Interval>PT1M</Interval>\n      <Count>3</Count>\n    </RestartOnFailure>\n    <Priority>7</Priority>\n  </Settings>\n  <Actions Context=\"Author\">\n    <Exec>\n      <Command><home>\\.openclaw-proof231834e\\gateway.vbs</Command>\n    </Exec>\n  </Actions>\n</Task>",
+      "gatewayReady": true,
+      "gatewayUpdateLogLines": [
+        "update available (latest): v9999.0.0 (current v2026.12.19). Run: openclaw --profile proof231834e update",
+        "auto-update deferred (stable rollout window active)"
+      ],
+      "updateStatus": {
+        "rpcStatus": 0,
+        "updateAvailable": {
+          "currentVersion": "2026.12.19",
+          "latestVersion": "9999.0.0",
+          "channel": "latest"
+        },
+        "scheduleTarget": {
+          "kind": "package",
+          "version": "9999.0.0"
+        }
+      },
+      "registryRequests": 1,
+      "trace": [
+        {
+          "npm": "TASK_SHIM",
+          "execPath": "<home>\\proof-231834e\\task-node\\node.exe",
+          "argv0": [
+            "root",
+            "-g"
+          ]
+        },
+        {
+          "npm": "TASK_SHIM",
+          "execPath": "<home>\\proof-231834e\\task-node\\node.exe",
+          "argv0": [
+            "prefix",
+            "-g"
+          ]
+        },
+        {
+          "npm": "TASK_SHIM",
+          "execPath": "<home>\\proof-231834e\\task-node\\node.exe",
+          "argv0": [
+            "view",
+            "openclaw@latest"
+          ]
+        }
+      ],
+      "cleanup": "removed",
+      "environmentNote": "This shell is not elevated: schtasks /Create /XML returned Access denied, so gateway install used its documented Startup login-item fallback and launched the Gateway from the generated task script. The shipped Scheduled Task XML for this profile/launcher is rendered from buildScheduledTaskXml and included here."
+    },
+    "registrySelectedManagedLookup": {
+      "installLayout": "global npm install under <home>/proof-update-global/lib/node_modules/openclaw",
+      "dryRun": {
+        "runIdPresent": true,
+        "dryRun": true,
+        "mode": "npm",
+        "tag": "openclaw@9999.0.0",
+        "currentVersion": "2026.12.19",
+        "targetVersion": "9999.0.0",
+        "actions": [
+          "Prepare package release openclaw@9999.0.0 under the state directory",
+          "Make the global openclaw command forward to the managed release launcher",
+          "Run plugin update sync after core update",
+          "Refresh shell completion cache (if needed)",
+          "Restart the Gateway to activate the prepared release (without a Gateway service, at its next start)"
+        ]
+      },
+      "status": {
+        "installKind": "package",
+        "packageManager": "npm",
+        "registry": {
+          "latestVersion": "9999.0.0",
+          "tag": "latest"
+        },
+        "availability": {
+          "available": true,
+          "hasGitUpdate": false,
+          "hasRegistryUpdate": true,
+          "latestVersion": "9999.0.0",
+          "gitBehind": null
+        }
+      },
+      "registryRequests": 2,
+      "commandsExit": [
+        "install=0",
+        "dryrun=0",
+        "status=0"
+      ]
+    },
+    "macosLaunchAgentRenderedDefinition": {
+      "note": "No macOS host is available on this Windows box; the shipped LaunchAgent plist definition is rendered from buildLaunchAgentPlist for the same profile/port/args and is not executed.",
+      "plist": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE plist PUBLIC \"-//Apple//DTD PLIST 1.0//EN\" \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\">\n<plist version=\"1.0\">\n  <dict>\n    <key>Label</key>\n    <string>ai.openclaw.proof231834e</string>\n    \n    <key>Comment</key>\n    <string>OpenClaw Gateway (profile: proof231834e)</string>\n    <key>RunAtLoad</key>\n    <true/>\n    <key>KeepAlive</key>\n    <true/>\n    <key>ExitTimeOut</key>\n    <integer>330</integer>\n    <key>ProcessType</key>\n    <string>Interactive</string>\n    <key>ThrottleInterval</key>\n    <integer>10</integer>\n    <key>Umask</key>\n    <integer>63</integer>\n    <key>StandardInPath</key>\n    <string>/dev/null</string>\n    <key>ProgramArguments</key>\n    <array>\n      <string>/usr/bin/node</string>\n      <string>--max-old-space-size=8192</string>\n      <string><home>/proof-systemd/app/node_modules/openclaw/dist/index.js</string>\n      <string>gateway</string>\n      <string>--port</string>\n      <string>28791</string>\n    </array>\n    \n    <key>WorkingDirectory</key>\n    <string>/root</string>\n    <key>StandardOutPath</key>\n    <string><home>/.openclaw-proof231834e/logs/gateway.log</string>\n    <key>StandardErrorPath</key>\n    <string><home>/.openclaw-proof231834e/logs/gateway.err.log</string>\n    <key>EnvironmentVariables</key>\n    <dict>\n    <key>HOME</key>\n    <string>/root</string>\n    <key>OPENCLAW_STATE_DIR</key>\n    <string><home>/.openclaw-proof231834e</string>\n    <key>OPENCLAW_CONFIG_PATH</key>\n    <string><home>/.openclaw-proof231834e/openclaw.json</string>\n    <key>OPENCLAW_PROFILE</key>\n    <string>proof231834e</string>\n    <key>OPENCLAW_GATEWAY_PORT</key>\n    <string>28791</string>\n    </dict>\n  </dict>\n</plist>\n"
+    }
+  }
+}
