@@ -1,0 +1,689 @@
+{
+  "testedHeads": {
+    "after": "0179a8f4fc13a585135de016141ca59bc357a8ed",
+    "before": "f86b0920b1e76cc3bd749830b208dbd2e505780f"
+  },
+  "environment": {
+    "node": "v26.12.1",
+    "platform": "win32",
+    "os": "x64",
+    "port": 28795,
+    "proxyPort": 28796,
+    "modelCount": 6000
+  },
+  "nodePlatform": "v26.12.1 win32 x64",
+  "legs": {
+    "before": {
+      "label": "before-dist",
+      "serverHead": "f86b0920b1e76cc3bd749830b208dbd2e505780f",
+      "clientHead": "f86b0920b1e76cc3bd749830b208dbd2e505780f",
+      "environment": {
+        "node": "v26.12.1",
+        "platform": "win32",
+        "os": "x64",
+        "port": 28795,
+        "proxyPort": 28796,
+        "modelCount": 6000
+      },
+      "gatewayListeningAtMs": 11642.3,
+      "clientHelloAtMs": 12998,
+      "firstRequestAtMs": 12998.7,
+      "methods": {
+        "models.list": {
+          "sentCount": 5,
+          "sentTimesMsRelative": [
+            0,
+            147.1,
+            228.2,
+            885.5,
+            1007.3
+          ],
+          "resendGapsMs": [
+            147.1,
+            81.1,
+            657.3,
+            121.8
+          ],
+          "waitsAfterRefusalMs": [
+            4.7,
+            9.2,
+            7.2,
+            14.1
+          ],
+          "framesInFirstSecond": 4,
+          "framesInFirstTwoSeconds": 5,
+          "refusalCount": 4,
+          "refusalRetryAfterMs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "resendTimesRelative": [
+            3846.8
+          ],
+          "resolved": {
+            "ok": true,
+            "elapsedMs": 3856.7,
+            "payload": {
+              "modelCount": 6000
+            }
+          }
+        },
+        "chat.metadata": {
+          "sentCount": 5,
+          "sentTimesMsRelative": [
+            0.1,
+            150,
+            228.1,
+            321.2,
+            901.3
+          ],
+          "resendGapsMs": [
+            149.9,
+            78.1,
+            93.1,
+            580.1
+          ],
+          "waitsAfterRefusalMs": [
+            3.5,
+            9.6,
+            5.5,
+            13.7
+          ],
+          "framesInFirstSecond": 5,
+          "framesInFirstTwoSeconds": 5,
+          "refusalCount": 4,
+          "refusalRetryAfterMs": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "resendTimesRelative": [
+            10475.2
+          ],
+          "resolved": {
+            "ok": true,
+            "elapsedMs": 10486.9,
+            "payload": {
+              "modelCount": 6000
+            }
+          }
+        }
+      },
+      "frames": [
+        {
+          "t": 12186.5,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "connect",
+          "id": "1:bd5ff49d-5c8f-43d1-a443-366cb6f809b9"
+        },
+        {
+          "t": 12996.6,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "1:bd5ff49d-5c8f-43d1-a443-366cb6f809b9",
+          "ok": true
+        },
+        {
+          "t": 12998.7,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "models.list",
+          "id": "2:bed70bbd-1f45-4371-8b3f-f4cb03a6529d"
+        },
+        {
+          "t": 12998.8,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "chat.metadata",
+          "id": "3:3de6250f-5a7d-4472-9c15-3c80b9442166"
+        },
+        {
+          "t": 13141.1,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "2:bed70bbd-1f45-4371-8b3f-f4cb03a6529d",
+          "ok": false,
+          "retryAfterMs": 0,
+          "reason": "startup-sidecars",
+          "detailMethod": "models.list"
+        },
+        {
+          "t": 13145.2,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "3:3de6250f-5a7d-4472-9c15-3c80b9442166",
+          "ok": false,
+          "retryAfterMs": 0,
+          "reason": "startup-sidecars",
+          "detailMethod": "chat.metadata"
+        },
+        {
+          "t": 13145.8,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "models.list",
+          "id": "2:bed70bbd-1f45-4371-8b3f-f4cb03a6529d"
+        },
+        {
+          "t": 13148.7,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "chat.metadata",
+          "id": "3:3de6250f-5a7d-4472-9c15-3c80b9442166"
+        },
+        {
+          "t": 13217.2,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "3:3de6250f-5a7d-4472-9c15-3c80b9442166",
+          "ok": false,
+          "retryAfterMs": 0,
+          "reason": "startup-sidecars",
+          "detailMethod": "chat.metadata"
+        },
+        {
+          "t": 13217.7,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "2:bed70bbd-1f45-4371-8b3f-f4cb03a6529d",
+          "ok": false,
+          "retryAfterMs": 0,
+          "reason": "startup-sidecars",
+          "detailMethod": "models.list"
+        },
+        {
+          "t": 13226.8,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "chat.metadata",
+          "id": "3:3de6250f-5a7d-4472-9c15-3c80b9442166"
+        },
+        {
+          "t": 13226.9,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "models.list",
+          "id": "2:bed70bbd-1f45-4371-8b3f-f4cb03a6529d"
+        },
+        {
+          "t": 13314.4,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "3:3de6250f-5a7d-4472-9c15-3c80b9442166",
+          "ok": false,
+          "retryAfterMs": 0,
+          "reason": "startup-sidecars",
+          "detailMethod": "chat.metadata"
+        },
+        {
+          "t": 13319.9,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "chat.metadata",
+          "id": "3:3de6250f-5a7d-4472-9c15-3c80b9442166"
+        },
+        {
+          "t": 13877,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "2:bed70bbd-1f45-4371-8b3f-f4cb03a6529d",
+          "ok": false,
+          "retryAfterMs": 0,
+          "reason": "startup-sidecars",
+          "detailMethod": "models.list"
+        },
+        {
+          "t": 13884.2,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "models.list",
+          "id": "2:bed70bbd-1f45-4371-8b3f-f4cb03a6529d"
+        },
+        {
+          "t": 13886.3,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "3:3de6250f-5a7d-4472-9c15-3c80b9442166",
+          "ok": false,
+          "retryAfterMs": 0,
+          "reason": "startup-sidecars",
+          "detailMethod": "chat.metadata"
+        },
+        {
+          "t": 13900,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "chat.metadata",
+          "id": "3:3de6250f-5a7d-4472-9c15-3c80b9442166"
+        },
+        {
+          "t": 13991.9,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "2:bed70bbd-1f45-4371-8b3f-f4cb03a6529d",
+          "ok": false,
+          "retryAfterMs": 0,
+          "reason": "startup-sidecars",
+          "detailMethod": "models.list"
+        },
+        {
+          "t": 14006,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "models.list",
+          "id": "2:bed70bbd-1f45-4371-8b3f-f4cb03a6529d"
+        },
+        {
+          "t": 16845.5,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "2:bed70bbd-1f45-4371-8b3f-f4cb03a6529d",
+          "ok": true
+        },
+        {
+          "t": 23473.9,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "3:3de6250f-5a7d-4472-9c15-3c80b9442166",
+          "ok": true
+        }
+      ]
+    },
+    "after": {
+      "label": "after-dist",
+      "serverHead": "0179a8f4fc13a585135de016141ca59bc357a8ed",
+      "clientHead": "0179a8f4fc13a585135de016141ca59bc357a8ed",
+      "environment": {
+        "node": "v26.12.1",
+        "platform": "win32",
+        "os": "x64",
+        "port": 28795,
+        "proxyPort": 28796,
+        "modelCount": 6000
+      },
+      "gatewayListeningAtMs": 26583.4,
+      "clientHelloAtMs": 29277.9,
+      "firstRequestAtMs": 29278.3,
+      "methods": {
+        "models.list": {
+          "sentCount": 3,
+          "sentTimesMsRelative": [
+            0,
+            1060.3,
+            2207.5
+          ],
+          "resendGapsMs": [
+            1060.3,
+            1147.2
+          ],
+          "waitsAfterRefusalMs": [
+            515.6,
+            1013.9
+          ],
+          "framesInFirstSecond": 1,
+          "framesInFirstTwoSeconds": 2,
+          "refusalCount": 2,
+          "refusalRetryAfterMs": [
+            500,
+            500
+          ],
+          "resendTimesRelative": [
+            6026.1
+          ],
+          "resolved": {
+            "ok": true,
+            "elapsedMs": 6037.1,
+            "payload": {
+              "modelCount": 6000
+            }
+          }
+        },
+        "chat.metadata": {
+          "sentCount": 3,
+          "sentTimesMsRelative": [
+            0.1,
+            1060.3,
+            2207.5
+          ],
+          "resendGapsMs": [
+            1060.2,
+            1147.2
+          ],
+          "waitsAfterRefusalMs": [
+            511.9,
+            1014.5
+          ],
+          "framesInFirstSecond": 1,
+          "framesInFirstTwoSeconds": 2,
+          "refusalCount": 2,
+          "refusalRetryAfterMs": [
+            500,
+            500
+          ],
+          "resendTimesRelative": [
+            11158.6
+          ],
+          "resolved": {
+            "ok": true,
+            "elapsedMs": 11174.9,
+            "payload": {
+              "modelCount": 6000
+            }
+          }
+        }
+      },
+      "frames": [
+        {
+          "t": 28180.5,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "connect",
+          "id": "1:298b4830-21b3-40cc-a6fb-f3e0bc443f2d"
+        },
+        {
+          "t": 29277,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "1:298b4830-21b3-40cc-a6fb-f3e0bc443f2d",
+          "ok": true
+        },
+        {
+          "t": 29278.3,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "models.list",
+          "id": "2:b2d8c4e2-cc8f-482b-bd6e-3b1774869043"
+        },
+        {
+          "t": 29278.4,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "chat.metadata",
+          "id": "3:4658fb42-a0c7-45fb-8b86-d721d69567a4"
+        },
+        {
+          "t": 29823,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "2:b2d8c4e2-cc8f-482b-bd6e-3b1774869043",
+          "ok": false,
+          "retryAfterMs": 500,
+          "reason": "startup-sidecars",
+          "detailMethod": "models.list"
+        },
+        {
+          "t": 29826.7,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "3:4658fb42-a0c7-45fb-8b86-d721d69567a4",
+          "ok": false,
+          "retryAfterMs": 500,
+          "reason": "startup-sidecars",
+          "detailMethod": "chat.metadata"
+        },
+        {
+          "t": 30338.6,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "models.list",
+          "id": "2:b2d8c4e2-cc8f-482b-bd6e-3b1774869043"
+        },
+        {
+          "t": 30338.6,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "chat.metadata",
+          "id": "3:4658fb42-a0c7-45fb-8b86-d721d69567a4"
+        },
+        {
+          "t": 30471.3,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "3:4658fb42-a0c7-45fb-8b86-d721d69567a4",
+          "ok": false,
+          "retryAfterMs": 500,
+          "reason": "startup-sidecars",
+          "detailMethod": "chat.metadata"
+        },
+        {
+          "t": 30471.9,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "2:b2d8c4e2-cc8f-482b-bd6e-3b1774869043",
+          "ok": false,
+          "retryAfterMs": 500,
+          "reason": "startup-sidecars",
+          "detailMethod": "models.list"
+        },
+        {
+          "t": 31485.8,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "chat.metadata",
+          "id": "3:4658fb42-a0c7-45fb-8b86-d721d69567a4"
+        },
+        {
+          "t": 31485.8,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "models.list",
+          "id": "2:b2d8c4e2-cc8f-482b-bd6e-3b1774869043"
+        },
+        {
+          "t": 35304.4,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "2:b2d8c4e2-cc8f-482b-bd6e-3b1774869043",
+          "ok": true
+        },
+        {
+          "t": 40436.9,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "3:4658fb42-a0c7-45fb-8b86-d721d69567a4",
+          "ok": true
+        }
+      ]
+    },
+    "older": {
+      "label": "older-dist",
+      "serverHead": "f86b0920b1e76cc3bd749830b208dbd2e505780f",
+      "clientHead": "0179a8f4fc13a585135de016141ca59bc357a8ed",
+      "environment": {
+        "node": "v26.12.1",
+        "platform": "win32",
+        "os": "x64",
+        "port": 28795,
+        "proxyPort": 28796,
+        "modelCount": 6000
+      },
+      "gatewayListeningAtMs": 7610.2,
+      "clientHelloAtMs": 8557.1,
+      "firstRequestAtMs": 8557.5,
+      "methods": {
+        "models.list": {
+          "sentCount": 3,
+          "sentTimesMsRelative": [
+            0,
+            601.3,
+            1712
+          ],
+          "resendGapsMs": [
+            601.3,
+            1110.7
+          ],
+          "waitsAfterRefusalMs": [
+            507.4,
+            1001.4
+          ],
+          "framesInFirstSecond": 2,
+          "framesInFirstTwoSeconds": 3,
+          "refusalCount": 2,
+          "refusalRetryAfterMs": [
+            0,
+            0
+          ],
+          "resendTimesRelative": [
+            4152.3
+          ],
+          "resolved": {
+            "ok": true,
+            "elapsedMs": 4163,
+            "payload": {
+              "modelCount": 6000
+            }
+          }
+        },
+        "chat.metadata": {
+          "sentCount": 3,
+          "sentTimesMsRelative": [
+            0,
+            601.4,
+            1712
+          ],
+          "resendGapsMs": [
+            601.4,
+            1110.6
+          ],
+          "waitsAfterRefusalMs": [
+            504.6,
+            1001.8
+          ],
+          "framesInFirstSecond": 2,
+          "framesInFirstTwoSeconds": 3,
+          "refusalCount": 2,
+          "refusalRetryAfterMs": [
+            0,
+            0
+          ],
+          "resendTimesRelative": [
+            8906.9
+          ],
+          "resolved": {
+            "ok": true,
+            "elapsedMs": 8917.9,
+            "payload": {
+              "modelCount": 6000
+            }
+          }
+        }
+      },
+      "frames": [
+        {
+          "t": 7913.2,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "connect",
+          "id": "1:1c4e4d62-2c5f-43de-92e3-2abc97e03904"
+        },
+        {
+          "t": 8556.2,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "1:1c4e4d62-2c5f-43de-92e3-2abc97e03904",
+          "ok": true
+        },
+        {
+          "t": 8557.5,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "models.list",
+          "id": "2:a725154a-7ee6-47e7-acfd-308bf2cb3c1b"
+        },
+        {
+          "t": 8557.5,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "chat.metadata",
+          "id": "3:45b5d531-1935-4b08-b24f-9dce96e1a408"
+        },
+        {
+          "t": 8651.4,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "2:a725154a-7ee6-47e7-acfd-308bf2cb3c1b",
+          "ok": false,
+          "retryAfterMs": 0,
+          "reason": "startup-sidecars",
+          "detailMethod": "models.list"
+        },
+        {
+          "t": 8654.3,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "3:45b5d531-1935-4b08-b24f-9dce96e1a408",
+          "ok": false,
+          "retryAfterMs": 0,
+          "reason": "startup-sidecars",
+          "detailMethod": "chat.metadata"
+        },
+        {
+          "t": 9158.8,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "models.list",
+          "id": "2:a725154a-7ee6-47e7-acfd-308bf2cb3c1b"
+        },
+        {
+          "t": 9158.9,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "chat.metadata",
+          "id": "3:45b5d531-1935-4b08-b24f-9dce96e1a408"
+        },
+        {
+          "t": 9267.7,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "3:45b5d531-1935-4b08-b24f-9dce96e1a408",
+          "ok": false,
+          "retryAfterMs": 0,
+          "reason": "startup-sidecars",
+          "detailMethod": "chat.metadata"
+        },
+        {
+          "t": 9268.1,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "2:a725154a-7ee6-47e7-acfd-308bf2cb3c1b",
+          "ok": false,
+          "retryAfterMs": 0,
+          "reason": "startup-sidecars",
+          "detailMethod": "models.list"
+        },
+        {
+          "t": 10269.5,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "chat.metadata",
+          "id": "3:45b5d531-1935-4b08-b24f-9dce96e1a408"
+        },
+        {
+          "t": 10269.5,
+          "dir": "c->s",
+          "kind": "req",
+          "method": "models.list",
+          "id": "2:a725154a-7ee6-47e7-acfd-308bf2cb3c1b"
+        },
+        {
+          "t": 12709.8,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "2:a725154a-7ee6-47e7-acfd-308bf2cb3c1b",
+          "ok": true
+        },
+        {
+          "t": 17464.4,
+          "dir": "s->c",
+          "kind": "res",
+          "id": "3:45b5d531-1935-4b08-b24f-9dce96e1a408",
+          "ok": true
+        }
+      ]
+    }
+  }
+}
