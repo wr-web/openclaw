@@ -110,7 +110,7 @@
         "/openclaw"
       ],
       "log": [
-        "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":\"update available (beta): v9999.1.0-beta.1 (current v2026.12.19). Run: openclaw update\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"26.12.1\",\"hostname\":\"DESKTOP-0M84IKK\",\"date\":\"2026-12-25T03:44:57.855Z\",\"logLevelId\":3,\"logLevelName\":\"INFO\",\"name\":\"{\\\"subsystem"
+        "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":\"update available (beta): v9999.1.0-beta.1 (current v2026.12.19). Run: openclaw update\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"26.12.1\",\"hostname\":\"<host>\",\"date\":\"2026-12-25T03:44:57.855Z\",\"logLevelId\":3,\"logLevelName\":\"INFO\",\"name\":\"{\\\"subsystem"
       ]
     },
     "discover-stable": {
@@ -143,8 +143,8 @@
         "/openclaw"
       ],
       "log": [
-        "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":\"update available (latest): v9999.0.0 (current v2026.12.19). Run: openclaw update\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"26.12.1\",\"hostname\":\"DESKTOP-0M84IKK\",\"date\":\"2026-12-25T03:45:07.544Z\",\"logLevelId\":3,\"logLevelName\":\"INFO\",\"name\":\"{\\\"subsystem\\\":\\\"",
-        "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":{\"version\":\"9999.0.0\",\"tag\":\"latest\",\"applyAfter\":\"2026-12-25T14:44:15.113Z\"},\"2\":\"auto-update deferred (stable rollout window active)\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"26.12.1\",\"hostname\":\"DESKTOP-0M84IKK\",\"date\":\"2026-12-25T03:45:07.545Z\",\"logLevel"
+        "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":\"update available (latest): v9999.0.0 (current v2026.12.19). Run: openclaw update\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"26.12.1\",\"hostname\":\"<host>\",\"date\":\"2026-12-25T03:45:07.544Z\",\"logLevelId\":3,\"logLevelName\":\"INFO\",\"name\":\"{\\\"subsystem\\\":\\\"",
+        "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":{\"version\":\"9999.0.0\",\"tag\":\"latest\",\"applyAfter\":\"2026-12-25T14:44:15.113Z\"},\"2\":\"auto-update deferred (stable rollout window active)\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"26.12.1\",\"hostname\":\"<host>\",\"date\":\"2026-12-25T03:45:07.545Z\",\"logLevel"
       ]
     }
   },
@@ -231,8 +231,8 @@
       "stderr": ""
     },
     "gatewayLog": [
-      "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":\"update available (latest): v9999.0.0 (current v2026.12.19). Run: openclaw update\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"26.12.1\",\"hostname\":\"DESKTOP-0M84IKK\",\"date\":\"2026-12-25T03:44:17.610Z\",\"logLevelId\":3,\"logLevelName\":\"INFO\",\"name\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"parentNames\":[\"openclaw\"]},\"time\":\"2026-12-25T11:44:17.610+08:00\",\"hostname\":\"DESKTOP-0",
-      "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":{\"version\":\"9999.0.0\",\"tag\":\"latest\",\"applyAfter\":\"2026-12-25T19:41:16.037Z\"},\"2\":\"auto-update deferred (stable rollout window active)\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"26.12.1\",\"hostname\":\"DESKTOP-0M84IKK\",\"date\":\"2026-12-25T03:44:17.610Z\",\"logLevelId\":3,\"logLevelName\":\"INFO\",\"name\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"parentNames\":[\"openclaw\"]},\"time\":"
+      "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":\"update available (latest): v9999.0.0 (current v2026.12.19). Run: openclaw update\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"26.12.1\",\"hostname\":\"<host>\",\"date\":\"2026-12-25T03:44:17.610Z\",\"logLevelId\":3,\"logLevelName\":\"INFO\",\"name\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"parentNames\":[\"openclaw\"]},\"time\":\"2026-12-25T11:44:17.610+08:00\",\"hostname\":\"DESKTOP-0",
+      "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":{\"version\":\"9999.0.0\",\"tag\":\"latest\",\"applyAfter\":\"2026-12-25T19:41:16.037Z\"},\"2\":\"auto-update deferred (stable rollout window active)\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"26.12.1\",\"hostname\":\"<host>\",\"date\":\"2026-12-25T03:44:17.610Z\",\"logLevelId\":3,\"logLevelName\":\"INFO\",\"name\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"parentNames\":[\"openclaw\"]},\"time\":"
     ],
     "gatewayOutTail": [
       "2026-12-25T11:44:10.015+08:00 [event-loop] main-thread stall: elapsedMs=739 task=\"scheduler:cron-maintenance\" taskMs=739 stallStartMs=1798170248449 stallEndMs=1798170249188 reportedAtMs=1798170250015",
