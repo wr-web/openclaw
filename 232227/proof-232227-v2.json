@@ -231,7 +231,7 @@
       "stderr": ""
     },
     "gatewayLog": [
-      "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":\"update available (latest): v9999.0.0 (current v2026.12.19). Run: openclaw update\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"26.12.1\",\"hostname\":\"<host>\",\"date\":\"2026-12-25T03:44:17.610Z\",\"logLevelId\":3,\"logLevelName\":\"INFO\",\"name\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"parentNames\":[\"openclaw\"]},\"time\":\"2026-12-25T11:44:17.610+08:00\",\"hostname\":\"DESKTOP-0",
+      "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":\"update available (latest): v9999.0.0 (current v2026.12.19). Run: openclaw update\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"26.12.1\",\"hostname\":\"<host>\",\"date\":\"2026-12-25T03:44:17.610Z\",\"logLevelId\":3,\"logLevelName\":\"INFO\",\"name\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"parentNames\":[\"openclaw\"]},\"time\":\"2026-12-25T11:44:17.610+08:00\",\"hostname\":\"host",
       "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":{\"version\":\"9999.0.0\",\"tag\":\"latest\",\"applyAfter\":\"2026-12-25T19:41:16.037Z\"},\"2\":\"auto-update deferred (stable rollout window active)\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"26.12.1\",\"hostname\":\"<host>\",\"date\":\"2026-12-25T03:44:17.610Z\",\"logLevelId\":3,\"logLevelName\":\"INFO\",\"name\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"parentNames\":[\"openclaw\"]},\"time\":"
     ],
     "gatewayOutTail": [
