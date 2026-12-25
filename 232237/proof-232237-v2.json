@@ -1,0 +1,144 @@
+{
+  "head": "29876bda97333f2b417896788ece2de6b3a0470b",
+  "pr": 232310,
+  "summary": "Embedded before_agent_finalize revision through in-process shipped Gateway + shipped SessionManager distinct append-parent reopen",
+  "gatewayRevision": {
+    "promptBytes": 4194321,
+    "promptSha": "ab8e90811b50cd9d",
+    "stubRequests": [
+      {
+        "n": 1,
+        "bytes": 4226140,
+        "revision": false
+      },
+      {
+        "n": 2,
+        "bytes": 4226494,
+        "revision": true
+      }
+    ],
+    "hookFired": true,
+    "dispatch": {
+      "summary": "{\"runId\":\"proof-rewind-turn\",\"status\":\"ok\",\"summary\":\"completed\",\"result\":{\"payloads\":[{\"text\":\"revised reply\",\"mediaUrl\":null}],\"meta\":{\"durationMs\":10657,\"agentMeta\":{\"sessionId\":\"6c417753-badf-4891-823c-e0f65f1da2f3\",\"sessionFile\":\"agent:main:proof-rewind\",\"provider\":\"stub\",\"model\":\"m\",\"contextTokens\":8000000,\"contextTokensSource\":\"resolved\",\"agentHarnessId\":\"openclaw\",\"credentialSource\":{\"kind"
+    },
+    "history": {
+      "messageCount": 2,
+      "messages": [
+        {
+          "role": "user",
+          "contentHash": "f3414526e3562fe8",
+          "textPrefix": "[chat.history omitted: message t",
+          "textLength": 41
+        },
+        {
+          "role": "assistant",
+          "contentHash": "2310f95af1d5fa4d",
+          "textPrefix": "revised reply",
+          "textLength": 13
+        }
+      ]
+    },
+    "rejectedSearch": {
+      "code": 0,
+      "resultCount": 0,
+      "raw": "{\n  \"results\": []\n}\n",
+      "err": "SON.parse can corrupt memory on malformed input (CVE-2026-143945), which can let a remote attacker crash the process or run code; it lacks the December 9, 2026 Node.js security fixes. Upgrade to Node 24.24.0+ on the 24.x line or Node 26.15.1+. Restart all affected Node.js processes after upgrading.\n"
+    },
+    "revisedSearch": {
+      "code": 0,
+      "resultCount": 2,
+      "raw": "{\n  \"results\": [\n    {\n      \"sessionKey\": \"agent:main:proof-rewind\",\n      \"sessionId\": \"6c417753-badf-4891-823c-e0f65f1da2f3\",\n      \"messageId\": \"c7cd893d-aa84-4210-b033-e2d538f42213\",\n      \"role\": \"assistant\",\n      \"timestamp\": 1798169683805,\n      \"snippet\": \"revised reply\",\n      \"score\": 0.0000030864600326264273\n    },\n    {\n      \"sessionKey\": \"agent:main:proof-rewind\",\n      \"sessionId\": \"6c417753-badf-4891-823c-e0f65f1da2f3\",\n      \"messageId\": \"c2858008-7659-499d-99bf-a4309335af1c\",\n      \"role\": \"user\",\n      \"timestamp\": 1798169683708,\n      \"snippet\": \"Before accepting the previous final answer, apply this revision request and produce the revised final answer. Do not repeat c",
+      "err": "SON.parse can corrupt memory on malformed input (CVE-2026-143945), which can let a remote attacker crash the process or run code; it lacks the December 9, 2026 Node.js security fixes. Upgrade to Node 24.24.0+ on the 24.x line or Node 26.15.1+. Restart all affected Node.js processes after upgrading.\n"
+    },
+    "dbFacts": {
+      "state": [
+        {
+          "needs_rebuild": 0,
+          "active_event_count": 9,
+          "active_message_count": 3,
+          "leaf_event_id": "c7cd893d-aa84-4210-b033-e2d538f42213",
+          "indexed_seq": 11
+        }
+      ],
+      "events": [
+        {
+          "eventId": "dc311418-d3e0-4f66-bb32-67df78a3b305",
+          "seq": 8,
+          "type": "message",
+          "role": "assistant",
+          "label": "rejected answer",
+          "active": false
+        },
+        {
+          "eventId": "c2858008-7659-499d-99bf-a4309335af1c",
+          "seq": 10,
+          "type": "message",
+          "role": "user",
+          "label": "revision prompt",
+          "active": true
+        },
+        {
+          "eventId": "c7cd893d-aa84-4210-b033-e2d538f42213",
+          "seq": 11,
+          "type": "message",
+          "role": "assistant",
+          "label": "revised reply",
+          "active": true
+        }
+      ],
+      "activeEventIds": [
+        "7c92a988-d504-4cf6-9324-858fba5eff34",
+        "08c813e5-9306-4fb9-9d80-6ee347583dc5",
+        "b5cf9174-6c48-427c-82cd-c67ae195593e",
+        "0c8251df-3d3a-4d83-ae95-4b89e8cd02df",
+        "5ef46b30-dee4-4b7a-82ec-76ff6a1c65c8",
+        "06fbe452-8d1a-4a38-aabc-c31e2a258f46",
+        "296bcfa8-3cb3-4dbd-a6e5-8fc8bf6c2cb8",
+        "c2858008-7659-499d-99bf-a4309335af1c",
+        "c7cd893d-aa84-4210-b033-e2d538f42213"
+      ]
+    }
+  },
+  "distinctAppendParent": {
+    "prompt": "a45ba469-9b41-4368-9830-42ef49f4d824",
+    "answer": "378b4596-2c1c-4418-8de9-557b8cc3886c",
+    "continued": "b4426a2a-daa3-4557-968d-a3e4c17aed00",
+    "afterLeaf": {
+      "state": {
+        "needs_rebuild": 0,
+        "active_event_count": 1,
+        "active_message_count": 1,
+        "leaf_event_id": "378b4596-2c1c-4418-8de9-557b8cc3886c",
+        "indexed_seq": 3
+      },
+      "activeRoles": [
+        "user"
+      ],
+      "leafMatchesAnswer": true
+    },
+    "reopen": {
+      "leafId": "a45ba469-9b41-4368-9830-42ef49f4d824",
+      "leafMatchesTarget": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "retained prompt"
+        }
+      ]
+    },
+    "afterContinue": {
+      "state": {
+        "needs_rebuild": 0,
+        "active_event_count": 2,
+        "active_message_count": 2,
+        "leaf_event_id": "b4426a2a-daa3-4557-968d-a3e4c17aed00",
+        "indexed_seq": 4
+      },
+      "latestEvent": {
+        "id": "b4426a2a-daa3-4557-968d-a3e4c17aed00",
+        "parentId": "378b4596-2c1c-4418-8de9-557b8cc3886c",
+        "parentMatchesAnswer": true
+      }
+    }
+  }
+}
