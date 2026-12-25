@@ -1,0 +1,52 @@
+{
+  "pr": 232471,
+  "issue": 232461,
+  "node": "v26.12.1",
+  "rows": [
+    {
+      "label": "control single <",
+      "first": "Run `load <file>` first.",
+      "chars": 32032,
+      "beforeMs": 2.5,
+      "afterMs": 2.2,
+      "speedup": 1.1,
+      "parity": true
+    },
+    {
+      "label": "heredoc <<EOF",
+      "first": "Run `cat <<EOF` first.",
+      "chars": 4065,
+      "beforeMs": 538.8,
+      "afterMs": 2.4,
+      "speedup": 224.5,
+      "parity": true
+    },
+    {
+      "label": "heredoc <<EOF",
+      "first": "Run `cat <<EOF` first.",
+      "chars": 16050,
+      "beforeMs": 7775.6,
+      "afterMs": 0.8,
+      "speedup": 9719.5,
+      "parity": true
+    },
+    {
+      "label": "heredoc <<EOF",
+      "first": "Run `cat <<EOF` first.",
+      "chars": 32030,
+      "beforeMs": 34320.2,
+      "afterMs": 1,
+      "speedup": 34320.2,
+      "parity": true
+    },
+    {
+      "label": "redirect < <file>",
+      "first": "Run `load < <file>` first.",
+      "chars": 16054,
+      "beforeMs": 7697.6,
+      "afterMs": 1,
+      "speedup": 7697.6,
+      "parity": true
+    }
+  ]
+}
