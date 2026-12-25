@@ -2,51 +2,97 @@
   "pr": 232471,
   "issue": 232461,
   "node": "v26.12.1",
-  "rows": [
-    {
-      "label": "control single <",
-      "first": "Run `load <file>` first.",
-      "chars": 32032,
-      "beforeMs": 2.5,
-      "afterMs": 2.2,
-      "speedup": 1.1,
-      "parity": true
-    },
-    {
-      "label": "heredoc <<EOF",
-      "first": "Run `cat <<EOF` first.",
-      "chars": 4065,
-      "beforeMs": 538.8,
-      "afterMs": 2.4,
-      "speedup": 224.5,
-      "parity": true
-    },
-    {
-      "label": "heredoc <<EOF",
-      "first": "Run `cat <<EOF` first.",
-      "chars": 16050,
-      "beforeMs": 7775.6,
-      "afterMs": 0.8,
-      "speedup": 9719.5,
-      "parity": true
-    },
-    {
-      "label": "heredoc <<EOF",
-      "first": "Run `cat <<EOF` first.",
-      "chars": 32030,
-      "beforeMs": 34320.2,
-      "afterMs": 1,
-      "speedup": 34320.2,
-      "parity": true
-    },
-    {
-      "label": "redirect < <file>",
-      "first": "Run `load < <file>` first.",
-      "chars": 16054,
-      "beforeMs": 7697.6,
-      "afterMs": 1,
-      "speedup": 7697.6,
-      "parity": true
-    }
-  ]
+  "singleTrigger": {
+    "before": "0eb67308d770",
+    "after": "039dd3fa555e",
+    "rows": [
+      {
+        "label": "control single <",
+        "first": "Run `load <file>` first.",
+        "chars": 32032,
+        "beforeMs": 2.5,
+        "afterMs": 2.2,
+        "speedup": 1.1,
+        "parity": true
+      },
+      {
+        "label": "heredoc <<EOF",
+        "first": "Run `cat <<EOF` first.",
+        "chars": 4065,
+        "beforeMs": 538.8,
+        "afterMs": 0.2,
+        "speedup": 2694,
+        "parity": true
+      },
+      {
+        "label": "heredoc <<EOF",
+        "first": "Run `cat <<EOF` first.",
+        "chars": 16050,
+        "beforeMs": 7775.6,
+        "afterMs": 0.4,
+        "speedup": 19439,
+        "parity": true
+      },
+      {
+        "label": "heredoc <<EOF",
+        "first": "Run `cat <<EOF` first.",
+        "chars": 32030,
+        "beforeMs": 34320.2,
+        "afterMs": 1.4,
+        "speedup": 24514.4,
+        "parity": true
+      },
+      {
+        "label": "redirect < <file>",
+        "first": "Run `load < <file>` first.",
+        "chars": 16054,
+        "beforeMs": 7697.6,
+        "afterMs": 0.6,
+        "speedup": 12829.3,
+        "parity": true
+      }
+    ]
+  },
+  "repeatedShifts": {
+    "before": "0e15eab881cf",
+    "after": "039dd3fa555e",
+    "rows": [
+      {
+        "label": "dense 4k",
+        "chars": 4439,
+        "shifts": 51,
+        "beforeMs": 68.9,
+        "afterMs": 1.5,
+        "speedup": 45.9,
+        "parity": true
+      },
+      {
+        "label": "dense 9k",
+        "chars": 8887,
+        "shifts": 101,
+        "beforeMs": 200.3,
+        "afterMs": 0.5,
+        "speedup": 400.6,
+        "parity": true
+      },
+      {
+        "label": "dense 18k",
+        "chars": 17778,
+        "shifts": 201,
+        "beforeMs": 715.4,
+        "afterMs": 0.7,
+        "speedup": 1022,
+        "parity": true
+      },
+      {
+        "label": "sparse 18k",
+        "chars": 17747,
+        "shifts": 53,
+        "beforeMs": 154.1,
+        "afterMs": 0.5,
+        "speedup": 308.2,
+        "parity": true
+      }
+    ]
+  }
 }
