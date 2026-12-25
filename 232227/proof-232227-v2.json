@@ -1,0 +1,260 @@
+{
+  "head": "e11c4fb94302a33af59bf26c18aa975246e52463",
+  "pr": 232227,
+  "package": "openclaw-2026.12.19.tgz (npm pack --ignore-scripts from built runtime at head e11c4fb); extracted to app/node_modules/openclaw, dependencies linked from build tree node_modules",
+  "cli": {
+    "stable": {
+      "status": 0,
+      "root": "C:\\Users\\lucien\\proof-231834c\\app\\node_modules\\openclaw",
+      "installKind": "package",
+      "registry": {
+        "latestVersion": "9999.0.0",
+        "tag": "latest"
+      },
+      "availability": {
+        "available": true,
+        "hasGitUpdate": false,
+        "hasRegistryUpdate": true,
+        "latestVersion": "9999.0.0",
+        "gitBehind": null
+      },
+      "mirrorRequests": 1,
+      "mirrorPaths": [
+        "/openclaw"
+      ]
+    },
+    "beta": {
+      "status": 0,
+      "root": "C:\\Users\\lucien\\proof-231834c\\app\\node_modules\\openclaw",
+      "installKind": "package",
+      "registry": {
+        "latestVersion": "9999.1.0-beta.1",
+        "tag": "beta"
+      },
+      "availability": {
+        "available": true,
+        "hasGitUpdate": false,
+        "hasRegistryUpdate": true,
+        "latestVersion": "9999.1.0-beta.1",
+        "gitBehind": null
+      },
+      "mirrorRequests": 2,
+      "mirrorPaths": [
+        "/openclaw",
+        "/openclaw"
+      ]
+    }
+  },
+  "gateway": {
+    "refresh-stable": {
+      "rpc": {
+        "status": 0,
+        "json": {
+          "sentinel": null,
+          "updateAvailable": {
+            "currentVersion": "2026.12.19",
+            "latestVersion": "9999.0.0",
+            "channel": "latest"
+          },
+          "effectiveChannel": "stable",
+          "schedule": {
+            "channel": "stable",
+            "autoEnabled": false,
+            "install": {
+              "kind": "package"
+            },
+            "target": {
+              "kind": "package",
+              "version": "9999.0.0"
+            }
+          }
+        },
+        "stderr": ""
+      },
+      "mirrorRequests": 1,
+      "mirrorPaths": [
+        "/openclaw"
+      ],
+      "log": []
+    },
+    "refresh-beta": {
+      "rpc": {
+        "status": 0,
+        "json": {
+          "sentinel": null,
+          "updateAvailable": {
+            "currentVersion": "2026.12.19",
+            "latestVersion": "9999.1.0-beta.1",
+            "channel": "beta"
+          },
+          "effectiveChannel": "beta",
+          "schedule": {
+            "channel": "beta",
+            "autoEnabled": false,
+            "install": {
+              "kind": "package"
+            },
+            "target": {
+              "kind": "package",
+              "version": "9999.1.0-beta.1"
+            }
+          }
+        },
+        "stderr": ""
+      },
+      "mirrorRequests": 4,
+      "mirrorPaths": [
+        "/openclaw",
+        "/openclaw",
+        "/openclaw",
+        "/openclaw"
+      ],
+      "log": [
+        "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":\"update available (beta): v9999.1.0-beta.1 (current v2026.12.19). Run: openclaw update\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"26.12.1\",\"hostname\":\"DESKTOP-0M84IKK\",\"date\":\"2026-12-25T03:44:57.855Z\",\"logLevelId\":3,\"logLevelName\":\"INFO\",\"name\":\"{\\\"subsystem"
+      ]
+    },
+    "discover-stable": {
+      "rpc": {
+        "status": 0,
+        "json": {
+          "sentinel": null,
+          "updateAvailable": {
+            "currentVersion": "2026.12.19",
+            "latestVersion": "9999.0.0",
+            "channel": "latest"
+          },
+          "effectiveChannel": "stable",
+          "schedule": {
+            "channel": "stable",
+            "autoEnabled": true,
+            "install": {
+              "kind": "package"
+            },
+            "target": {
+              "kind": "package",
+              "version": "9999.0.0"
+            }
+          }
+        },
+        "stderr": ""
+      },
+      "mirrorRequests": 1,
+      "mirrorPaths": [
+        "/openclaw"
+      ],
+      "log": [
+        "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":\"update available (latest): v9999.0.0 (current v2026.12.19). Run: openclaw update\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"26.12.1\",\"hostname\":\"DESKTOP-0M84IKK\",\"date\":\"2026-12-25T03:45:07.544Z\",\"logLevelId\":3,\"logLevelName\":\"INFO\",\"name\":\"{\\\"subsystem\\\":\\\"",
+        "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":{\"version\":\"9999.0.0\",\"tag\":\"latest\",\"applyAfter\":\"2026-12-25T14:44:15.113Z\"},\"2\":\"auto-update deferred (stable rollout window active)\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"26.12.1\",\"hostname\":\"DESKTOP-0M84IKK\",\"date\":\"2026-12-25T03:45:07.545Z\",\"logLevel"
+      ]
+    }
+  },
+  "hold": {
+    "held": true,
+    "heldEvent": {
+      "n": 1,
+      "method": "GET",
+      "url": "/openclaw",
+      "accept": "application/json",
+      "startedAt": "2026-12-25T03:45:16.753Z",
+      "held": true,
+      "closedAt": null,
+      "closedAfterMs": null
+    },
+    "gatewayPid": 73672,
+    "npmWhileHeld": {
+      "ProcessId": 59088,
+      "ParentProcessId": 73672,
+      "Name": "node.exe",
+      "CommandLine": "C:\\Users\\lucien\\devtools\\node-v26.12.1-win-x64\\node.exe C:\\Users\\lucien\\devtools\\node-v26.12.1-win-x64\\node_modules\\npm\\bin\\npm-cli.js view openclaw@latest version engines.node openclaw.schemaVersions dist.unpackedSize --json --global"
+    },
+    "npmPids": [
+      59088
+    ],
+    "npmGoneAfterStopMs": 4293,
+    "stopMs": 3881,
+    "childExit": {
+      "exitCode": 0
+    },
+    "registryAfterStop": {
+      "requestCount": 1,
+      "events": [
+        {
+          "n": 1,
+          "method": "GET",
+          "url": "/openclaw",
+          "accept": "application/json",
+          "startedAt": "2026-12-25T03:45:16.753Z",
+          "held": true,
+          "closedAt": "2026-12-25T03:45:17.584Z",
+          "closedAfterMs": 831
+        }
+      ]
+    },
+    "filesMentioningMirrorVersion": [],
+    "log": []
+  },
+  "scheduledTask": {
+    "register": {
+      "status": 0,
+      "stdout": "{\"TaskName\":\"OpenClawProof231834\",\"State\":3}",
+      "stderr": ""
+    },
+    "run": {
+      "status": 0,
+      "stdout": "{\"TaskName\":\"OpenClawProof231834\",\"State\":4}",
+      "stderr": ""
+    },
+    "ready": true,
+    "registry": {
+      "requestCount": 1,
+      "events": [
+        {
+          "n": 1,
+          "method": "GET",
+          "url": "/openclaw",
+          "accept": "application/json",
+          "startedAt": "2026-12-25T03:44:14.871Z",
+          "held": false,
+          "closedAt": null,
+          "closedAfterMs": null
+        }
+      ]
+    },
+    "taskState": {
+      "status": 0,
+      "stdout": "{\"TaskName\":\"OpenClawProof231834\",\"State\":4}\r\n{\"LastRunTime\":\"\\/Date(1798170234000)\\/\",\"LastTaskResult\":267009}",
+      "stderr": ""
+    },
+    "processes": {
+      "status": 0,
+      "stdout": "[{\"ProcessId\":46776,\"ParentProcessId\":65072,\"Name\":\"node.exe\",\"CommandLine\":\"\\\"C:\\\\Users\\\\lucien\\\\proof-231834c\\\\R\\u0026D\\\\nodejs\\\\node.exe\\\"  \\\"C:\\\\Users\\\\lucien\\\\proof-231834c\\\\app\\\\node_modules\\\\openclaw\\\\openclaw.mjs\\\" gateway run --port 28796 \"},{\"ProcessId\":62668,\"ParentProcessId\":12880,\"Name\":\"powershell.exe\",\"CommandLine\":\"powershell -NoProfile -Command \\\"Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -like \\u0027*app*node_modules*openclaw*openclaw.mjs*gateway*run*\\u0027 -or $_.CommandLine -like \\u0027*npm-cli.js*\\u0027 } | Select-Object ProcessId,ParentProcessId,Name,CommandLine | ConvertTo-Json -Compress -Depth 3\\\"\"}]",
+      "stderr": ""
+    },
+    "gatewayLog": [
+      "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":\"update available (latest): v9999.0.0 (current v2026.12.19). Run: openclaw update\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"26.12.1\",\"hostname\":\"DESKTOP-0M84IKK\",\"date\":\"2026-12-25T03:44:17.610Z\",\"logLevelId\":3,\"logLevelName\":\"INFO\",\"name\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"parentNames\":[\"openclaw\"]},\"time\":\"2026-12-25T11:44:17.610+08:00\",\"hostname\":\"DESKTOP-0",
+      "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":{\"version\":\"9999.0.0\",\"tag\":\"latest\",\"applyAfter\":\"2026-12-25T19:41:16.037Z\"},\"2\":\"auto-update deferred (stable rollout window active)\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"26.12.1\",\"hostname\":\"DESKTOP-0M84IKK\",\"date\":\"2026-12-25T03:44:17.610Z\",\"logLevelId\":3,\"logLevelName\":\"INFO\",\"name\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"parentNames\":[\"openclaw\"]},\"time\":"
+    ],
+    "gatewayOutTail": [
+      "2026-12-25T11:44:10.015+08:00 [event-loop] main-thread stall: elapsedMs=739 task=\"scheduler:cron-maintenance\" taskMs=739 stallStartMs=1798170248449 stallEndMs=1798170249188 reportedAtMs=1798170250015",
+      "2026-12-25T11:44:10.021+08:00 [event-loop] main-thread stall profile: windowMs=739 windowStartMs=1798170248449 windowEndMs=1798170249188 reportedAtMs=1798170250021 samples=13 intervalMs=25 truncated=false inclusive=[[\"[native]@:0\",13],[\"readSync@node:fs:958\",13],[\"tryReadSync@node:fs:554\",13],[\"read",
+      "2026-12-25T11:44:10.463+08:00 [gateway] startup phase: startup.maintenance.plugin-registry 2136.3ms total=15038.0ms rssMb=1152.1 heapUsedMb=330.3 workers=14 workerHeapSamples=10/14 workerHeapMb=322.5 workerHeapSource=cached",
+      "2026-12-25T11:44:10.463+08:00 [gateway] startup phase: post-ready.startup-maintenance 2137.7ms total=15038.7ms rssMb=1152.1 heapUsedMb=330.4 workers=14 workerHeapSamples=10/14 workerHeapMb=322.5 workerHeapSource=cached",
+      "2026-12-25T11:44:11.355+08:00 [cron/maintenance] Session registry maintenance completed",
+      "2026-12-25T11:44:17.610+08:00 [gateway] update available (latest): v9999.0.0 (current v2026.12.19). Run: openclaw update",
+      "2026-12-25T11:44:17.611+08:00 [gateway] auto-update deferred (stable rollout window active)",
+      ""
+    ],
+    "filesMentioningMirrorVersion": [
+      "<root>/task/gateway.log",
+      "<root>/task/gateway.out",
+      "<root>/task/registry.log",
+      "<root>/task/state/state/openclaw.sqlite-wal"
+    ],
+    "statusRpc": "{\n  \"sentinel\": null,\n  \"updateAvailable\": {\n    \"currentVersion\": \"2026.12.19\",\n    \"latestVersion\": \"9999.0.0\",\n    \"channel\": \"latest\"\n  },\n  \"effectiveChannel\": \"stable\",\n  \"schedule\": {\n    \"channel\": \"stable\",\n    \"autoEnabled\": true,\n    \"install\": {\n      \"kind\": \"package\"\n    },\n    \"target\": {\n      \"kind\": \"package\",\n      \"version\": \"9999.0.0\"\n    }\n  }\n}\n"
+  },
+  "dockerLanes": [
+    "pnpm test:docker:update-restart-auth",
+    "pnpm test:docker:published-upgrade-survivor"
+  ],
+  "dockerLanesStatus": "not run: docker unavailable on this host"
+}
