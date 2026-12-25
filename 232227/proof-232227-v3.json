@@ -125,5 +125,41 @@
       "registryRequest": null
     }
   },
-  "tests": {}
+  "dockerPublishedUpgrade": {
+    "lane": "published-upgrade-survivor",
+    "command": "OPENCLAW_UPGRADE_SURVIVOR_BASELINE_SPEC=openclaw@2026.12.20 node scripts/test-docker-all.mjs --lanes=published-upgrade-survivor",
+    "runId": "20261225T093434Z",
+    "status": "passed",
+    "elapsedSeconds": 380,
+    "environment": "Docker 26.1.5 (overlay2) in WSL2 Debian 13",
+    "testedCommit": "41298edf6cb8c24f46f0f5237941ab6658be4018",
+    "publishedBaseline": "openclaw@2026.12.20 installed via npm (35s)",
+    "candidate": "openclaw@2026.12.19 tarball built from 41298edf (allowUnreleasedChangelog)",
+    "updateRoute": "openclaw update --tag file:/tmp/openclaw-current.tgz --yes --json --no-restart",
+    "nativeServiceDefinition": "container manual restart (updateRestartMode=manual); no native init service",
+    "servingBuild": "installed-package-identity passed; candidate tarball identity verified",
+    "trialOutcome": "package-update-command wrapper-exit=0 elapsed=130s; update-candidate passed 183s; doctor passed 60s; gateway-start 27s; healthz=1s; readyz=1s; status=2s",
+    "schema": "assert-automatic-migration passed",
+    "seededData": "seed-state, missing-load-path seed, plugin dependency debris and legacy runtime-deps symlink repairs, mobile pairing, prepublish plugin registry all survived",
+    "tSequence": "T = openclaw@2026.12.20 baseline; T+1 = candidate 2026.12.19 tarball applied (wrapper-exit 0); T+2 not exercised by base scenario (idempotence=n/a)",
+    "nativeServiceCoverage": "container manual restart covered; Linux systemd, macOS LaunchAgent, OpenClaw-installed Windows Scheduled Task not run in this lane"
+  },
+  "tests": {
+    "redOnA1deca6b": [
+      "update-check.test.ts: 3 failed (prefix launcher probe, PATH npm.exe selection, once-per-lookup budgeted probe)",
+      "update-startup.campaign-apply-error.test.ts: 2 failed (spawn path -404 logged HTTP 404; launch UNKNOWN logged registry lookup failed)"
+    ],
+    "greenOn41298edf": {
+      "update-check.test.ts": "39/39",
+      "update-startup.campaign-apply-error.test.ts": "16/16",
+      "target-package.test.ts": "12/12",
+      "update-startup.test.ts": "43/43",
+      "node-npm.test.ts": "passed",
+      "update-startup-refresh.test.ts": "passed",
+      "prepare-failure.test.ts": "28 pre-existing Windows symlink EPERM failures in prepare.test-support.ts:67 (unrelated)",
+      "tsgoCore": "exit 0",
+      "oxlint": "0 warnings, 0 errors",
+      "oxfmt": "clean"
+    }
+  }
 }
