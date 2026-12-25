@@ -5,7 +5,7 @@
   "cli": {
     "stable": {
       "status": 0,
-      "root": "C:\\Users\\lucien\\proof-231834c\\app\\node_modules\\openclaw",
+      "root": "C:\\Users\\user\\proof-231834c\\app\\node_modules\\openclaw",
       "installKind": "package",
       "registry": {
         "latestVersion": "9999.0.0",
@@ -25,7 +25,7 @@
     },
     "beta": {
       "status": 0,
-      "root": "C:\\Users\\lucien\\proof-231834c\\app\\node_modules\\openclaw",
+      "root": "C:\\Users\\user\\proof-231834c\\app\\node_modules\\openclaw",
       "installKind": "package",
       "registry": {
         "latestVersion": "9999.1.0-beta.1",
@@ -165,7 +165,7 @@
       "ProcessId": 59088,
       "ParentProcessId": 73672,
       "Name": "node.exe",
-      "CommandLine": "C:\\Users\\lucien\\devtools\\node-v26.12.1-win-x64\\node.exe C:\\Users\\lucien\\devtools\\node-v26.12.1-win-x64\\node_modules\\npm\\bin\\npm-cli.js view openclaw@latest version engines.node openclaw.schemaVersions dist.unpackedSize --json --global"
+      "CommandLine": "C:\\Users\\user\\devtools\\node-v26.12.1-win-x64\\node.exe C:\\Users\\user\\devtools\\node-v26.12.1-win-x64\\node_modules\\npm\\bin\\npm-cli.js view openclaw@latest version engines.node openclaw.schemaVersions dist.unpackedSize --json --global"
     },
     "npmPids": [
       59088
@@ -227,7 +227,7 @@
     },
     "processes": {
       "status": 0,
-      "stdout": "[{\"ProcessId\":46776,\"ParentProcessId\":65072,\"Name\":\"node.exe\",\"CommandLine\":\"\\\"C:\\\\Users\\\\lucien\\\\proof-231834c\\\\R\\u0026D\\\\nodejs\\\\node.exe\\\"  \\\"C:\\\\Users\\\\lucien\\\\proof-231834c\\\\app\\\\node_modules\\\\openclaw\\\\openclaw.mjs\\\" gateway run --port 28796 \"},{\"ProcessId\":62668,\"ParentProcessId\":12880,\"Name\":\"powershell.exe\",\"CommandLine\":\"powershell -NoProfile -Command \\\"Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -like \\u0027*app*node_modules*openclaw*openclaw.mjs*gateway*run*\\u0027 -or $_.CommandLine -like \\u0027*npm-cli.js*\\u0027 } | Select-Object ProcessId,ParentProcessId,Name,CommandLine | ConvertTo-Json -Compress -Depth 3\\\"\"}]",
+      "stdout": "[{\"ProcessId\":46776,\"ParentProcessId\":65072,\"Name\":\"node.exe\",\"CommandLine\":\"\\\"C:\\\\Users\\\\user\\\\proof-231834c\\\\R\\u0026D\\\\nodejs\\\\node.exe\\\"  \\\"C:\\\\Users\\\\user\\\\proof-231834c\\\\app\\\\node_modules\\\\openclaw\\\\openclaw.mjs\\\" gateway run --port 28796 \"},{\"ProcessId\":62668,\"ParentProcessId\":12880,\"Name\":\"powershell.exe\",\"CommandLine\":\"powershell -NoProfile -Command \\\"Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -like \\u0027*app*node_modules*openclaw*openclaw.mjs*gateway*run*\\u0027 -or $_.CommandLine -like \\u0027*npm-cli.js*\\u0027 } | Select-Object ProcessId,ParentProcessId,Name,CommandLine | ConvertTo-Json -Compress -Depth 3\\\"\"}]",
       "stderr": ""
     },
     "gatewayLog": [
