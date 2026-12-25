@@ -1,0 +1,550 @@
+{
+  "head": "377ad41e163a47be600de51f79e47007c4b10f6b",
+  "beforeHead": "79c6ed64161b3453ce086072e02c77fc914dd01a",
+  "baseHead": "f86b0920b1e7",
+  "environment": {
+    "node": "v26.12.1",
+    "platform": "win32",
+    "os": "x64",
+    "generatedAt": "2026-12-25T22:27:58.752Z"
+  },
+  "offlineCache": {
+    "before": {
+      "selection": {
+        "ok": false,
+        "error": "Error: npm view failed: ENOTCACHED\nrequest to http://127.0.0.1:28797/openclaw failed: cache mode is 'only-if-cached' but no cached response is available."
+      },
+      "staging": {},
+      "stagingIndependent": {
+        "ok": true,
+        "version": "9999.0.0",
+        "archive": []
+      },
+      "npm": [
+        {
+          "argv": [
+            "view",
+            "openclaw@latest",
+            "version",
+            "engines.node"
+          ],
+          "registry": null,
+          "cache": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-npm-metadata-8d251c19-5866-4754-bddd-c78ddb11ef95-ZPl5kt",
+          "logsDir": null
+        },
+        {
+          "argv": [
+            "pack",
+            "openclaw@9999.0.0",
+            "--ignore-scripts",
+            "--quiet"
+          ],
+          "registry": null,
+          "cache": null,
+          "logsDir": null
+        },
+        {
+          "argv": [
+            "--version"
+          ],
+          "registry": null,
+          "cache": null,
+          "logsDir": null
+        },
+        {
+          "argv": [
+            "install",
+            "--global=false",
+            "--location=project",
+            "--workspaces=false"
+          ],
+          "registry": null,
+          "cache": null,
+          "logsDir": null
+        }
+      ]
+    },
+    "after": {
+      "selection": {
+        "ok": true,
+        "spec": "openclaw@9999.0.0",
+        "version": "9999.0.0",
+        "kind": "package"
+      },
+      "staging": {
+        "ok": true,
+        "version": "9999.0.0",
+        "archive": []
+      },
+      "npm": [
+        {
+          "argv": [
+            "view",
+            "openclaw@latest",
+            "version",
+            "engines.node"
+          ],
+          "registry": null,
+          "cache": null,
+          "logsDir": null
+        },
+        {
+          "argv": [
+            "pack",
+            "openclaw@9999.0.0",
+            "--ignore-scripts",
+            "--quiet"
+          ],
+          "registry": null,
+          "cache": null,
+          "logsDir": null
+        },
+        {
+          "argv": [
+            "--version"
+          ],
+          "registry": null,
+          "cache": null,
+          "logsDir": null
+        },
+        {
+          "argv": [
+            "install",
+            "--global=false",
+            "--location=project",
+            "--workspaces=false"
+          ],
+          "registry": null,
+          "cache": null,
+          "logsDir": null
+        }
+      ]
+    }
+  },
+  "customLauncher": {
+    "before": {
+      "selection": {
+        "ok": false,
+        "error": "Error: TimeoutError: request timed out"
+      },
+      "staging": {},
+      "stagingIndependent": {
+        "ok": true,
+        "version": "9999.0.0",
+        "archive": []
+      },
+      "registryRequests": 4,
+      "registryEvents": [
+        "GET /npm",
+        "GET /openclaw",
+        "GET /openclaw",
+        "GET /openclaw-9999.0.0.tgz"
+      ],
+      "npm": [
+        {
+          "argv": [
+            "view",
+            "openclaw@latest",
+            "version",
+            "engines.node"
+          ],
+          "registry": null,
+          "cache": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-npm-metadata-fd1893e4-b691-4bf6-b9d9-3faec0d267ea-3t970H",
+          "logsDir": null
+        },
+        {
+          "argv": [
+            "pack",
+            "openclaw@9999.0.0",
+            "--ignore-scripts",
+            "--quiet"
+          ],
+          "registry": "http://127.0.0.1:28797/",
+          "cache": null,
+          "logsDir": null
+        },
+        {
+          "argv": [
+            "--version"
+          ],
+          "registry": "http://127.0.0.1:28797/",
+          "cache": null,
+          "logsDir": null
+        },
+        {
+          "argv": [
+            "install",
+            "--global=false",
+            "--location=project",
+            "--workspaces=false"
+          ],
+          "registry": "http://127.0.0.1:28797/",
+          "cache": null,
+          "logsDir": null
+        }
+      ]
+    },
+    "after": {
+      "selection": {
+        "ok": true,
+        "spec": "openclaw@9999.0.0",
+        "version": "9999.0.0",
+        "kind": "package"
+      },
+      "staging": {
+        "ok": true,
+        "version": "9999.0.0",
+        "archive": []
+      },
+      "registryRequests": 4,
+      "registryEvents": [
+        "GET /openclaw",
+        "GET /openclaw",
+        "GET /openclaw",
+        "GET /openclaw-9999.0.0.tgz"
+      ],
+      "npm": [
+        {
+          "argv": [
+            "view",
+            "openclaw@latest",
+            "version",
+            "engines.node"
+          ],
+          "registry": "http://127.0.0.1:28797/",
+          "cache": null,
+          "logsDir": null
+        },
+        {
+          "argv": [
+            "pack",
+            "openclaw@9999.0.0",
+            "--ignore-scripts",
+            "--quiet"
+          ],
+          "registry": "http://127.0.0.1:28797/",
+          "cache": null,
+          "logsDir": null
+        },
+        {
+          "argv": [
+            "--version"
+          ],
+          "registry": "http://127.0.0.1:28797/",
+          "cache": null,
+          "logsDir": null
+        },
+        {
+          "argv": [
+            "install",
+            "--global=false",
+            "--location=project",
+            "--workspaces=false"
+          ],
+          "registry": "http://127.0.0.1:28797/",
+          "cache": null,
+          "logsDir": null
+        }
+      ]
+    }
+  },
+  "statusLogs": {
+    "before": {
+      "status": 0,
+      "elapsedMs": 7182,
+      "registryError": "TimeoutError: request timed out",
+      "added": [
+        "f operator-logs/2026-12-25T21_57_36_974Z-debug-0.log 923",
+        "f operator-logs/2026-12-25T21_57_37_095Z-debug-0.log 919",
+        "f operator-logs/2026-12-25T21_57_37_265Z-debug-0.log 957"
+      ],
+      "operatorLogs": [
+        "f 2026-12-25T21_57_36_974Z-debug-0.log 923",
+        "f 2026-12-25T21_57_37_095Z-debug-0.log 919",
+        "f 2026-12-25T21_57_37_265Z-debug-0.log 957"
+      ],
+      "npm": [
+        {
+          "event": "npm-cli",
+          "npm": "STOCK_TRACE",
+          "argv": [
+            "root",
+            "-g"
+          ],
+          "cache": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-update-probe-6c4f3c57-904b-494c-9b7f-2cdec4f0cc87-k6jV1c",
+          "logsDir": null,
+          "registry": null
+        },
+        {
+          "event": "npm-cli",
+          "npm": "STOCK_TRACE",
+          "argv": [
+            "prefix",
+            "-g"
+          ],
+          "cache": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-update-probe-72541f30-9d3e-4b9d-a93a-bc78f40179f4-eoMl2N",
+          "logsDir": null,
+          "registry": null
+        },
+        {
+          "event": "npm-cli",
+          "npm": "STOCK_TRACE",
+          "argv": [
+            "view",
+            "openclaw@latest",
+            "version"
+          ],
+          "cache": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-npm-metadata-922285bb-efea-4aac-9380-25a7fbbf7155-Aw8syW",
+          "logsDir": null,
+          "registry": null
+        }
+      ]
+    },
+    "after": {
+      "status": 0,
+      "elapsedMs": 7214,
+      "registryError": "TimeoutError: request timed out",
+      "added": [],
+      "operatorLogs": [],
+      "npm": [
+        {
+          "event": "npm-cli",
+          "npm": "STOCK_TRACE",
+          "argv": [
+            "root",
+            "-g"
+          ],
+          "cache": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-update-probe-345c206a-847c-42a6-b5d2-da1392bc3e49-UZO2Hd",
+          "logsDir": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-update-probe-345c206a-847c-42a6-b5d2-da1392bc3e49-UZO2Hd\\logs",
+          "registry": null
+        },
+        {
+          "event": "npm-cli",
+          "npm": "STOCK_TRACE",
+          "argv": [
+            "prefix",
+            "-g"
+          ],
+          "cache": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-update-probe-109d6144-38a2-4968-8e4b-55f9359c4b4e-P5aAyG",
+          "logsDir": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-update-probe-109d6144-38a2-4968-8e4b-55f9359c4b4e-P5aAyG\\logs",
+          "registry": null
+        },
+        {
+          "event": "npm-cli",
+          "npm": "STOCK_TRACE",
+          "argv": [
+            "view",
+            "openclaw@latest",
+            "version"
+          ],
+          "cache": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-npm-metadata-6af2389b-e752-4b44-a30e-7739604318cd-hdpY9G",
+          "logsDir": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-npm-metadata-6af2389b-e752-4b44-a30e-7739604318cd-hdpY9G\\logs",
+          "registry": null
+        }
+      ]
+    }
+  },
+  "installedLauncherStatus": {
+    "before": {
+      "status": 0,
+      "elapsedMs": 11031,
+      "latestVersion": null,
+      "registryError": "TimeoutError: request timed out",
+      "registryRequests": 0,
+      "registryEvents": [],
+      "npm": [
+        {
+          "argv": [
+            "root",
+            "-g"
+          ],
+          "registry": "http://127.0.0.1:28797/",
+          "cache": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-update-probe-2c99e445-2005-4784-aaa3-3b1f9894783c-sbx5MC",
+          "logsDir": null
+        },
+        {
+          "argv": [
+            "prefix",
+            "-g"
+          ],
+          "registry": null,
+          "cache": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-update-probe-3e0a9bbd-2b84-4a67-8a21-d8a7d191bf3f-8mLjF3",
+          "logsDir": null
+        },
+        {
+          "argv": [
+            "view",
+            "openclaw@latest",
+            "version"
+          ],
+          "registry": null,
+          "cache": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-npm-metadata-0bb5e025-aa79-495e-8435-9f9c4e4c0177-eQNZpA",
+          "logsDir": null
+        }
+      ]
+    },
+    "after": {
+      "status": 0,
+      "elapsedMs": 2656,
+      "latestVersion": "9999.0.0",
+      "registryError": null,
+      "registryRequests": 1,
+      "registryEvents": [
+        "GET /openclaw"
+      ],
+      "npm": [
+        {
+          "argv": [
+            "root",
+            "-g"
+          ],
+          "registry": "http://127.0.0.1:28797/",
+          "cache": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-update-probe-7ee9940c-d167-41e2-a6c8-9f1e47e79550-nJFHEe",
+          "logsDir": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-update-probe-7ee9940c-d167-41e2-a6c8-9f1e47e79550-nJFHEe\\logs"
+        },
+        {
+          "argv": [
+            "prefix",
+            "-g"
+          ],
+          "registry": null,
+          "cache": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-update-probe-19d9ab9b-a10a-4d50-9e00-eabfeeb66e3f-tk4GdD",
+          "logsDir": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-update-probe-19d9ab9b-a10a-4d50-9e00-eabfeeb66e3f-tk4GdD\\logs"
+        },
+        {
+          "argv": [
+            "view",
+            "openclaw@latest",
+            "version"
+          ],
+          "registry": "http://127.0.0.1:28797/",
+          "cache": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-npm-metadata-92642d01-97d7-410e-870f-5e350f958490-nQe6Jv",
+          "logsDir": "<home>\\AppData\\Local\\Temp\\openclaw\\openclaw-npm-metadata-92642d01-97d7-410e-870f-5e350f958490-nQe6Jv\\logs"
+        }
+      ]
+    }
+  },
+  "tests": {
+    "suites": {
+      "update-check.test.ts + update-startup-refresh.test.ts + update-startup.campaign-apply-error.test.ts": "100/100",
+      "target-package.test.ts": "14/14",
+      "update-dry-run-state.process.test.ts timeout case": "1/1"
+    },
+    "checks": {
+      "pnpm tsgo:core": "exit 0",
+      "oxlint": "0 warnings / 0 errors",
+      "oxfmt": "clean"
+    }
+  },
+  "systemd": {
+    "summary": [
+      "install_status=0",
+      "service_install_status=0",
+      "unit_user=openclaw-gateway-proof231834f.service",
+      "unit_system=none",
+      "fragment=<home>/.config/systemd/user/openclaw-gateway-proof231834f.service",
+      "ready=1",
+      "update_log_lines=2",
+      "update_status_rc=0",
+      "uninstall_status=1",
+      "done"
+    ],
+    "unit": [
+      "[Unit]",
+      "Description=OpenClaw Gateway (profile: proof231834f)",
+      "After=network-online.target",
+      "Wants=network-online.target",
+      "StartLimitBurst=10",
+      "StartLimitIntervalSec=300",
+      "",
+      "[Service]",
+      "ExecStart=/usr/bin/node --max-old-space-size=8192 <home>/proof-systemd2/app/node_modules/openclaw/dist/index.js gateway --port 28791",
+      "Restart=always",
+      "RestartSec=5",
+      "RestartPreventExitStatus=78",
+      "TimeoutStopSec=330",
+      "TimeoutStartSec=30",
+      "SuccessExitStatus=0 143",
+      "OOMPolicy=continue",
+      "KillMode=mixed",
+      "Delegate=yes"
+    ],
+    "execStart": "ExecStart={ path=/usr/bin/node ; argv[]=/usr/bin/node --max-old-space-size=8192 <home>/proof-systemd2/app/node_modules/openclaw/dist/index.js gateway --port 28791 ; ignore_errors=no ; start_time=[Sat 2026-12-26 06:22:01 CST] ; stop_time=[n/a] ; pid=1522 ; code=(null) ; status=0/0 }",
+    "activeState": "ActiveState=active",
+    "subState": "SubState=running",
+    "updateStatusRc": "update_status_rc=0",
+    "updateLogLines": [
+      "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":\"update available (latest): v9999.0.0 (current v2026.12.19). Run: openclaw --profile proof231834f update\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"24.22.2\",\"hostname\":\"<host>\",\"date\":\"2026-",
+      "{\"0\":\"{\\\"subsystem\\\":\\\"gateway\\\"}\",\"1\":{\"version\":\"9999.0.0\",\"tag\":\"latest\",\"applyAfter\":\"2026-12-26T12:50:35.315Z\"},\"2\":\"auto-update deferred (stable rollout window active)\",\"_meta\":{\"runtime\":\"node\",\"runtimeVersion\":\"24.22.2\",\"hostname\":\""
+    ],
+    "updateAvailable": {
+      "currentVersion": "2026.12.19",
+      "latestVersion": "9999.0.0",
+      "channel": "latest"
+    },
+    "scheduleTarget": {
+      "kind": "package",
+      "version": "9999.0.0"
+    },
+    "cleanup": "systemd user unit disabled + removed after capture"
+  },
+  "docker": {
+    "passLine": "Upgrade survivor Docker E2E passed baseline=openclaw@2026.12.20 scenario=base candidate=2026.12.19 updateRestartMode=manual idempotence=n/as startup=24s updateRestart=manuals healthz=1s readyz=1s status=2s.",
+    "statusLine": "==> [published-upgrade-survivor] finished: 2026-12-25T22:27:49Z status=0",
+    "phases": [
+      "install-baseline passed 35s (total 36s)",
+      "package-update-command launch attempted",
+      "package-update-command wrapper-exit=0 elapsed=133s",
+      "update-candidate passed 185s (total 273s)",
+      "gateway-probes passed 0s (total 368s)",
+      "gateway-status passed 1s (total 369s)"
+    ],
+    "candidateTarball": "openclaw-current.tgz (package-openclaw-for-docker.mjs, 97,490,015 bytes, integrity passed)",
+    "baseline": "openclaw@2026.12.20",
+    "selectedSha": "377ad41e163a47be600de51f79e47007c4b10f6b"
+  },
+  "windowsService": {
+    "install": {
+      "action": "install",
+      "ok": true,
+      "result": "installed",
+      "message": "Gateway service installed. Runtime readiness has not been checked; startup may still be in progress. Run openclaw --profile proof231834f gateway start to wait until it is ready.",
+      "service": {
+        "label": "Scheduled Task",
+        "loaded": true,
+        "loadedText": "registered",
+        "notLoadedText": "missing"
+      }
+    },
+    "taskQuery": {
+      "raw": "null\r\n"
+    },
+    "startStatus": 1,
+    "gatewayReady": true,
+    "updateAvailable": {
+      "currentVersion": "2026.12.19",
+      "latestVersion": "9999.0.0",
+      "channel": "latest"
+    },
+    "scheduleTarget": {
+      "kind": "package",
+      "version": "9999.0.0"
+    },
+    "registryRequests": 1,
+    "gatewayCmd": "@echo off\r\nrem OpenClaw Gateway (profile: proof231834f)\r\nset \"OPENCLAW_SERVICE_MANAGED_ENV_KEYS=NODE_USE_ENV_PROXY,OPENCLAW_DISABLE_BONJOUR,OPENCLAW_SKIP_CANVAS_HOST,OPENCLAW_SKIP_CHANNELS,OPENCLAW_SKIP_CRON\"\r\nset \"HOME=<home>\"\r\nset \"TMPDIR=<home>\\AppData\\Local\\Temp\"\r\nset \"OPENCLAW_STATE_DIR=<home>\\.openclaw-proof231834f\"\r\nset \"OPENCLAW_CONFIG_PATH=<home>/.openclaw-proof231834f/openclaw.json\"\r\nset \"NODE_OPTIONS=\"\r\nset \"OPENCLAW_PROFILE=proof231834f\"\r\nset \"OPENCLAW_GATEWAY_PORT=28791\"\r\nset \"OPENCLAW_SYSTEMD_UNIT=openclaw-gateway-proof231834f.service\"\r\nset \"OPENCLAW_WINDOWS_TASK_NAME=OpenClaw Gateway (proof231834f)\"\r\nset \"OPENCLAW_SERVICE_MARKER=openclaw\"\r\nset \"OPENCLAW_SERVICE_KIND=gateway\"\r\nif not defined OPENCLAW_WINDOWS_TASK_HIDDEN_LAUNCHER set \"OPENCLAW_WINDOWS_TASK_HIDDEN_LAUNCHER=cmd\"\r\n<home>\\proof-231834f\\task-node\\node.exe --max-old-space-size=12001 <home>\\proof-231834f\\app\\node_modules\\openclaw\\dist\\index.js gateway --port 28791 --task-supervisor < NUL\r\n",
+    "note": "Non-elevated session: schtasks /Create with the shipped XML (boot/logon principal) and schtasks /Create /SC ONLOGON both return Access denied; OpenClaw gateway install falls back to the shipped Startup login-item launcher and starts the Gateway, which answered update.status with 9999.0.0."
+  },
+  "redaction": "User home -> <home>, host -> <host>, npm temp paths -> <temp>; no credentials or tenant data.",
+  "checks": {
+    "tests": {
+      "update-check.test.ts + update-startup-refresh.test.ts + update-startup.campaign-apply-error.test.ts": "100/100",
+      "target-package.test.ts": "14/14",
+      "update-dry-run-state.process.test.ts timeout case": "1/1"
+    },
+    "commands": {
+      "pnpm tsgo:core": "exit 0",
+      "oxlint": "0 warnings / 0 errors",
+      "oxfmt": "clean"
+    }
+  }
+}
