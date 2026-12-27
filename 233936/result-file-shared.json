@@ -1,0 +1,327 @@
+{
+  "leg": "file-shared",
+  "at": "2026-12-27T09:29:56.863Z",
+  "nonAdmin": true,
+  "steps": {
+    "search": {
+      "text": "Search memoriesSearchMemory index has pending updates. Results use the last published index.Retry after background indexing, or run: openclaw memory status --index --agent main. Rebuilding uses keyword indexing only and does not call an embedding provider.1 result · keyword searchline 150: the zebraq150 marker sits past line one hundred twenty in this memory filememory/long-log.mdlines 131–156 · memory · score 0.76",
+      "summary": "1 result · keyword search",
+      "warning": "Memory index has pending updates. Results use the last published index.Retry after background indexing, or run: openclaw memory status --index --agent main. Rebuilding uses keyword indexing only and does not call an embedding provider.",
+      "rows": 1,
+      "nonExpandableRows": 0,
+      "detail": "",
+      "match": null,
+      "alert": "",
+      "loadingShown": false,
+      "missingShown": false,
+      "recoveryActionShown": true,
+      "searchAgainShown": false
+    },
+    "detail": {
+      "text": "Search memoriesSearchMemory index has pending updates. Results use the last published index.Retry after background indexing, or run: openclaw memory status --index --agent main. Rebuilding uses keyword indexing only and does not call an embedding provider.1 result · keyword searchline 150: the zebraq150 marker sits past line one hundred twenty in this memory filememory/long-log.mdlines 131–156 · memory · score 0.76line 1: synthetic background line for the proof workspace line 2: synthetic background line for the proof workspace line 3: synthetic background line for the proof workspace line 4: synthetic background line for the proof workspace line 5: synthetic background line for the proof workspace line 6: synthetic background line for the proof workspace line 7: synthetic background line for the proof workspace line 8: synthetic background line for the proof workspace line 9: synthetic background line for the proof workspace line 10: synthetic background line for the proof workspace line 11: synthetic background line for the proof workspace line 12: synthetic background line for the proof workspace line 13: synthetic background line for the proof workspace line 14: synthetic backg",
+      "summary": "1 result · keyword search",
+      "warning": "Memory index has pending updates. Results use the last published index.Retry after background indexing, or run: openclaw memory status --index --agent main. Rebuilding uses keyword indexing only and does not call an embedding provider.",
+      "rows": 1,
+      "nonExpandableRows": 0,
+      "detail": "line 1: synthetic background line for the proof workspace line 2: synthetic background line for the proof workspace line 3: synthetic background line for the proof workspace line 4: synthetic background line for the proof workspace line 5: synthetic background line for the proof workspace line 6: synthetic background line for the proof workspace line 7: synthetic background line for the proof workspace line 8: synthetic background line for the proof workspace line 9: synthetic background line for the proof workspace line 10: synthetic background line for the proof workspace line 11: synthetic ",
+      "match": "line 131: synthetic background line for the proof workspace\nline 132: synthetic background line for the proof workspace\nline 133: synthetic background line for the proof workspace\nline 134: synthetic background line for the proof workspace\nline 135: synthetic background line for the proof workspace\nline 136: synthetic background line for the proof workspace\nline 137: synthetic background line for the proof workspace\nline 138: synthetic background line for the proof workspace\nline 139: synthetic background line for the proof workspace\nline 140: synthetic background line for the proof workspace\nline 141: synthetic background line for the proof workspace\nline 142: synthetic background line for the proof workspace\nline 143: synthetic background line for the proof workspace\nline 144: synthetic background line for the proof workspace\nline 145: synthetic background line for the proof workspace\nline 146: synthetic background line for the proof workspace\nline 147: synthetic background line for the proof workspace\nline 148: synthetic background line for the proof workspace\nline 149: synthetic background line for the proof workspace\nline 150: the zebraq150 marker sits past line one hundred twenty in this memory file\nline 151: synthetic background line for the proof workspace\nline 152: synthetic background line for the proof workspace\nline 153: synthetic background line for the proof workspace\nline 154: synthetic background line for the proof workspace\nline 155: synthetic background line for the proof workspace\nline 156: synthetic background line for the proof workspace",
+      "alert": "",
+      "loadingShown": false,
+      "missingShown": false,
+      "recoveryActionShown": true,
+      "searchAgainShown": false
+    },
+    "controlProbe": {
+      "id": "proof-probe-v2-search",
+      "ok": false,
+      "error": {
+        "code": "UNAVAILABLE",
+        "message": "On a shared Gateway, reading an agent's private memory requires an administrator."
+      }
+    }
+  },
+  "frames": [
+    {
+      "t": 10850,
+      "dir": "c2s",
+      "id": "1:12ba7baf-0ffe-4c50-9313-c1d3d198779e",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "bootstrapToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 10975,
+      "dir": "s2c",
+      "id": "1:12ba7baf-0ffe-4c50-9313-c1d3d198779e",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "bootstrap-token",
+          "role": "operator",
+          "scopes": [
+            "operator.read"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": true
+      }
+    },
+    {
+      "t": 10999,
+      "dir": "c2s",
+      "id": "1:3a0e86fb-5b4a-40cb-a7fe-fa90ec66a626",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.read"
+        ],
+        "auth": [
+          "deviceToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 11009,
+      "dir": "s2c",
+      "id": "1:3a0e86fb-5b4a-40cb-a7fe-fa90ec66a626",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "device-token",
+          "role": "operator",
+          "scopes": [
+            "operator.read"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": false
+      }
+    },
+    {
+      "t": 12134,
+      "dir": "c2s",
+      "id": "21:5aa76678-4696-4576-afdf-e42cca3ce8c6",
+      "method": "memory.search",
+      "params": {
+        "query": "zebraq150",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 12873,
+      "dir": "s2c",
+      "id": "21:5aa76678-4696-4576-afdf-e42cca3ce8c6",
+      "method": "memory.search",
+      "ok": true,
+      "payload": {
+        "agentId": "main",
+        "provider": "none",
+        "searchMode": "fts-only",
+        "stale": true,
+        "warning": "Memory index has pending updates. Results use the last published index.",
+        "action": "Retry after background indexing, or run: openclaw memory status --index --agent main. Rebuilding uses keyword indexing only and does not call an embedding provider.",
+        "resultCount": 1,
+        "results": [
+          {
+            "path": "memory/long-log.md",
+            "startLine": 131,
+            "endLine": 156,
+            "score": 0.7638568600529356,
+            "snippet": "line 150: the zebraq150 marker sits past line one hundred twenty in this memory file",
+            "source": "memory"
+          }
+        ]
+      }
+    },
+    {
+      "t": 14210,
+      "dir": "c2s",
+      "id": "22:f06a46a6-dc30-46a7-96b6-bcc95a037784",
+      "method": "agents.workspace.get",
+      "params": {
+        "agentId": "main",
+        "path": "memory/long-log.md"
+      }
+    },
+    {
+      "t": 14220,
+      "dir": "s2c",
+      "id": "22:f06a46a6-dc30-46a7-96b6-bcc95a037784",
+      "method": "agents.workspace.get",
+      "ok": true,
+      "payload": {
+        "encoding": "utf8",
+        "contentLength": 9517,
+        "lineCount": 161,
+        "markerLine": 150,
+        "containsMarker": true
+      }
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "pageErrors": [],
+  "finalFrames": [
+    {
+      "t": 10850,
+      "dir": "c2s",
+      "id": "1:12ba7baf-0ffe-4c50-9313-c1d3d198779e",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "bootstrapToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 10975,
+      "dir": "s2c",
+      "id": "1:12ba7baf-0ffe-4c50-9313-c1d3d198779e",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "bootstrap-token",
+          "role": "operator",
+          "scopes": [
+            "operator.read"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": true
+      }
+    },
+    {
+      "t": 10999,
+      "dir": "c2s",
+      "id": "1:3a0e86fb-5b4a-40cb-a7fe-fa90ec66a626",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.read"
+        ],
+        "auth": [
+          "deviceToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 11009,
+      "dir": "s2c",
+      "id": "1:3a0e86fb-5b4a-40cb-a7fe-fa90ec66a626",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "device-token",
+          "role": "operator",
+          "scopes": [
+            "operator.read"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": false
+      }
+    },
+    {
+      "t": 12134,
+      "dir": "c2s",
+      "id": "21:5aa76678-4696-4576-afdf-e42cca3ce8c6",
+      "method": "memory.search",
+      "params": {
+        "query": "zebraq150",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 12873,
+      "dir": "s2c",
+      "id": "21:5aa76678-4696-4576-afdf-e42cca3ce8c6",
+      "method": "memory.search",
+      "ok": true,
+      "payload": {
+        "agentId": "main",
+        "provider": "none",
+        "searchMode": "fts-only",
+        "stale": true,
+        "warning": "Memory index has pending updates. Results use the last published index.",
+        "action": "Retry after background indexing, or run: openclaw memory status --index --agent main. Rebuilding uses keyword indexing only and does not call an embedding provider.",
+        "resultCount": 1,
+        "results": [
+          {
+            "path": "memory/long-log.md",
+            "startLine": 131,
+            "endLine": 156,
+            "score": 0.7638568600529356,
+            "snippet": "line 150: the zebraq150 marker sits past line one hundred twenty in this memory file",
+            "source": "memory"
+          }
+        ]
+      }
+    },
+    {
+      "t": 14210,
+      "dir": "c2s",
+      "id": "22:f06a46a6-dc30-46a7-96b6-bcc95a037784",
+      "method": "agents.workspace.get",
+      "params": {
+        "agentId": "main",
+        "path": "memory/long-log.md"
+      }
+    },
+    {
+      "t": 14220,
+      "dir": "s2c",
+      "id": "22:f06a46a6-dc30-46a7-96b6-bcc95a037784",
+      "method": "agents.workspace.get",
+      "ok": true,
+      "payload": {
+        "encoding": "utf8",
+        "contentLength": 9517,
+        "lineCount": 161,
+        "markerLine": 150,
+        "containsMarker": true
+      }
+    }
+  ]
+}
