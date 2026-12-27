@@ -1,0 +1,45 @@
+openclaw: SECURITY WARNING: Node.js 26.12.1 is below the recommended security patch level: JSON.parse can corrupt memory on malformed input (CVE-2026-143945), which can let a remote attacker crash the process or run code; it lacks the December 9, 2026 Node.js security fixes. Upgrade to Node 24.24.0+ on the 24.x line or Node 26.15.1+. Restart all affected Node.js processes after upgrading.
+{
+  "version": 2,
+  "agentId": "main",
+  "providerId": "memory-lancedb",
+  "hits": [
+    {
+      "reference": {
+        "providerId": "memory-lancedb",
+        "id": "3582e630-80ec-49d1-8057-3146b765cdef"
+      },
+      "excerpt": "LanceDB native record: the proof query matches this stored memory.",
+      "score": 1,
+      "source": "memory",
+      "citations": [
+        {
+          "label": "memory-lancedb:3582e630-80ec-49d1-8057-3146b765cdef",
+          "reference": {
+            "providerId": "memory-lancedb",
+            "id": "3582e630-80ec-49d1-8057-3146b765cdef"
+          }
+        }
+      ]
+    },
+    {
+      "reference": {
+        "providerId": "memory-lancedb",
+        "id": "4658eb46-8a8f-40d2-8a1d-7c1d2ccebb31"
+      },
+      "excerpt": "LanceDB native record: second stored memory for the Control UI proof.",
+      "score": 0.9971083866441353,
+      "source": "memory",
+      "citations": [
+        {
+          "label": "memory-lancedb:4658eb46-8a8f-40d2-8a1d-7c1d2ccebb31",
+          "reference": {
+            "providerId": "memory-lancedb",
+            "id": "4658eb46-8a8f-40d2-8a1d-7c1d2ccebb31"
+          }
+        }
+      ]
+    }
+  ],
+  "coverage": "complete"
+}
