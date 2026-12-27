@@ -1,0 +1,213 @@
+{
+  "phase": "base",
+  "at": "2026-12-27T07:18:24.738Z",
+  "urlPath": "/settings/memory/memories",
+  "pluginAssets": [
+    "http://127.0.0.1:28793/assets/plugins/memory-core/30fc3c8136ac9530470dd6f445379ed459f6087de6435515cd7c187f46cb5ea4/index.css",
+    "http://127.0.0.1:28793/assets/plugins/memory-core/30fc3c8136ac9530470dd6f445379ed459f6087de6435515cd7c187f46cb5ea4/index.js",
+    "http://127.0.0.1:28793/assets/plugins/memory-core/30fc3c8136ac9530470dd6f445379ed459f6087de6435515cd7c187f46cb5ea4/index.css",
+    "http://127.0.0.1:28793/assets/plugins/memory-core/30fc3c8136ac9530470dd6f445379ed459f6087de6435515cd7c187f46cb5ea4/index.css"
+  ],
+  "frames": [
+    {
+      "t": 13298,
+      "dir": "c2s",
+      "id": "1:5c6ec742-fb93-4405-a9f7-4f02d880dc41",
+      "method": "connect",
+      "params": {
+        "minProtocol": 4,
+        "maxProtocol": 4,
+        "client": {
+          "id": "openclaw-control-ui",
+          "version": "2026.12.21",
+          "platform": "Win32",
+          "mode": "webchat",
+          "instanceId": "37d805cf-7f8a-490a-a47b-ff6b95f74fa6",
+          "buildId": "2026.12.21-50de026ba7ab-2026-12-27T07-10-31.333Z",
+          "timeZone": "Asia/Macau"
+        },
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "device": {
+          "id": "91cff345df98849521b9848ba3c0c767d3931f0a81c6360546c859c74e3e9ea2",
+          "publicKey": "GvMaecWeorW_nefX9qC9HaunDB38yeqfzhd9VC8JoOQ",
+          "signature": "MRrx8ciGKAnytuWxM7LtD3UQI0kFGqrKkU-hVVNcZYo9MWiXXTLPrxKjyHRa11WSJjlsbp-Ne7McwjLGaIjABw",
+          "signedAt": 1798355900366,
+          "nonce": "de63990f-5ada-47f1-8d41-325e27457ad0"
+        },
+        "caps": [
+          "agent-kind",
+          "approvals",
+          "approval-review-evidence",
+          "template-greeting-pending",
+          "template-scripts",
+          "terminal-offset-seq",
+          "terminal-session-metadata",
+          "terminal-upload-path-style",
+          "tool-events",
+          "compact-tool-events",
+          "google-live-interactions-webrtc",
+          "chat-only-assistant-text",
+          "chat-queue-status",
+          "chat-history-compact-delta-v1",
+          "hello-health-on-demand",
+          "health-summary",
+          "hello-presence-self",
+          "secret-store-owner",
+          "session-scoped-events",
+          "session-editor-attachment-warnings",
+          "session-editor-inline-video",
+          "personal-session-pins",
+          "presence-deltas",
+          "session-search-match-lines",
+          "session-row-deltas",
+          "session-event-field-refs",
+          "roster-message-bodies-optional",
+          "inline-widgets",
+          "invite-pending-profiles",
+          "model-selection-policy",
+          "model-wait-status",
+          "long-operation-receipts-v1",
+          "optional-auth-account-name",
+          "question-form-message",
+          "question-requester-session",
+          "ui-agent-github-settings",
+          "ui-commands",
+          "ultrafast",
+          "update-host-install",
+          "usage-refreshing",
+          "hello-feature-catalog-v1"
+        ],
+        "auth": {
+          "bootstrapToken": "<redacted>"
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+        "locale": "en"
+      }
+    },
+    {
+      "t": 13543,
+      "dir": "c2s",
+      "id": "1:0ec97b8f-1376-437f-aa52-1e563aa92805",
+      "method": "connect",
+      "params": {
+        "minProtocol": 4,
+        "maxProtocol": 4,
+        "client": {
+          "id": "openclaw-control-ui",
+          "version": "2026.12.21",
+          "platform": "Win32",
+          "mode": "webchat",
+          "instanceId": "37d805cf-7f8a-490a-a47b-ff6b95f74fa6",
+          "buildId": "2026.12.21-50de026ba7ab-2026-12-27T07-10-31.333Z",
+          "timeZone": "Asia/Macau"
+        },
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "device": {
+          "id": "91cff345df98849521b9848ba3c0c767d3931f0a81c6360546c859c74e3e9ea2",
+          "publicKey": "GvMaecWeorW_nefX9qC9HaunDB38yeqfzhd9VC8JoOQ",
+          "signature": "LVuh-hbdXz94Jcnin9PUvsOcGMn3W4Blv-Qn3pkq288ehC8fVLaZgDcck4USEHmxz5EXMzG1mFaI7LU3LtCxAw",
+          "signedAt": 1798355900966,
+          "nonce": "aa4b3c3b-24df-4ec6-aa44-ce2d84e63923"
+        },
+        "caps": [
+          "operator-role-refresh",
+          "agent-kind",
+          "approvals",
+          "approval-review-evidence",
+          "template-greeting-pending",
+          "template-scripts",
+          "terminal-offset-seq",
+          "terminal-session-metadata",
+          "terminal-upload-path-style",
+          "tool-events",
+          "compact-tool-events",
+          "google-live-interactions-webrtc",
+          "chat-only-assistant-text",
+          "chat-queue-status",
+          "chat-history-compact-delta-v1",
+          "hello-health-on-demand",
+          "health-summary",
+          "hello-presence-self",
+          "secret-store-owner",
+          "session-scoped-events",
+          "session-editor-attachment-warnings",
+          "session-editor-inline-video",
+          "personal-session-pins",
+          "presence-deltas",
+          "session-search-match-lines",
+          "session-row-deltas",
+          "session-event-field-refs",
+          "roster-message-bodies-optional",
+          "inline-widgets",
+          "invite-pending-profiles",
+          "model-selection-policy",
+          "model-wait-status",
+          "long-operation-receipts-v1",
+          "optional-auth-account-name",
+          "question-form-message",
+          "question-requester-session",
+          "ui-agent-github-settings",
+          "ui-commands",
+          "ultrafast",
+          "update-host-install",
+          "usage-refreshing",
+          "hello-feature-catalog-v1",
+          "hello-feature-catalog-v1:n_zFlmtF998vHTP2G0pMjp5RMGTdIGmd-4LJxsr4f-8"
+        ],
+        "auth": {
+          "deviceToken": "<redacted>"
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+        "locale": "en"
+      }
+    },
+    {
+      "t": 14698,
+      "dir": "c2s",
+      "id": "28:7fb22330-f95a-43b4-b3a7-0eec50f00b2d",
+      "method": "memory.search",
+      "params": {
+        "query": "lancedb",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 14710,
+      "dir": "s2c",
+      "id": "28:7fb22330-f95a-43b4-b3a7-0eec50f00b2d",
+      "method": "memory.search",
+      "ok": false,
+      "error": "memory plugin \"memory-lancedb\" uses the provider runtime; retry memory.search with version: 2"
+    }
+  ],
+  "afterSearch": {
+    "text": "Search memoriesSearchCouldn\u2019t search memories.Retry",
+    "alert": "Couldn\u2019t search memories.Retry",
+    "rows": 0,
+    "nonExpandableRows": 0,
+    "summary": null
+  },
+  "afterDetail": null,
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "pageErrors": []
+}
