@@ -1,0 +1,650 @@
+{
+  "leg": "knowledge-pages",
+  "at": "2026-12-27T10:03:57.299Z",
+  "nonAdmin": false,
+  "steps": {
+    "search": {
+      "text": "Search memoriesSearchCurrent eligible scoped records only. Ranked search is not exhaustive vault listing.2 resultsZebraknow paged record Origin: not recorded; attribution: not recorded. line 1: zebraknow paged record continuation line line 2: zebraknow paged record continuation line line 3: zebraknow paged record continuation line line 4: zebraknow paged record continuation line line 5: zebraknow paged record continuation line line 6: zebraknow paged record continuation line line 7: zebraknow paged record continuation line line 8: zebraknow paged record continuation line line 9: zebraknow paged record continuation line line 10: zebraknow paged record continu243c5e64-b192-423a-ba5f-1b4dc9d46769memory · score 0.00Zebraknow long record Origin: not recorded; attribution: not recorded. line 1: zebraknow synthetic knowledge record line line 2: zebraknow synthetic knowledge record line line 3: zebraknow synthetic knowledge record line line 4: zebraknow synthetic knowledge record line line 5: zebraknow synthetic knowledge record line line 6: zebraknow synthetic knowledge record line line 7: zebraknow synthetic knowledge record line line 8: zebraknow synthetic knowledge record line line 9: ",
+      "summary": "2 results",
+      "warning": "Current eligible scoped records only. Ranked search is not exhaustive vault listing.",
+      "rows": 2,
+      "nonExpandableRows": 0,
+      "detail": "",
+      "match": null,
+      "alert": "",
+      "loadingShown": false,
+      "missingShown": false,
+      "changedShown": false,
+      "adminGuidanceShown": false,
+      "moreAvailableShown": false,
+      "recoveryActionShown": false,
+      "searchAgainShown": false,
+      "fileTextLength": null,
+      "fileLineCount": 0,
+      "fileHasBlankLine": false,
+      "fileFirstLine": null,
+      "fileLastLine": null
+    },
+    "page1": {
+      "text": "Search memoriesSearchCurrent eligible scoped records only. Ranked search is not exhaustive vault listing.2 resultsZebraknow paged record Origin: not recorded; attribution: not recorded. line 1: zebraknow paged record continuation line line 2: zebraknow paged record continuation line line 3: zebraknow paged record continuation line line 4: zebraknow paged record continuation line line 5: zebraknow paged record continuation line line 6: zebraknow paged record continuation line line 7: zebraknow paged record continuation line line 8: zebraknow paged record continuation line line 9: zebraknow paged record continuation line line 10: zebraknow paged record continu243c5e64-b192-423a-ba5f-1b4dc9d46769memory · score 0.00# Zebraknow paged record Origin: not recorded; attribution: not recorded. line 1: zebraknow paged record continuation line line 2: zebraknow paged record continuation line line 3: zebraknow paged record continuation line line 4: zebraknow paged record continuation line line 5: zebraknow paged record continuation line line 6: zebraknow paged record continuation line line 7: zebraknow paged record continuation line line 8: zebraknow paged record continuation line line 9: zebra",
+      "summary": "2 results",
+      "warning": "Current eligible scoped records only. Ranked search is not exhaustive vault listing.",
+      "rows": 2,
+      "nonExpandableRows": 0,
+      "detail": "# Zebraknow paged record Origin: not recorded; attribution: not recorded. line 1: zebraknow paged record continuation line line 2: zebraknow paged record continuation line line 3: zebraknow paged record continuation line line 4: zebraknow paged record continuation line line 5: zebraknow paged record continuation line line 6: zebraknow paged record continuation line line 7: zebraknow paged record continuation line line 8: zebraknow paged record continuation line line 9: zebraknow paged record continuation line line 10: zebraknow paged record continuation line line 11: zebraknow paged record con",
+      "match": null,
+      "alert": "",
+      "loadingShown": false,
+      "missingShown": false,
+      "changedShown": false,
+      "adminGuidanceShown": false,
+      "moreAvailableShown": true,
+      "recoveryActionShown": false,
+      "searchAgainShown": false,
+      "fileTextLength": 4964,
+      "fileLineCount": 100,
+      "fileHasBlankLine": false,
+      "fileFirstLine": "# Zebraknow paged record",
+      "fileLastLine": "line 98: zebraknow paged record continuation line"
+    },
+    "continuationFailed": {
+      "text": "Search memoriesSearchCurrent eligible scoped records only. Ranked search is not exhaustive vault listing.2 resultsZebraknow paged record Origin: not recorded; attribution: not recorded. line 1: zebraknow paged record continuation line line 2: zebraknow paged record continuation line line 3: zebraknow paged record continuation line line 4: zebraknow paged record continuation line line 5: zebraknow paged record continuation line line 6: zebraknow paged record continuation line line 7: zebraknow paged record continuation line line 8: zebraknow paged record continuation line line 9: zebraknow paged record continuation line line 10: zebraknow paged record continu243c5e64-b192-423a-ba5f-1b4dc9d46769memory · score 0.00# Zebraknow paged record Origin: not recorded; attribution: not recorded. line 1: zebraknow paged record continuation line line 2: zebraknow paged record continuation line line 3: zebraknow paged record continuation line line 4: zebraknow paged record continuation line line 5: zebraknow paged record continuation line line 6: zebraknow paged record continuation line line 7: zebraknow paged record continuation line line 8: zebraknow paged record continuation line line 9: zebra",
+      "summary": "2 results",
+      "warning": "Current eligible scoped records only. Ranked search is not exhaustive vault listing.",
+      "rows": 2,
+      "nonExpandableRows": 0,
+      "detail": "# Zebraknow paged record Origin: not recorded; attribution: not recorded. line 1: zebraknow paged record continuation line line 2: zebraknow paged record continuation line line 3: zebraknow paged record continuation line line 4: zebraknow paged record continuation line line 5: zebraknow paged record continuation line line 6: zebraknow paged record continuation line line 7: zebraknow paged record continuation line line 8: zebraknow paged record continuation line line 9: zebraknow paged record continuation line line 10: zebraknow paged record continuation line line 11: zebraknow paged record con",
+      "match": null,
+      "alert": "Couldn’t load more of this record.",
+      "loadingShown": false,
+      "missingShown": false,
+      "changedShown": false,
+      "adminGuidanceShown": false,
+      "moreAvailableShown": true,
+      "recoveryActionShown": false,
+      "searchAgainShown": false,
+      "fileTextLength": 4964,
+      "fileLineCount": 100,
+      "fileHasBlankLine": false,
+      "fileFirstLine": "# Zebraknow paged record",
+      "fileLastLine": "line 98: zebraknow paged record continuation line"
+    },
+    "page2": {
+      "text": "Search memoriesSearchCurrent eligible scoped records only. Ranked search is not exhaustive vault listing.2 resultsZebraknow paged record Origin: not recorded; attribution: not recorded. line 1: zebraknow paged record continuation line line 2: zebraknow paged record continuation line line 3: zebraknow paged record continuation line line 4: zebraknow paged record continuation line line 5: zebraknow paged record continuation line line 6: zebraknow paged record continuation line line 7: zebraknow paged record continuation line line 8: zebraknow paged record continuation line line 9: zebraknow paged record continuation line line 10: zebraknow paged record continu243c5e64-b192-423a-ba5f-1b4dc9d46769memory · score 0.00# Zebraknow paged record Origin: not recorded; attribution: not recorded. line 1: zebraknow paged record continuation line line 2: zebraknow paged record continuation line line 3: zebraknow paged record continuation line line 4: zebraknow paged record continuation line line 5: zebraknow paged record continuation line line 6: zebraknow paged record continuation line line 7: zebraknow paged record continuation line line 8: zebraknow paged record continuation line line 9: zebra",
+      "summary": "2 results",
+      "warning": "Current eligible scoped records only. Ranked search is not exhaustive vault listing.",
+      "rows": 2,
+      "nonExpandableRows": 0,
+      "detail": "# Zebraknow paged record Origin: not recorded; attribution: not recorded. line 1: zebraknow paged record continuation line line 2: zebraknow paged record continuation line line 3: zebraknow paged record continuation line line 4: zebraknow paged record continuation line line 5: zebraknow paged record continuation line line 6: zebraknow paged record continuation line line 7: zebraknow paged record continuation line line 8: zebraknow paged record continuation line line 9: zebraknow paged record continuation line line 10: zebraknow paged record continuation line line 11: zebraknow paged record con",
+      "match": null,
+      "alert": "",
+      "loadingShown": false,
+      "missingShown": false,
+      "changedShown": false,
+      "adminGuidanceShown": false,
+      "moreAvailableShown": true,
+      "recoveryActionShown": false,
+      "searchAgainShown": false,
+      "fileTextLength": 10013,
+      "fileLineCount": 200,
+      "fileHasBlankLine": true,
+      "fileFirstLine": "# Zebraknow paged record",
+      "fileLastLine": "line 198: zebraknow paged record continuation line"
+    },
+    "page2Tail": {
+      "lineCount": 200,
+      "blankLineIndex": 102,
+      "aroundBlank": [
+        "line 100: zebraknow paged record continuation line",
+        "",
+        "line 102: zebraknow paged record continuation line"
+      ],
+      "tail": [
+        "line 197: zebraknow paged record continuation line",
+        "line 198: zebraknow paged record continuation line"
+      ]
+    }
+  },
+  "frames": [
+    {
+      "t": 8732,
+      "dir": "c2s",
+      "id": "1:6cb3e352-face-4a35-9b5b-859e976120a8",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "bootstrapToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 8825,
+      "dir": "s2c",
+      "id": "1:6cb3e352-face-4a35-9b5b-859e976120a8",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "bootstrap-token",
+          "role": "operator",
+          "scopes": [
+            "operator.admin",
+            "operator.approvals",
+            "operator.pairing",
+            "operator.questions",
+            "operator.read",
+            "operator.talk.secrets",
+            "operator.write"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": true
+      }
+    },
+    {
+      "t": 8839,
+      "dir": "c2s",
+      "id": "1:a35ef3b3-4652-4c33-9db1-d89a93c02374",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "deviceToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 8846,
+      "dir": "s2c",
+      "id": "1:a35ef3b3-4652-4c33-9db1-d89a93c02374",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "device-token",
+          "role": "operator",
+          "scopes": [
+            "operator.admin",
+            "operator.approvals",
+            "operator.pairing",
+            "operator.questions",
+            "operator.read",
+            "operator.talk.secrets",
+            "operator.write"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": false
+      }
+    },
+    {
+      "t": 9858,
+      "dir": "c2s",
+      "id": "31:411b6083-c58f-4bbc-b872-44029112eb99",
+      "method": "memory.search",
+      "params": {
+        "query": "zebraknow",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 9864,
+      "dir": "s2c",
+      "id": "31:411b6083-c58f-4bbc-b872-44029112eb99",
+      "method": "memory.search",
+      "ok": false,
+      "error": {
+        "code": "INVALID_REQUEST",
+        "message": "memory plugin \"knowledge\" uses the provider runtime; retry memory.search with version: 2"
+      }
+    },
+    {
+      "t": 9873,
+      "dir": "c2s",
+      "id": "32:7f003e0b-7076-4b89-90e8-b9f26651bd34",
+      "method": "memory.search",
+      "params": {
+        "version": 2,
+        "query": "zebraknow",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 10420,
+      "dir": "s2c",
+      "id": "32:7f003e0b-7076-4b89-90e8-b9f26651bd34",
+      "method": "memory.search",
+      "ok": true,
+      "payload": {
+        "version": 2,
+        "agentId": "main",
+        "providerId": "knowledge",
+        "hitCount": 2,
+        "hits": [
+          {
+            "reference": {
+              "providerId": "knowledge",
+              "id": "243c5e64-b192-423a-ba5f-1b4dc9d46769",
+              "revision": "1:71372a407e9275f2e8f75342e18a027249c674fb2fecf37271a19519ddb0dd5a@3dada1d7-5468-4bb2-9261-73e1caa38509"
+            },
+            "excerpt": "Zebraknow paged record\nOrigin: not recorded; attribution: not recorded.\nline 1: zebraknow paged record continuation line\nline 2: zebraknow paged record continuation line\nline 3: zebraknow paged record continuation line\nline 4: zebraknow paged record continuation line\nline 5: zebraknow paged record continuation line\nline 6: zebraknow paged record continuation line\nline 7: zebraknow paged record continuation line\nline 8: zebraknow paged record continuation line\nline 9: zebraknow paged record continuation line\nline 10: zebraknow paged record continu",
+            "score": 0.000002174538629965593,
+            "source": "memory"
+          },
+          {
+            "reference": {
+              "providerId": "knowledge",
+              "id": "8195ac30-cdeb-4c9b-bbc0-f675f2933bb3",
+              "revision": "1:d08ed6152f516c85061dc3c2bfd93773be673111614e5ac2a296c356bcbbc51f@3dada1d7-5468-4bb2-9261-73e1caa38509"
+            },
+            "excerpt": "Zebraknow long record\nOrigin: not recorded; attribution: not recorded.\nline 1: zebraknow synthetic knowledge record line\nline 2: zebraknow synthetic knowledge record line\nline 3: zebraknow synthetic knowledge record line\nline 4: zebraknow synthetic knowledge record line\nline 5: zebraknow synthetic knowledge record line\nline 6: zebraknow synthetic knowledge record line\nline 7: zebraknow synthetic knowledge record line\nline 8: zebraknow synthetic knowledge record line\nline 9: zebraknow synthetic knowledge record line\nline 10: zebraknow synthetic k",
+            "score": 0.000002172176224446187,
+            "source": "memory"
+          }
+        ],
+        "coverage": "complete",
+        "warning": "Current eligible scoped records only. Ranked search is not exhaustive vault listing."
+      }
+    },
+    {
+      "t": 11533,
+      "dir": "c2s",
+      "id": "33:304d18b9-04e9-497c-aee0-1f749f4f1564",
+      "method": "memory.get",
+      "params": {
+        "agentId": "main",
+        "reference": {
+          "providerId": "knowledge",
+          "id": "243c5e64-b192-423a-ba5f-1b4dc9d46769",
+          "revision": "1:71372a407e9275f2e8f75342e18a027249c674fb2fecf37271a19519ddb0dd5a@3dada1d7-5468-4bb2-9261-73e1caa38509"
+        }
+      }
+    },
+    {
+      "t": 11542,
+      "dir": "s2c",
+      "id": "33:304d18b9-04e9-497c-aee0-1f749f4f1564",
+      "method": "memory.get",
+      "ok": true,
+      "payload": {
+        "version": 2,
+        "agentId": "main",
+        "providerId": "knowledge",
+        "status": "ok",
+        "reference": {
+          "providerId": "knowledge",
+          "id": "243c5e64-b192-423a-ba5f-1b4dc9d46769",
+          "revision": "1:71372a407e9275f2e8f75342e18a027249c674fb2fecf37271a19519ddb0dd5a@3dada1d7-5468-4bb2-9261-73e1caa38509"
+        },
+        "text": "# Zebraknow paged record\nOrigin: not recorded; attribution: not recorded.\nline 1: zebraknow paged record continuation line\nline 2: zebraknow paged record continuation line\nline 3: zebraknow paged record continuation line\nline 4: zebraknow paged record continuation line\nline 5: zebraknow paged record continuation line\nline 6: zebraknow paged record continuation line\nline 7: zebraknow paged record continuation line\nline 8: zebraknow paged record continuation line\nline 9: zebraknow paged record continuation line\nline 10: zebraknow paged record continuation line\nline 11: zebraknow paged record continuation line\nline 12: zebraknow paged record continuation line\nline 13: zebraknow paged record continuation line\nline 14: zebraknow paged record continuation line\nline 15: zebraknow paged record continuation line\nline 16: zebraknow paged record continuation line\nline 17: zebraknow paged record continuation line\nline 18: zebraknow paged record continuation line\nline 19: zebraknow paged record continuation line\nline 20: zebraknow paged record continuation line\nline 21: zebraknow paged record continuation line\nline 22: zebraknow paged record continuation line\nline 23: zebraknow paged record continuation line\nline 24: zebraknow paged record continuation line\nline 25: zebraknow paged record continuation line\nline 26: zebraknow paged record continuation line\nline 27: zebraknow paged record continuation line\nline 28: zebraknow paged record continuation line\nline 29: zebraknow paged record continuation line\nline 30: zebraknow paged record continuation line\nline 31: zebraknow paged record continuation line\nline 32: zebraknow paged record continuation line\nline 33: zebraknow paged record continuation line\nline 34: zebraknow paged record continuation line\nline 35: zebraknow paged record continuation line\nline 36: zebraknow paged record continuation line\nline 37: zebraknow paged record continuation line\nline 38: zebraknow paged record continuation line\nline 39: zebraknow paged record continuation line\nline 40: zebraknow paged record continuation line\nline 41: zebraknow paged record continuation line\nline 42: zebraknow paged record continuation line\nline 43: zebraknow paged record continuation line\nline 44: zebraknow paged record continuation line\nline 45: zebraknow paged record continuation line\nline 46: zebraknow paged record continuation line\nline 47: zebraknow paged record continuation line\nline 48: zebraknow paged record continuation line\nline 49: zebraknow paged record continuation line\nline 50: zebraknow paged record continuation line\nline 51: zebraknow paged record continuation line\nline 52: zebraknow paged record continuation line\nline 53: zebraknow paged record continuation line\nline 54: zebraknow paged record continuation line\nline 55: zebraknow paged record continuation line\nline 56: zebraknow paged record continuation line\nline 57: zebraknow paged record continuation line\nline 58: zebraknow paged record continuation line\nline 59: zebraknow paged record continuation line\nline 60: zebraknow paged record continuation line\nline 61: zebraknow paged record continuation line\nline 62: zebraknow paged record continuation line\nline 63: zebraknow paged record continuation line\nline 64: zebraknow paged record continuation line\nline 65: zebraknow paged record continuation line\nline 66: zebraknow paged record continuation line\nline 67: zebraknow paged record continuation line\nline 68: zebraknow paged record continuation line\nline 69: zebraknow paged record continuation line\nline 70: zebraknow paged record continuation line\nline 71: zebraknow paged record continuation line\nline 72: zebraknow paged record continuation line\nline 73: zebraknow paged record continuation line\nline 74: zebraknow paged record continuation line\nline 75: zebraknow paged record continuation line\nline 76: zebraknow paged record continuation line\nline 77: zebraknow paged record continuation line\nline 78: zebraknow paged record continuation line\nline 79: zebraknow paged record continuation line\nline 80: zebraknow paged record continuation line\nline 81: zebraknow paged record continuation line\nline 82: zebraknow paged record continuation line\nline 83: zebraknow paged record continuation line\nline 84: zebraknow paged record continuation line\nline 85: zebraknow paged record continuation line\nline 86: zebraknow paged record continuation line\nline 87: zebraknow paged record continuation line\nline 88: zebraknow paged record continuation line\nline 89: zebraknow paged record continuation line\nline 90: zebraknow paged record continuation line\nline 91: zebraknow paged record continuation line\nline 92: zebraknow paged record continuation line\nline 93: zebraknow paged record continuation line\nline 94: zebraknow paged record continuation line\nline 95: zebraknow paged record continuation line\nline 96: zebraknow paged record continuation line\nline 97: zebraknow paged record continuation line\nline 98: zebraknow paged record continuation line",
+        "truncated": true,
+        "nextFrom": 101,
+        "from": 1,
+        "lines": 100
+      }
+    },
+    {
+      "t": 12151,
+      "dir": "c2s",
+      "id": "34:0e6b0113-2f81-457c-83ef-b0276a957c4c",
+      "method": "memory.get",
+      "params": {
+        "agentId": "main",
+        "reference": {
+          "providerId": "knowledge",
+          "id": "243c5e64-b192-423a-ba5f-1b4dc9d46769",
+          "revision": "1:71372a407e9275f2e8f75342e18a027249c674fb2fecf37271a19519ddb0dd5a@3dada1d7-5468-4bb2-9261-73e1caa38509"
+        },
+        "from": 101
+      }
+    },
+    {
+      "t": 12151,
+      "dir": "s2c",
+      "id": "34:0e6b0113-2f81-457c-83ef-b0276a957c4c",
+      "method": "memory.get",
+      "ok": false,
+      "error": {
+        "code": "UNAVAILABLE",
+        "message": "Injected transient continuation failure (proof harness)"
+      },
+      "synthetic": true
+    },
+    {
+      "t": 12650,
+      "dir": "c2s",
+      "id": "35:243e2d52-eb8f-4686-91ac-fff15e3898b8",
+      "method": "memory.get",
+      "params": {
+        "agentId": "main",
+        "reference": {
+          "providerId": "knowledge",
+          "id": "243c5e64-b192-423a-ba5f-1b4dc9d46769",
+          "revision": "1:71372a407e9275f2e8f75342e18a027249c674fb2fecf37271a19519ddb0dd5a@3dada1d7-5468-4bb2-9261-73e1caa38509"
+        },
+        "from": 101
+      }
+    },
+    {
+      "t": 12657,
+      "dir": "s2c",
+      "id": "35:243e2d52-eb8f-4686-91ac-fff15e3898b8",
+      "method": "memory.get",
+      "ok": true,
+      "payload": {
+        "version": 2,
+        "agentId": "main",
+        "providerId": "knowledge",
+        "status": "ok",
+        "reference": {
+          "providerId": "knowledge",
+          "id": "243c5e64-b192-423a-ba5f-1b4dc9d46769",
+          "revision": "1:71372a407e9275f2e8f75342e18a027249c674fb2fecf37271a19519ddb0dd5a@3dada1d7-5468-4bb2-9261-73e1caa38509"
+        },
+        "text": "line 99: zebraknow paged record continuation line\nline 100: zebraknow paged record continuation line\n\nline 102: zebraknow paged record continuation line\nline 103: zebraknow paged record continuation line\nline 104: zebraknow paged record continuation line\nline 105: zebraknow paged record continuation line\nline 106: zebraknow paged record continuation line\nline 107: zebraknow paged record continuation line\nline 108: zebraknow paged record continuation line\nline 109: zebraknow paged record continuation line\nline 110: zebraknow paged record continuation line\nline 111: zebraknow paged record continuation line\nline 112: zebraknow paged record continuation line\nline 113: zebraknow paged record continuation line\nline 114: zebraknow paged record continuation line\nline 115: zebraknow paged record continuation line\nline 116: zebraknow paged record continuation line\nline 117: zebraknow paged record continuation line\nline 118: zebraknow paged record continuation line\nline 119: zebraknow paged record continuation line\nline 120: zebraknow paged record continuation line\nline 121: zebraknow paged record continuation line\nline 122: zebraknow paged record continuation line\nline 123: zebraknow paged record continuation line\nline 124: zebraknow paged record continuation line\nline 125: zebraknow paged record continuation line\nline 126: zebraknow paged record continuation line\nline 127: zebraknow paged record continuation line\nline 128: zebraknow paged record continuation line\nline 129: zebraknow paged record continuation line\nline 130: zebraknow paged record continuation line\nline 131: zebraknow paged record continuation line\nline 132: zebraknow paged record continuation line\nline 133: zebraknow paged record continuation line\nline 134: zebraknow paged record continuation line\nline 135: zebraknow paged record continuation line\nline 136: zebraknow paged record continuation line\nline 137: zebraknow paged record continuation line\nline 138: zebraknow paged record continuation line\nline 139: zebraknow paged record continuation line\nline 140: zebraknow paged record continuation line\nline 141: zebraknow paged record continuation line\nline 142: zebraknow paged record continuation line\nline 143: zebraknow paged record continuation line\nline 144: zebraknow paged record continuation line\nline 145: zebraknow paged record continuation line\nline 146: zebraknow paged record continuation line\nline 147: zebraknow paged record continuation line\nline 148: zebraknow paged record continuation line\nline 149: zebraknow paged record continuation line\nline 150: zebraknow paged record continuation line\nline 151: zebraknow paged record continuation line\nline 152: zebraknow paged record continuation line\nline 153: zebraknow paged record continuation line\nline 154: zebraknow paged record continuation line\nline 155: zebraknow paged record continuation line\nline 156: zebraknow paged record continuation line\nline 157: zebraknow paged record continuation line\nline 158: zebraknow paged record continuation line\nline 159: zebraknow paged record continuation line\nline 160: zebraknow paged record continuation line\nline 161: zebraknow paged record continuation line\nline 162: zebraknow paged record continuation line\nline 163: zebraknow paged record continuation line\nline 164: zebraknow paged record continuation line\nline 165: zebraknow paged record continuation line\nline 166: zebraknow paged record continuation line\nline 167: zebraknow paged record continuation line\nline 168: zebraknow paged record continuation line\nline 169: zebraknow paged record continuation line\nline 170: zebraknow paged record continuation line\nline 171: zebraknow paged record continuation line\nline 172: zebraknow paged record continuation line\nline 173: zebraknow paged record continuation line\nline 174: zebraknow paged record continuation line\nline 175: zebraknow paged record continuation line\nline 176: zebraknow paged record continuation line\nline 177: zebraknow paged record continuation line\nline 178: zebraknow paged record continuation line\nline 179: zebraknow paged record continuation line\nline 180: zebraknow paged record continuation line\nline 181: zebraknow paged record continuation line\nline 182: zebraknow paged record continuation line\nline 183: zebraknow paged record continuation line\nline 184: zebraknow paged record continuation line\nline 185: zebraknow paged record continuation line\nline 186: zebraknow paged record continuation line\nline 187: zebraknow paged record continuation line\nline 188: zebraknow paged record continuation line\nline 189: zebraknow paged record continuation line\nline 190: zebraknow paged record continuation line\nline 191: zebraknow paged record continuation line\nline 192: zebraknow paged record continuation line\nline 193: zebraknow paged record continuation line\nline 194: zebraknow paged record continuation line\nline 195: zebraknow paged record continuation line\nline 196: zebraknow paged record continuation line\nline 197: zebraknow paged record continuation line\nline 198: zebraknow paged record continuation line",
+        "truncated": true,
+        "nextFrom": 201,
+        "from": 101,
+        "lines": 100
+      }
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "pageErrors": [],
+  "finalFrames": [
+    {
+      "t": 8732,
+      "dir": "c2s",
+      "id": "1:6cb3e352-face-4a35-9b5b-859e976120a8",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "bootstrapToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 8825,
+      "dir": "s2c",
+      "id": "1:6cb3e352-face-4a35-9b5b-859e976120a8",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "bootstrap-token",
+          "role": "operator",
+          "scopes": [
+            "operator.admin",
+            "operator.approvals",
+            "operator.pairing",
+            "operator.questions",
+            "operator.read",
+            "operator.talk.secrets",
+            "operator.write"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": true
+      }
+    },
+    {
+      "t": 8839,
+      "dir": "c2s",
+      "id": "1:a35ef3b3-4652-4c33-9db1-d89a93c02374",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "deviceToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 8846,
+      "dir": "s2c",
+      "id": "1:a35ef3b3-4652-4c33-9db1-d89a93c02374",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "device-token",
+          "role": "operator",
+          "scopes": [
+            "operator.admin",
+            "operator.approvals",
+            "operator.pairing",
+            "operator.questions",
+            "operator.read",
+            "operator.talk.secrets",
+            "operator.write"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": false
+      }
+    },
+    {
+      "t": 9858,
+      "dir": "c2s",
+      "id": "31:411b6083-c58f-4bbc-b872-44029112eb99",
+      "method": "memory.search",
+      "params": {
+        "query": "zebraknow",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 9864,
+      "dir": "s2c",
+      "id": "31:411b6083-c58f-4bbc-b872-44029112eb99",
+      "method": "memory.search",
+      "ok": false,
+      "error": {
+        "code": "INVALID_REQUEST",
+        "message": "memory plugin \"knowledge\" uses the provider runtime; retry memory.search with version: 2"
+      }
+    },
+    {
+      "t": 9873,
+      "dir": "c2s",
+      "id": "32:7f003e0b-7076-4b89-90e8-b9f26651bd34",
+      "method": "memory.search",
+      "params": {
+        "version": 2,
+        "query": "zebraknow",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 10420,
+      "dir": "s2c",
+      "id": "32:7f003e0b-7076-4b89-90e8-b9f26651bd34",
+      "method": "memory.search",
+      "ok": true,
+      "payload": {
+        "version": 2,
+        "agentId": "main",
+        "providerId": "knowledge",
+        "hitCount": 2,
+        "hits": [
+          {
+            "reference": {
+              "providerId": "knowledge",
+              "id": "243c5e64-b192-423a-ba5f-1b4dc9d46769",
+              "revision": "1:71372a407e9275f2e8f75342e18a027249c674fb2fecf37271a19519ddb0dd5a@3dada1d7-5468-4bb2-9261-73e1caa38509"
+            },
+            "excerpt": "Zebraknow paged record\nOrigin: not recorded; attribution: not recorded.\nline 1: zebraknow paged record continuation line\nline 2: zebraknow paged record continuation line\nline 3: zebraknow paged record continuation line\nline 4: zebraknow paged record continuation line\nline 5: zebraknow paged record continuation line\nline 6: zebraknow paged record continuation line\nline 7: zebraknow paged record continuation line\nline 8: zebraknow paged record continuation line\nline 9: zebraknow paged record continuation line\nline 10: zebraknow paged record continu",
+            "score": 0.000002174538629965593,
+            "source": "memory"
+          },
+          {
+            "reference": {
+              "providerId": "knowledge",
+              "id": "8195ac30-cdeb-4c9b-bbc0-f675f2933bb3",
+              "revision": "1:d08ed6152f516c85061dc3c2bfd93773be673111614e5ac2a296c356bcbbc51f@3dada1d7-5468-4bb2-9261-73e1caa38509"
+            },
+            "excerpt": "Zebraknow long record\nOrigin: not recorded; attribution: not recorded.\nline 1: zebraknow synthetic knowledge record line\nline 2: zebraknow synthetic knowledge record line\nline 3: zebraknow synthetic knowledge record line\nline 4: zebraknow synthetic knowledge record line\nline 5: zebraknow synthetic knowledge record line\nline 6: zebraknow synthetic knowledge record line\nline 7: zebraknow synthetic knowledge record line\nline 8: zebraknow synthetic knowledge record line\nline 9: zebraknow synthetic knowledge record line\nline 10: zebraknow synthetic k",
+            "score": 0.000002172176224446187,
+            "source": "memory"
+          }
+        ],
+        "coverage": "complete",
+        "warning": "Current eligible scoped records only. Ranked search is not exhaustive vault listing."
+      }
+    },
+    {
+      "t": 11533,
+      "dir": "c2s",
+      "id": "33:304d18b9-04e9-497c-aee0-1f749f4f1564",
+      "method": "memory.get",
+      "params": {
+        "agentId": "main",
+        "reference": {
+          "providerId": "knowledge",
+          "id": "243c5e64-b192-423a-ba5f-1b4dc9d46769",
+          "revision": "1:71372a407e9275f2e8f75342e18a027249c674fb2fecf37271a19519ddb0dd5a@3dada1d7-5468-4bb2-9261-73e1caa38509"
+        }
+      }
+    },
+    {
+      "t": 11542,
+      "dir": "s2c",
+      "id": "33:304d18b9-04e9-497c-aee0-1f749f4f1564",
+      "method": "memory.get",
+      "ok": true,
+      "payload": {
+        "version": 2,
+        "agentId": "main",
+        "providerId": "knowledge",
+        "status": "ok",
+        "reference": {
+          "providerId": "knowledge",
+          "id": "243c5e64-b192-423a-ba5f-1b4dc9d46769",
+          "revision": "1:71372a407e9275f2e8f75342e18a027249c674fb2fecf37271a19519ddb0dd5a@3dada1d7-5468-4bb2-9261-73e1caa38509"
+        },
+        "text": "# Zebraknow paged record\nOrigin: not recorded; attribution: not recorded.\nline 1: zebraknow paged record continuation line\nline 2: zebraknow paged record continuation line\nline 3: zebraknow paged record continuation line\nline 4: zebraknow paged record continuation line\nline 5: zebraknow paged record continuation line\nline 6: zebraknow paged record continuation line\nline 7: zebraknow paged record continuation line\nline 8: zebraknow paged record continuation line\nline 9: zebraknow paged record continuation line\nline 10: zebraknow paged record continuation line\nline 11: zebraknow paged record continuation line\nline 12: zebraknow paged record continuation line\nline 13: zebraknow paged record continuation line\nline 14: zebraknow paged record continuation line\nline 15: zebraknow paged record continuation line\nline 16: zebraknow paged record continuation line\nline 17: zebraknow paged record continuation line\nline 18: zebraknow paged record continuation line\nline 19: zebraknow paged record continuation line\nline 20: zebraknow paged record continuation line\nline 21: zebraknow paged record continuation line\nline 22: zebraknow paged record continuation line\nline 23: zebraknow paged record continuation line\nline 24: zebraknow paged record continuation line\nline 25: zebraknow paged record continuation line\nline 26: zebraknow paged record continuation line\nline 27: zebraknow paged record continuation line\nline 28: zebraknow paged record continuation line\nline 29: zebraknow paged record continuation line\nline 30: zebraknow paged record continuation line\nline 31: zebraknow paged record continuation line\nline 32: zebraknow paged record continuation line\nline 33: zebraknow paged record continuation line\nline 34: zebraknow paged record continuation line\nline 35: zebraknow paged record continuation line\nline 36: zebraknow paged record continuation line\nline 37: zebraknow paged record continuation line\nline 38: zebraknow paged record continuation line\nline 39: zebraknow paged record continuation line\nline 40: zebraknow paged record continuation line\nline 41: zebraknow paged record continuation line\nline 42: zebraknow paged record continuation line\nline 43: zebraknow paged record continuation line\nline 44: zebraknow paged record continuation line\nline 45: zebraknow paged record continuation line\nline 46: zebraknow paged record continuation line\nline 47: zebraknow paged record continuation line\nline 48: zebraknow paged record continuation line\nline 49: zebraknow paged record continuation line\nline 50: zebraknow paged record continuation line\nline 51: zebraknow paged record continuation line\nline 52: zebraknow paged record continuation line\nline 53: zebraknow paged record continuation line\nline 54: zebraknow paged record continuation line\nline 55: zebraknow paged record continuation line\nline 56: zebraknow paged record continuation line\nline 57: zebraknow paged record continuation line\nline 58: zebraknow paged record continuation line\nline 59: zebraknow paged record continuation line\nline 60: zebraknow paged record continuation line\nline 61: zebraknow paged record continuation line\nline 62: zebraknow paged record continuation line\nline 63: zebraknow paged record continuation line\nline 64: zebraknow paged record continuation line\nline 65: zebraknow paged record continuation line\nline 66: zebraknow paged record continuation line\nline 67: zebraknow paged record continuation line\nline 68: zebraknow paged record continuation line\nline 69: zebraknow paged record continuation line\nline 70: zebraknow paged record continuation line\nline 71: zebraknow paged record continuation line\nline 72: zebraknow paged record continuation line\nline 73: zebraknow paged record continuation line\nline 74: zebraknow paged record continuation line\nline 75: zebraknow paged record continuation line\nline 76: zebraknow paged record continuation line\nline 77: zebraknow paged record continuation line\nline 78: zebraknow paged record continuation line\nline 79: zebraknow paged record continuation line\nline 80: zebraknow paged record continuation line\nline 81: zebraknow paged record continuation line\nline 82: zebraknow paged record continuation line\nline 83: zebraknow paged record continuation line\nline 84: zebraknow paged record continuation line\nline 85: zebraknow paged record continuation line\nline 86: zebraknow paged record continuation line\nline 87: zebraknow paged record continuation line\nline 88: zebraknow paged record continuation line\nline 89: zebraknow paged record continuation line\nline 90: zebraknow paged record continuation line\nline 91: zebraknow paged record continuation line\nline 92: zebraknow paged record continuation line\nline 93: zebraknow paged record continuation line\nline 94: zebraknow paged record continuation line\nline 95: zebraknow paged record continuation line\nline 96: zebraknow paged record continuation line\nline 97: zebraknow paged record continuation line\nline 98: zebraknow paged record continuation line",
+        "truncated": true,
+        "nextFrom": 101,
+        "from": 1,
+        "lines": 100
+      }
+    },
+    {
+      "t": 12151,
+      "dir": "c2s",
+      "id": "34:0e6b0113-2f81-457c-83ef-b0276a957c4c",
+      "method": "memory.get",
+      "params": {
+        "agentId": "main",
+        "reference": {
+          "providerId": "knowledge",
+          "id": "243c5e64-b192-423a-ba5f-1b4dc9d46769",
+          "revision": "1:71372a407e9275f2e8f75342e18a027249c674fb2fecf37271a19519ddb0dd5a@3dada1d7-5468-4bb2-9261-73e1caa38509"
+        },
+        "from": 101
+      }
+    },
+    {
+      "t": 12151,
+      "dir": "s2c",
+      "id": "34:0e6b0113-2f81-457c-83ef-b0276a957c4c",
+      "method": "memory.get",
+      "ok": false,
+      "error": {
+        "code": "UNAVAILABLE",
+        "message": "Injected transient continuation failure (proof harness)"
+      },
+      "synthetic": true
+    },
+    {
+      "t": 12650,
+      "dir": "c2s",
+      "id": "35:243e2d52-eb8f-4686-91ac-fff15e3898b8",
+      "method": "memory.get",
+      "params": {
+        "agentId": "main",
+        "reference": {
+          "providerId": "knowledge",
+          "id": "243c5e64-b192-423a-ba5f-1b4dc9d46769",
+          "revision": "1:71372a407e9275f2e8f75342e18a027249c674fb2fecf37271a19519ddb0dd5a@3dada1d7-5468-4bb2-9261-73e1caa38509"
+        },
+        "from": 101
+      }
+    },
+    {
+      "t": 12657,
+      "dir": "s2c",
+      "id": "35:243e2d52-eb8f-4686-91ac-fff15e3898b8",
+      "method": "memory.get",
+      "ok": true,
+      "payload": {
+        "version": 2,
+        "agentId": "main",
+        "providerId": "knowledge",
+        "status": "ok",
+        "reference": {
+          "providerId": "knowledge",
+          "id": "243c5e64-b192-423a-ba5f-1b4dc9d46769",
+          "revision": "1:71372a407e9275f2e8f75342e18a027249c674fb2fecf37271a19519ddb0dd5a@3dada1d7-5468-4bb2-9261-73e1caa38509"
+        },
+        "text": "line 99: zebraknow paged record continuation line\nline 100: zebraknow paged record continuation line\n\nline 102: zebraknow paged record continuation line\nline 103: zebraknow paged record continuation line\nline 104: zebraknow paged record continuation line\nline 105: zebraknow paged record continuation line\nline 106: zebraknow paged record continuation line\nline 107: zebraknow paged record continuation line\nline 108: zebraknow paged record continuation line\nline 109: zebraknow paged record continuation line\nline 110: zebraknow paged record continuation line\nline 111: zebraknow paged record continuation line\nline 112: zebraknow paged record continuation line\nline 113: zebraknow paged record continuation line\nline 114: zebraknow paged record continuation line\nline 115: zebraknow paged record continuation line\nline 116: zebraknow paged record continuation line\nline 117: zebraknow paged record continuation line\nline 118: zebraknow paged record continuation line\nline 119: zebraknow paged record continuation line\nline 120: zebraknow paged record continuation line\nline 121: zebraknow paged record continuation line\nline 122: zebraknow paged record continuation line\nline 123: zebraknow paged record continuation line\nline 124: zebraknow paged record continuation line\nline 125: zebraknow paged record continuation line\nline 126: zebraknow paged record continuation line\nline 127: zebraknow paged record continuation line\nline 128: zebraknow paged record continuation line\nline 129: zebraknow paged record continuation line\nline 130: zebraknow paged record continuation line\nline 131: zebraknow paged record continuation line\nline 132: zebraknow paged record continuation line\nline 133: zebraknow paged record continuation line\nline 134: zebraknow paged record continuation line\nline 135: zebraknow paged record continuation line\nline 136: zebraknow paged record continuation line\nline 137: zebraknow paged record continuation line\nline 138: zebraknow paged record continuation line\nline 139: zebraknow paged record continuation line\nline 140: zebraknow paged record continuation line\nline 141: zebraknow paged record continuation line\nline 142: zebraknow paged record continuation line\nline 143: zebraknow paged record continuation line\nline 144: zebraknow paged record continuation line\nline 145: zebraknow paged record continuation line\nline 146: zebraknow paged record continuation line\nline 147: zebraknow paged record continuation line\nline 148: zebraknow paged record continuation line\nline 149: zebraknow paged record continuation line\nline 150: zebraknow paged record continuation line\nline 151: zebraknow paged record continuation line\nline 152: zebraknow paged record continuation line\nline 153: zebraknow paged record continuation line\nline 154: zebraknow paged record continuation line\nline 155: zebraknow paged record continuation line\nline 156: zebraknow paged record continuation line\nline 157: zebraknow paged record continuation line\nline 158: zebraknow paged record continuation line\nline 159: zebraknow paged record continuation line\nline 160: zebraknow paged record continuation line\nline 161: zebraknow paged record continuation line\nline 162: zebraknow paged record continuation line\nline 163: zebraknow paged record continuation line\nline 164: zebraknow paged record continuation line\nline 165: zebraknow paged record continuation line\nline 166: zebraknow paged record continuation line\nline 167: zebraknow paged record continuation line\nline 168: zebraknow paged record continuation line\nline 169: zebraknow paged record continuation line\nline 170: zebraknow paged record continuation line\nline 171: zebraknow paged record continuation line\nline 172: zebraknow paged record continuation line\nline 173: zebraknow paged record continuation line\nline 174: zebraknow paged record continuation line\nline 175: zebraknow paged record continuation line\nline 176: zebraknow paged record continuation line\nline 177: zebraknow paged record continuation line\nline 178: zebraknow paged record continuation line\nline 179: zebraknow paged record continuation line\nline 180: zebraknow paged record continuation line\nline 181: zebraknow paged record continuation line\nline 182: zebraknow paged record continuation line\nline 183: zebraknow paged record continuation line\nline 184: zebraknow paged record continuation line\nline 185: zebraknow paged record continuation line\nline 186: zebraknow paged record continuation line\nline 187: zebraknow paged record continuation line\nline 188: zebraknow paged record continuation line\nline 189: zebraknow paged record continuation line\nline 190: zebraknow paged record continuation line\nline 191: zebraknow paged record continuation line\nline 192: zebraknow paged record continuation line\nline 193: zebraknow paged record continuation line\nline 194: zebraknow paged record continuation line\nline 195: zebraknow paged record continuation line\nline 196: zebraknow paged record continuation line\nline 197: zebraknow paged record continuation line\nline 198: zebraknow paged record continuation line",
+        "truncated": true,
+        "nextFrom": 201,
+        "from": 101,
+        "lines": 100
+      }
+    }
+  ]
+}
