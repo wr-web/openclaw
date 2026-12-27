@@ -1,6 +1,6 @@
 {
   "leg": "file-stale",
-  "at": "2026-12-27T09:31:14.764Z",
+  "at": "2026-12-27T10:03:08.297Z",
   "nonAdmin": true,
   "steps": {
     "search": {
@@ -14,8 +14,16 @@
       "alert": "",
       "loadingShown": false,
       "missingShown": false,
+      "changedShown": false,
+      "adminGuidanceShown": false,
+      "moreAvailableShown": false,
       "recoveryActionShown": true,
-      "searchAgainShown": false
+      "searchAgainShown": false,
+      "fileTextLength": null,
+      "fileLineCount": 0,
+      "fileHasBlankLine": false,
+      "fileFirstLine": null,
+      "fileLastLine": null
     },
     "controlProbe": {
       "id": "proof-probe-v2-search",
@@ -28,9 +36,9 @@
   },
   "frames": [
     {
-      "t": 8711,
+      "t": 9490,
       "dir": "c2s",
-      "id": "1:ee2de053-eea0-4314-a312-ba8edeecbdf4",
+      "id": "1:ed5e6a94-9083-4ed4-8544-8e6cb3f76141",
       "method": "connect",
       "params": {
         "client": "openclaw-control-ui",
@@ -51,9 +59,9 @@
       }
     },
     {
-      "t": 8811,
+      "t": 9602,
       "dir": "s2c",
-      "id": "1:ee2de053-eea0-4314-a312-ba8edeecbdf4",
+      "id": "1:ed5e6a94-9083-4ed4-8544-8e6cb3f76141",
       "method": "connect",
       "ok": true,
       "payload": {
@@ -70,9 +78,9 @@
       }
     },
     {
-      "t": 8834,
+      "t": 9619,
       "dir": "c2s",
-      "id": "1:f5799f5c-ca9a-4bb0-94a2-845ee752e1ee",
+      "id": "1:250c4179-76e8-476a-9ed4-96241dcbbc34",
       "method": "connect",
       "params": {
         "client": "openclaw-control-ui",
@@ -87,9 +95,9 @@
       }
     },
     {
-      "t": 8841,
+      "t": 9628,
       "dir": "s2c",
-      "id": "1:f5799f5c-ca9a-4bb0-94a2-845ee752e1ee",
+      "id": "1:250c4179-76e8-476a-9ed4-96241dcbbc34",
       "method": "connect",
       "ok": true,
       "payload": {
@@ -106,9 +114,9 @@
       }
     },
     {
-      "t": 9786,
+      "t": 10695,
       "dir": "c2s",
-      "id": "21:fbe9c120-a5b6-4595-8a97-3db5e1966e75",
+      "id": "21:bc7a022f-dc3e-4d27-824a-9bf452a43940",
       "method": "memory.search",
       "params": {
         "query": "zebraq150",
@@ -116,9 +124,9 @@
       }
     },
     {
-      "t": 10417,
+      "t": 11373,
       "dir": "s2c",
-      "id": "21:fbe9c120-a5b6-4595-8a97-3db5e1966e75",
+      "id": "21:bc7a022f-dc3e-4d27-824a-9bf452a43940",
       "method": "memory.search",
       "ok": true,
       "payload": {
@@ -139,9 +147,9 @@
   "pageErrors": [],
   "finalFrames": [
     {
-      "t": 8711,
+      "t": 9490,
       "dir": "c2s",
-      "id": "1:ee2de053-eea0-4314-a312-ba8edeecbdf4",
+      "id": "1:ed5e6a94-9083-4ed4-8544-8e6cb3f76141",
       "method": "connect",
       "params": {
         "client": "openclaw-control-ui",
@@ -162,9 +170,9 @@
       }
     },
     {
-      "t": 8811,
+      "t": 9602,
       "dir": "s2c",
-      "id": "1:ee2de053-eea0-4314-a312-ba8edeecbdf4",
+      "id": "1:ed5e6a94-9083-4ed4-8544-8e6cb3f76141",
       "method": "connect",
       "ok": true,
       "payload": {
@@ -181,9 +189,9 @@
       }
     },
     {
-      "t": 8834,
+      "t": 9619,
       "dir": "c2s",
-      "id": "1:f5799f5c-ca9a-4bb0-94a2-845ee752e1ee",
+      "id": "1:250c4179-76e8-476a-9ed4-96241dcbbc34",
       "method": "connect",
       "params": {
         "client": "openclaw-control-ui",
@@ -198,9 +206,9 @@
       }
     },
     {
-      "t": 8841,
+      "t": 9628,
       "dir": "s2c",
-      "id": "1:f5799f5c-ca9a-4bb0-94a2-845ee752e1ee",
+      "id": "1:250c4179-76e8-476a-9ed4-96241dcbbc34",
       "method": "connect",
       "ok": true,
       "payload": {
@@ -217,9 +225,9 @@
       }
     },
     {
-      "t": 9786,
+      "t": 10695,
       "dir": "c2s",
-      "id": "21:fbe9c120-a5b6-4595-8a97-3db5e1966e75",
+      "id": "21:bc7a022f-dc3e-4d27-824a-9bf452a43940",
       "method": "memory.search",
       "params": {
         "query": "zebraq150",
@@ -227,9 +235,9 @@
       }
     },
     {
-      "t": 10417,
+      "t": 11373,
       "dir": "s2c",
-      "id": "21:fbe9c120-a5b6-4595-8a97-3db5e1966e75",
+      "id": "21:bc7a022f-dc3e-4d27-824a-9bf452a43940",
       "method": "memory.search",
       "ok": true,
       "payload": {
