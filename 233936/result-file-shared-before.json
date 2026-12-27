@@ -1,0 +1,229 @@
+{
+  "leg": "file-shared-before",
+  "at": "2026-12-27T09:33:54.994Z",
+  "nonAdmin": true,
+  "steps": {
+    "search": {
+      "text": "Search memoriesSearchCouldn’t search memories.Retry",
+      "summary": "",
+      "warning": "",
+      "rows": 0,
+      "nonExpandableRows": 0,
+      "detail": "",
+      "match": null,
+      "alert": "Couldn’t search memories.Retry",
+      "loadingShown": false,
+      "missingShown": false,
+      "recoveryActionShown": false,
+      "searchAgainShown": false
+    }
+  },
+  "frames": [
+    {
+      "t": 9195,
+      "dir": "c2s",
+      "id": "1:1522a1b4-8723-4f29-a62a-e8b5147f3cba",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "bootstrapToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 9275,
+      "dir": "s2c",
+      "id": "1:1522a1b4-8723-4f29-a62a-e8b5147f3cba",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "bootstrap-token",
+          "role": "operator",
+          "scopes": [
+            "operator.read"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": true
+      }
+    },
+    {
+      "t": 9287,
+      "dir": "c2s",
+      "id": "1:862228fd-6c5f-4128-9783-3ad08e24c631",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.read"
+        ],
+        "auth": [
+          "deviceToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 9293,
+      "dir": "s2c",
+      "id": "1:862228fd-6c5f-4128-9783-3ad08e24c631",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "device-token",
+          "role": "operator",
+          "scopes": [
+            "operator.read"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": false
+      }
+    },
+    {
+      "t": 10226,
+      "dir": "c2s",
+      "id": "21:4f7c82eb-9f8e-4130-93f2-26084f39ddad",
+      "method": "memory.search",
+      "params": {
+        "version": 2,
+        "query": "zebraq150",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 10237,
+      "dir": "s2c",
+      "id": "21:4f7c82eb-9f8e-4130-93f2-26084f39ddad",
+      "method": "memory.search",
+      "ok": false,
+      "error": {
+        "code": "UNAVAILABLE",
+        "message": "On a shared Gateway, reading an agent's private memory requires an administrator."
+      }
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "pageErrors": [],
+  "finalFrames": [
+    {
+      "t": 9195,
+      "dir": "c2s",
+      "id": "1:1522a1b4-8723-4f29-a62a-e8b5147f3cba",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "bootstrapToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 9275,
+      "dir": "s2c",
+      "id": "1:1522a1b4-8723-4f29-a62a-e8b5147f3cba",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "bootstrap-token",
+          "role": "operator",
+          "scopes": [
+            "operator.read"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": true
+      }
+    },
+    {
+      "t": 9287,
+      "dir": "c2s",
+      "id": "1:862228fd-6c5f-4128-9783-3ad08e24c631",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.read"
+        ],
+        "auth": [
+          "deviceToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 9293,
+      "dir": "s2c",
+      "id": "1:862228fd-6c5f-4128-9783-3ad08e24c631",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "device-token",
+          "role": "operator",
+          "scopes": [
+            "operator.read"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": false
+      }
+    },
+    {
+      "t": 10226,
+      "dir": "c2s",
+      "id": "21:4f7c82eb-9f8e-4130-93f2-26084f39ddad",
+      "method": "memory.search",
+      "params": {
+        "version": 2,
+        "query": "zebraq150",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 10237,
+      "dir": "s2c",
+      "id": "21:4f7c82eb-9f8e-4130-93f2-26084f39ddad",
+      "method": "memory.search",
+      "ok": false,
+      "error": {
+        "code": "UNAVAILABLE",
+        "message": "On a shared Gateway, reading an agent's private memory requires an administrator."
+      }
+    }
+  ]
+}
