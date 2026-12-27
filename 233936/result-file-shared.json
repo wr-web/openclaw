@@ -1,6 +1,6 @@
 {
   "leg": "file-shared",
-  "at": "2026-12-27T09:29:56.863Z",
+  "at": "2026-12-27T10:02:25.632Z",
   "nonAdmin": true,
   "steps": {
     "search": {
@@ -14,8 +14,16 @@
       "alert": "",
       "loadingShown": false,
       "missingShown": false,
+      "changedShown": false,
+      "adminGuidanceShown": false,
+      "moreAvailableShown": false,
       "recoveryActionShown": true,
-      "searchAgainShown": false
+      "searchAgainShown": false,
+      "fileTextLength": null,
+      "fileLineCount": 0,
+      "fileHasBlankLine": false,
+      "fileFirstLine": null,
+      "fileLastLine": null
     },
     "detail": {
       "text": "Search memoriesSearchMemory index has pending updates. Results use the last published index.Retry after background indexing, or run: openclaw memory status --index --agent main. Rebuilding uses keyword indexing only and does not call an embedding provider.1 result · keyword searchline 150: the zebraq150 marker sits past line one hundred twenty in this memory filememory/long-log.mdlines 131–156 · memory · score 0.76line 1: synthetic background line for the proof workspace line 2: synthetic background line for the proof workspace line 3: synthetic background line for the proof workspace line 4: synthetic background line for the proof workspace line 5: synthetic background line for the proof workspace line 6: synthetic background line for the proof workspace line 7: synthetic background line for the proof workspace line 8: synthetic background line for the proof workspace line 9: synthetic background line for the proof workspace line 10: synthetic background line for the proof workspace line 11: synthetic background line for the proof workspace line 12: synthetic background line for the proof workspace line 13: synthetic background line for the proof workspace line 14: synthetic backg",
@@ -28,8 +36,16 @@
       "alert": "",
       "loadingShown": false,
       "missingShown": false,
+      "changedShown": false,
+      "adminGuidanceShown": false,
+      "moreAvailableShown": false,
       "recoveryActionShown": true,
-      "searchAgainShown": false
+      "searchAgainShown": false,
+      "fileTextLength": 9517,
+      "fileLineCount": 161,
+      "fileHasBlankLine": true,
+      "fileFirstLine": "line 1: synthetic background line for the proof workspace",
+      "fileLastLine": ""
     },
     "controlProbe": {
       "id": "proof-probe-v2-search",
@@ -42,9 +58,9 @@
   },
   "frames": [
     {
-      "t": 10850,
+      "t": 8537,
       "dir": "c2s",
-      "id": "1:12ba7baf-0ffe-4c50-9313-c1d3d198779e",
+      "id": "1:820165ea-e314-43a9-9b68-c1f2bd89a3cc",
       "method": "connect",
       "params": {
         "client": "openclaw-control-ui",
@@ -65,9 +81,9 @@
       }
     },
     {
-      "t": 10975,
+      "t": 8623,
       "dir": "s2c",
-      "id": "1:12ba7baf-0ffe-4c50-9313-c1d3d198779e",
+      "id": "1:820165ea-e314-43a9-9b68-c1f2bd89a3cc",
       "method": "connect",
       "ok": true,
       "payload": {
@@ -84,9 +100,9 @@
       }
     },
     {
-      "t": 10999,
+      "t": 8638,
       "dir": "c2s",
-      "id": "1:3a0e86fb-5b4a-40cb-a7fe-fa90ec66a626",
+      "id": "1:d90c2386-9a5d-475b-9407-f6d50ee349eb",
       "method": "connect",
       "params": {
         "client": "openclaw-control-ui",
@@ -101,9 +117,9 @@
       }
     },
     {
-      "t": 11009,
+      "t": 8645,
       "dir": "s2c",
-      "id": "1:3a0e86fb-5b4a-40cb-a7fe-fa90ec66a626",
+      "id": "1:d90c2386-9a5d-475b-9407-f6d50ee349eb",
       "method": "connect",
       "ok": true,
       "payload": {
@@ -120,9 +136,9 @@
       }
     },
     {
-      "t": 12134,
+      "t": 9549,
       "dir": "c2s",
-      "id": "21:5aa76678-4696-4576-afdf-e42cca3ce8c6",
+      "id": "21:9a79a5b0-bd9f-44b7-97f2-9f0424c4c77f",
       "method": "memory.search",
       "params": {
         "query": "zebraq150",
@@ -130,9 +146,9 @@
       }
     },
     {
-      "t": 12873,
+      "t": 10194,
       "dir": "s2c",
-      "id": "21:5aa76678-4696-4576-afdf-e42cca3ce8c6",
+      "id": "21:9a79a5b0-bd9f-44b7-97f2-9f0424c4c77f",
       "method": "memory.search",
       "ok": true,
       "payload": {
@@ -156,9 +172,9 @@
       }
     },
     {
-      "t": 14210,
+      "t": 11512,
       "dir": "c2s",
-      "id": "22:f06a46a6-dc30-46a7-96b6-bcc95a037784",
+      "id": "22:663a5652-7196-46a8-97f7-55dbcedcfdaa",
       "method": "agents.workspace.get",
       "params": {
         "agentId": "main",
@@ -166,9 +182,9 @@
       }
     },
     {
-      "t": 14220,
+      "t": 11519,
       "dir": "s2c",
-      "id": "22:f06a46a6-dc30-46a7-96b6-bcc95a037784",
+      "id": "22:663a5652-7196-46a8-97f7-55dbcedcfdaa",
       "method": "agents.workspace.get",
       "ok": true,
       "payload": {
@@ -186,9 +202,9 @@
   "pageErrors": [],
   "finalFrames": [
     {
-      "t": 10850,
+      "t": 8537,
       "dir": "c2s",
-      "id": "1:12ba7baf-0ffe-4c50-9313-c1d3d198779e",
+      "id": "1:820165ea-e314-43a9-9b68-c1f2bd89a3cc",
       "method": "connect",
       "params": {
         "client": "openclaw-control-ui",
@@ -209,9 +225,9 @@
       }
     },
     {
-      "t": 10975,
+      "t": 8623,
       "dir": "s2c",
-      "id": "1:12ba7baf-0ffe-4c50-9313-c1d3d198779e",
+      "id": "1:820165ea-e314-43a9-9b68-c1f2bd89a3cc",
       "method": "connect",
       "ok": true,
       "payload": {
@@ -228,9 +244,9 @@
       }
     },
     {
-      "t": 10999,
+      "t": 8638,
       "dir": "c2s",
-      "id": "1:3a0e86fb-5b4a-40cb-a7fe-fa90ec66a626",
+      "id": "1:d90c2386-9a5d-475b-9407-f6d50ee349eb",
       "method": "connect",
       "params": {
         "client": "openclaw-control-ui",
@@ -245,9 +261,9 @@
       }
     },
     {
-      "t": 11009,
+      "t": 8645,
       "dir": "s2c",
-      "id": "1:3a0e86fb-5b4a-40cb-a7fe-fa90ec66a626",
+      "id": "1:d90c2386-9a5d-475b-9407-f6d50ee349eb",
       "method": "connect",
       "ok": true,
       "payload": {
@@ -264,9 +280,9 @@
       }
     },
     {
-      "t": 12134,
+      "t": 9549,
       "dir": "c2s",
-      "id": "21:5aa76678-4696-4576-afdf-e42cca3ce8c6",
+      "id": "21:9a79a5b0-bd9f-44b7-97f2-9f0424c4c77f",
       "method": "memory.search",
       "params": {
         "query": "zebraq150",
@@ -274,9 +290,9 @@
       }
     },
     {
-      "t": 12873,
+      "t": 10194,
       "dir": "s2c",
-      "id": "21:5aa76678-4696-4576-afdf-e42cca3ce8c6",
+      "id": "21:9a79a5b0-bd9f-44b7-97f2-9f0424c4c77f",
       "method": "memory.search",
       "ok": true,
       "payload": {
@@ -300,9 +316,9 @@
       }
     },
     {
-      "t": 14210,
+      "t": 11512,
       "dir": "c2s",
-      "id": "22:f06a46a6-dc30-46a7-96b6-bcc95a037784",
+      "id": "22:663a5652-7196-46a8-97f7-55dbcedcfdaa",
       "method": "agents.workspace.get",
       "params": {
         "agentId": "main",
@@ -310,9 +326,9 @@
       }
     },
     {
-      "t": 14220,
+      "t": 11519,
       "dir": "s2c",
-      "id": "22:f06a46a6-dc30-46a7-96b6-bcc95a037784",
+      "id": "22:663a5652-7196-46a8-97f7-55dbcedcfdaa",
       "method": "agents.workspace.get",
       "ok": true,
       "payload": {
