@@ -1,0 +1,527 @@
+{
+  "leg": "native-missing",
+  "at": "2026-12-27T09:33:13.035Z",
+  "nonAdmin": false,
+  "steps": {
+    "search": {
+      "text": "Search memoriesSearch2 resultsLanceDB native record: the proof query matches this stored memory.c5313cf6-f908-4aa1-ab6a-9ebafe0f4f19memory · score 1.00LanceDB native record: second stored memory for the Control UI proof.f6107601-9973-420b-9eca-02d15499a323memory · score 1.00",
+      "summary": "2 results",
+      "warning": "",
+      "rows": 2,
+      "nonExpandableRows": 0,
+      "detail": "",
+      "match": null,
+      "alert": "",
+      "loadingShown": false,
+      "missingShown": false,
+      "recoveryActionShown": false,
+      "searchAgainShown": false
+    },
+    "searchHitReferences": [
+      {
+        "providerId": "memory-lancedb",
+        "id": "c5313cf6-f908-4aa1-ab6a-9ebafe0f4f19"
+      },
+      {
+        "providerId": "memory-lancedb",
+        "id": "f6107601-9973-420b-9eca-02d15499a323"
+      }
+    ],
+    "detailLoading": {
+      "text": "Search memoriesSearch2 resultsLanceDB native record: the proof query matches this stored memory.c5313cf6-f908-4aa1-ab6a-9ebafe0f4f19memory · score 1.00Loading the memory record…LanceDB native record: second stored memory for the Control UI proof.f6107601-9973-420b-9eca-02d15499a323memory · score 1.00",
+      "summary": "2 results",
+      "warning": "",
+      "rows": 2,
+      "nonExpandableRows": 0,
+      "detail": "Loading the memory record…",
+      "match": null,
+      "alert": "",
+      "loadingShown": true,
+      "missingShown": false,
+      "recoveryActionShown": false,
+      "searchAgainShown": false
+    },
+    "detailLoaded": {
+      "text": "Search memoriesSearch2 resultsLanceDB native record: the proof query matches this stored memory.c5313cf6-f908-4aa1-ab6a-9ebafe0f4f19memory · score 1.00LanceDB native record: the proof query matches this stored memory.LanceDB native record: second stored memory for the Control UI proof.f6107601-9973-420b-9eca-02d15499a323memory · score 1.00",
+      "summary": "2 results",
+      "warning": "",
+      "rows": 2,
+      "nonExpandableRows": 0,
+      "detail": "LanceDB native record: the proof query matches this stored memory.",
+      "match": null,
+      "alert": "",
+      "loadingShown": false,
+      "missingShown": false,
+      "recoveryActionShown": false,
+      "searchAgainShown": false
+    },
+    "deletedId": "f6107601-9973-420b-9eca-02d15499a323",
+    "deleteOutput": "{\"deleted\":true,\"id\":\"f6107601-9973-420b-9eca-02d15499a323\"}",
+    "detailMissing": {
+      "text": "Search memoriesSearch2 resultsLanceDB native record: the proof query matches this stored memory.c5313cf6-f908-4aa1-ab6a-9ebafe0f4f19memory · score 1.00LanceDB native record: second stored memory for the Control UI proof.f6107601-9973-420b-9eca-02d15499a323memory · score 1.00This memory record is no longer available.Search again",
+      "summary": "2 results",
+      "warning": "",
+      "rows": 2,
+      "nonExpandableRows": 0,
+      "detail": "This memory record is no longer available.Search again",
+      "match": null,
+      "alert": "This memory record is no longer available.",
+      "loadingShown": false,
+      "missingShown": true,
+      "recoveryActionShown": false,
+      "searchAgainShown": true
+    }
+  },
+  "frames": [
+    {
+      "t": 8874,
+      "dir": "c2s",
+      "id": "1:02a28b7b-c9a0-48b8-8208-af5eeea96e75",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "bootstrapToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 8979,
+      "dir": "s2c",
+      "id": "1:02a28b7b-c9a0-48b8-8208-af5eeea96e75",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "bootstrap-token",
+          "role": "operator",
+          "scopes": [
+            "operator.admin",
+            "operator.approvals",
+            "operator.pairing",
+            "operator.questions",
+            "operator.read",
+            "operator.talk.secrets",
+            "operator.write"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": true
+      }
+    },
+    {
+      "t": 9002,
+      "dir": "c2s",
+      "id": "1:df762389-7d84-405d-ba61-1fefe37735ee",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "deviceToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 9010,
+      "dir": "s2c",
+      "id": "1:df762389-7d84-405d-ba61-1fefe37735ee",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "device-token",
+          "role": "operator",
+          "scopes": [
+            "operator.admin",
+            "operator.approvals",
+            "operator.pairing",
+            "operator.questions",
+            "operator.read",
+            "operator.talk.secrets",
+            "operator.write"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": false
+      }
+    },
+    {
+      "t": 10016,
+      "dir": "c2s",
+      "id": "28:cc57490f-3d9a-4324-8b8e-890f25fe2b32",
+      "method": "memory.search",
+      "params": {
+        "query": "lancedb",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 10022,
+      "dir": "s2c",
+      "id": "28:cc57490f-3d9a-4324-8b8e-890f25fe2b32",
+      "method": "memory.search",
+      "ok": false,
+      "error": {
+        "code": "INVALID_REQUEST",
+        "message": "memory plugin \"memory-lancedb\" uses the provider runtime; retry memory.search with version: 2"
+      }
+    },
+    {
+      "t": 10024,
+      "dir": "c2s",
+      "id": "29:0e7f418c-16b3-45b0-aa9f-e1119ab449ee",
+      "method": "memory.search",
+      "params": {
+        "version": 2,
+        "query": "lancedb",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 10398,
+      "dir": "s2c",
+      "id": "29:0e7f418c-16b3-45b0-aa9f-e1119ab449ee",
+      "method": "memory.search",
+      "ok": true,
+      "payload": {
+        "version": 2,
+        "agentId": "main",
+        "providerId": "memory-lancedb",
+        "hitCount": 2,
+        "hits": [
+          {
+            "reference": {
+              "providerId": "memory-lancedb",
+              "id": "c5313cf6-f908-4aa1-ab6a-9ebafe0f4f19"
+            },
+            "excerpt": "LanceDB native record: the proof query matches this stored memory.",
+            "score": 1,
+            "source": "memory"
+          },
+          {
+            "reference": {
+              "providerId": "memory-lancedb",
+              "id": "f6107601-9973-420b-9eca-02d15499a323"
+            },
+            "excerpt": "LanceDB native record: second stored memory for the Control UI proof.",
+            "score": 0.9971083866441353,
+            "source": "memory"
+          }
+        ],
+        "coverage": "complete"
+      }
+    },
+    {
+      "t": 11727,
+      "dir": "c2s",
+      "id": "30:54f24e40-699b-4a5e-958a-2aeed79d9f4b",
+      "method": "memory.get",
+      "params": {
+        "agentId": "main",
+        "reference": {
+          "providerId": "memory-lancedb",
+          "id": "c5313cf6-f908-4aa1-ab6a-9ebafe0f4f19"
+        }
+      }
+    },
+    {
+      "t": 11734,
+      "dir": "s2c",
+      "id": "30:54f24e40-699b-4a5e-958a-2aeed79d9f4b",
+      "method": "memory.get",
+      "ok": true,
+      "payload": {
+        "version": 2,
+        "agentId": "main",
+        "providerId": "memory-lancedb",
+        "status": "ok",
+        "reference": {
+          "providerId": "memory-lancedb",
+          "id": "c5313cf6-f908-4aa1-ab6a-9ebafe0f4f19"
+        },
+        "text": "LanceDB native record: the proof query matches this stored memory.",
+        "truncated": false,
+        "from": 1,
+        "lines": 1
+      }
+    },
+    {
+      "t": 12827,
+      "dir": "c2s",
+      "id": "31:d71b56a9-5569-42fd-9f1f-77021e4c5d41",
+      "method": "memory.get",
+      "params": {
+        "agentId": "main",
+        "reference": {
+          "providerId": "memory-lancedb",
+          "id": "f6107601-9973-420b-9eca-02d15499a323"
+        }
+      }
+    },
+    {
+      "t": 12831,
+      "dir": "s2c",
+      "id": "31:d71b56a9-5569-42fd-9f1f-77021e4c5d41",
+      "method": "memory.get",
+      "ok": true,
+      "payload": {
+        "version": 2,
+        "agentId": "main",
+        "providerId": "memory-lancedb",
+        "status": "not_found"
+      }
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "pageErrors": [],
+  "finalFrames": [
+    {
+      "t": 8874,
+      "dir": "c2s",
+      "id": "1:02a28b7b-c9a0-48b8-8208-af5eeea96e75",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "bootstrapToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 8979,
+      "dir": "s2c",
+      "id": "1:02a28b7b-c9a0-48b8-8208-af5eeea96e75",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "bootstrap-token",
+          "role": "operator",
+          "scopes": [
+            "operator.admin",
+            "operator.approvals",
+            "operator.pairing",
+            "operator.questions",
+            "operator.read",
+            "operator.talk.secrets",
+            "operator.write"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": true
+      }
+    },
+    {
+      "t": 9002,
+      "dir": "c2s",
+      "id": "1:df762389-7d84-405d-ba61-1fefe37735ee",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "deviceToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 9010,
+      "dir": "s2c",
+      "id": "1:df762389-7d84-405d-ba61-1fefe37735ee",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "device-token",
+          "role": "operator",
+          "scopes": [
+            "operator.admin",
+            "operator.approvals",
+            "operator.pairing",
+            "operator.questions",
+            "operator.read",
+            "operator.talk.secrets",
+            "operator.write"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": false
+      }
+    },
+    {
+      "t": 10016,
+      "dir": "c2s",
+      "id": "28:cc57490f-3d9a-4324-8b8e-890f25fe2b32",
+      "method": "memory.search",
+      "params": {
+        "query": "lancedb",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 10022,
+      "dir": "s2c",
+      "id": "28:cc57490f-3d9a-4324-8b8e-890f25fe2b32",
+      "method": "memory.search",
+      "ok": false,
+      "error": {
+        "code": "INVALID_REQUEST",
+        "message": "memory plugin \"memory-lancedb\" uses the provider runtime; retry memory.search with version: 2"
+      }
+    },
+    {
+      "t": 10024,
+      "dir": "c2s",
+      "id": "29:0e7f418c-16b3-45b0-aa9f-e1119ab449ee",
+      "method": "memory.search",
+      "params": {
+        "version": 2,
+        "query": "lancedb",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 10398,
+      "dir": "s2c",
+      "id": "29:0e7f418c-16b3-45b0-aa9f-e1119ab449ee",
+      "method": "memory.search",
+      "ok": true,
+      "payload": {
+        "version": 2,
+        "agentId": "main",
+        "providerId": "memory-lancedb",
+        "hitCount": 2,
+        "hits": [
+          {
+            "reference": {
+              "providerId": "memory-lancedb",
+              "id": "c5313cf6-f908-4aa1-ab6a-9ebafe0f4f19"
+            },
+            "excerpt": "LanceDB native record: the proof query matches this stored memory.",
+            "score": 1,
+            "source": "memory"
+          },
+          {
+            "reference": {
+              "providerId": "memory-lancedb",
+              "id": "f6107601-9973-420b-9eca-02d15499a323"
+            },
+            "excerpt": "LanceDB native record: second stored memory for the Control UI proof.",
+            "score": 0.9971083866441353,
+            "source": "memory"
+          }
+        ],
+        "coverage": "complete"
+      }
+    },
+    {
+      "t": 11727,
+      "dir": "c2s",
+      "id": "30:54f24e40-699b-4a5e-958a-2aeed79d9f4b",
+      "method": "memory.get",
+      "params": {
+        "agentId": "main",
+        "reference": {
+          "providerId": "memory-lancedb",
+          "id": "c5313cf6-f908-4aa1-ab6a-9ebafe0f4f19"
+        }
+      }
+    },
+    {
+      "t": 11734,
+      "dir": "s2c",
+      "id": "30:54f24e40-699b-4a5e-958a-2aeed79d9f4b",
+      "method": "memory.get",
+      "ok": true,
+      "payload": {
+        "version": 2,
+        "agentId": "main",
+        "providerId": "memory-lancedb",
+        "status": "ok",
+        "reference": {
+          "providerId": "memory-lancedb",
+          "id": "c5313cf6-f908-4aa1-ab6a-9ebafe0f4f19"
+        },
+        "text": "LanceDB native record: the proof query matches this stored memory.",
+        "truncated": false,
+        "from": 1,
+        "lines": 1
+      }
+    },
+    {
+      "t": 12827,
+      "dir": "c2s",
+      "id": "31:d71b56a9-5569-42fd-9f1f-77021e4c5d41",
+      "method": "memory.get",
+      "params": {
+        "agentId": "main",
+        "reference": {
+          "providerId": "memory-lancedb",
+          "id": "f6107601-9973-420b-9eca-02d15499a323"
+        }
+      }
+    },
+    {
+      "t": 12831,
+      "dir": "s2c",
+      "id": "31:d71b56a9-5569-42fd-9f1f-77021e4c5d41",
+      "method": "memory.get",
+      "ok": true,
+      "payload": {
+        "version": 2,
+        "agentId": "main",
+        "providerId": "memory-lancedb",
+        "status": "not_found"
+      }
+    }
+  ]
+}
