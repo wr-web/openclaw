@@ -1,0 +1,271 @@
+{
+  "leg": "native-shared",
+  "at": "2026-12-27T09:32:23.295Z",
+  "nonAdmin": true,
+  "steps": {
+    "search": {
+      "text": "Search memoriesSearchCouldn’t search memories.Retry",
+      "summary": "",
+      "warning": "",
+      "rows": 0,
+      "nonExpandableRows": 0,
+      "detail": "",
+      "match": null,
+      "alert": "Couldn’t search memories.Retry",
+      "loadingShown": false,
+      "missingShown": false,
+      "recoveryActionShown": false,
+      "searchAgainShown": false
+    }
+  },
+  "frames": [
+    {
+      "t": 8353,
+      "dir": "c2s",
+      "id": "1:91c07fbe-b352-48d6-a886-880c9b19d61f",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "bootstrapToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 8437,
+      "dir": "s2c",
+      "id": "1:91c07fbe-b352-48d6-a886-880c9b19d61f",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "bootstrap-token",
+          "role": "operator",
+          "scopes": [
+            "operator.read"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": true
+      }
+    },
+    {
+      "t": 8449,
+      "dir": "c2s",
+      "id": "1:ce3784df-1277-488b-97d8-acdac6188f3f",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.read"
+        ],
+        "auth": [
+          "deviceToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 8457,
+      "dir": "s2c",
+      "id": "1:ce3784df-1277-488b-97d8-acdac6188f3f",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "device-token",
+          "role": "operator",
+          "scopes": [
+            "operator.read"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": false
+      }
+    },
+    {
+      "t": 9382,
+      "dir": "c2s",
+      "id": "20:055eea2a-c6c1-4bc5-ad18-ea861f3a6a25",
+      "method": "memory.search",
+      "params": {
+        "query": "lancedb",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 9387,
+      "dir": "s2c",
+      "id": "20:055eea2a-c6c1-4bc5-ad18-ea861f3a6a25",
+      "method": "memory.search",
+      "ok": false,
+      "error": {
+        "code": "INVALID_REQUEST",
+        "message": "memory plugin \"memory-lancedb\" uses the provider runtime; retry memory.search with version: 2"
+      }
+    },
+    {
+      "t": 9394,
+      "dir": "c2s",
+      "id": "21:90820e4c-d5e9-4f14-bc5c-eaaadc906b2d",
+      "method": "memory.search",
+      "params": {
+        "version": 2,
+        "query": "lancedb",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 9398,
+      "dir": "s2c",
+      "id": "21:90820e4c-d5e9-4f14-bc5c-eaaadc906b2d",
+      "method": "memory.search",
+      "ok": false,
+      "error": {
+        "code": "UNAVAILABLE",
+        "message": "On a shared Gateway, reading an agent's private memory requires an administrator."
+      }
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "pageErrors": [],
+  "finalFrames": [
+    {
+      "t": 8353,
+      "dir": "c2s",
+      "id": "1:91c07fbe-b352-48d6-a886-880c9b19d61f",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "bootstrapToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 8437,
+      "dir": "s2c",
+      "id": "1:91c07fbe-b352-48d6-a886-880c9b19d61f",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "bootstrap-token",
+          "role": "operator",
+          "scopes": [
+            "operator.read"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": true
+      }
+    },
+    {
+      "t": 8449,
+      "dir": "c2s",
+      "id": "1:ce3784df-1277-488b-97d8-acdac6188f3f",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.read"
+        ],
+        "auth": [
+          "deviceToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 8457,
+      "dir": "s2c",
+      "id": "1:ce3784df-1277-488b-97d8-acdac6188f3f",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "device-token",
+          "role": "operator",
+          "scopes": [
+            "operator.read"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": false
+      }
+    },
+    {
+      "t": 9382,
+      "dir": "c2s",
+      "id": "20:055eea2a-c6c1-4bc5-ad18-ea861f3a6a25",
+      "method": "memory.search",
+      "params": {
+        "query": "lancedb",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 9387,
+      "dir": "s2c",
+      "id": "20:055eea2a-c6c1-4bc5-ad18-ea861f3a6a25",
+      "method": "memory.search",
+      "ok": false,
+      "error": {
+        "code": "INVALID_REQUEST",
+        "message": "memory plugin \"memory-lancedb\" uses the provider runtime; retry memory.search with version: 2"
+      }
+    },
+    {
+      "t": 9394,
+      "dir": "c2s",
+      "id": "21:90820e4c-d5e9-4f14-bc5c-eaaadc906b2d",
+      "method": "memory.search",
+      "params": {
+        "version": 2,
+        "query": "lancedb",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 9398,
+      "dir": "s2c",
+      "id": "21:90820e4c-d5e9-4f14-bc5c-eaaadc906b2d",
+      "method": "memory.search",
+      "ok": false,
+      "error": {
+        "code": "UNAVAILABLE",
+        "message": "On a shared Gateway, reading an agent's private memory requires an administrator."
+      }
+    }
+  ]
+}
