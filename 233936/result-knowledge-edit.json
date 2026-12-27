@@ -1,0 +1,612 @@
+{
+  "leg": "knowledge-edit",
+  "at": "2026-12-27T09:59:10.181Z",
+  "nonAdmin": false,
+  "steps": {
+    "beforeEdit": {
+      "text": "Search memoriesSearchCurrent eligible scoped records only. Ranked search is not exhaustive vault listing.1 resultOrchid edit target Origin: not recorded; attribution: not recorded. Original orchid body that will be edited before opening the old hit.ee856dda-303c-49c4-b4ed-fee7dcbc78cdmemory · score 1.80",
+      "summary": "1 result",
+      "warning": "Current eligible scoped records only. Ranked search is not exhaustive vault listing.",
+      "rows": 1,
+      "nonExpandableRows": 0,
+      "detail": "",
+      "match": null,
+      "alert": "",
+      "loadingShown": false,
+      "missingShown": false,
+      "changedShown": false,
+      "adminGuidanceShown": false,
+      "moreAvailableShown": false,
+      "recoveryActionShown": false,
+      "searchAgainShown": false,
+      "fileTextLength": null,
+      "fileLineCount": 0,
+      "fileHasBlankLine": false,
+      "fileFirstLine": null,
+      "fileLastLine": null
+    },
+    "editOutput": "{\"editedId\":\"ee856dda-303c-49c4-b4ed-fee7dcbc78cd\",\"revision\":2}",
+    "stale": {
+      "text": "Search memoriesSearchCurrent eligible scoped records only. Ranked search is not exhaustive vault listing.1 resultOrchid edit target Origin: not recorded; attribution: not recorded. Original orchid body that will be edited before opening the old hit.ee856dda-303c-49c4-b4ed-fee7dcbc78cdmemory · score 1.80This memory record changed. Search again to load the current version.Search again",
+      "summary": "1 result",
+      "warning": "Current eligible scoped records only. Ranked search is not exhaustive vault listing.",
+      "rows": 1,
+      "nonExpandableRows": 0,
+      "detail": "This memory record changed. Search again to load the current version.Search again",
+      "match": null,
+      "alert": "This memory record changed. Search again to load the current version.",
+      "loadingShown": false,
+      "missingShown": false,
+      "changedShown": true,
+      "adminGuidanceShown": false,
+      "moreAvailableShown": false,
+      "recoveryActionShown": false,
+      "searchAgainShown": true,
+      "fileTextLength": null,
+      "fileLineCount": 0,
+      "fileHasBlankLine": false,
+      "fileFirstLine": null,
+      "fileLastLine": null
+    },
+    "researched": {
+      "text": "Search memoriesSearchCurrent eligible scoped records only. Ranked search is not exhaustive vault listing.1 resultOrchid edit target Origin: not recorded; attribution: not recorded. Edited orchid body with a fresh revision for the stale-hit proof.ee856dda-303c-49c4-b4ed-fee7dcbc78cdmemory · score 1.80",
+      "summary": "1 result",
+      "warning": "Current eligible scoped records only. Ranked search is not exhaustive vault listing.",
+      "rows": 1,
+      "nonExpandableRows": 0,
+      "detail": "",
+      "match": null,
+      "alert": "",
+      "loadingShown": false,
+      "missingShown": false,
+      "changedShown": false,
+      "adminGuidanceShown": false,
+      "moreAvailableShown": false,
+      "recoveryActionShown": false,
+      "searchAgainShown": false,
+      "fileTextLength": null,
+      "fileLineCount": 0,
+      "fileHasBlankLine": false,
+      "fileFirstLine": null,
+      "fileLastLine": null
+    },
+    "recovered": {
+      "text": "Search memoriesSearchCurrent eligible scoped records only. Ranked search is not exhaustive vault listing.1 resultOrchid edit target Origin: not recorded; attribution: not recorded. Edited orchid body with a fresh revision for the stale-hit proof.ee856dda-303c-49c4-b4ed-fee7dcbc78cdmemory · score 1.80# Orchid edit target Origin: not recorded; attribution: not recorded. Edited orchid body with a fresh revision for the stale-hit proof.",
+      "summary": "1 result",
+      "warning": "Current eligible scoped records only. Ranked search is not exhaustive vault listing.",
+      "rows": 1,
+      "nonExpandableRows": 0,
+      "detail": "# Orchid edit target Origin: not recorded; attribution: not recorded. Edited orchid body with a fresh revision for the stale-hit proof.",
+      "match": null,
+      "alert": "",
+      "loadingShown": false,
+      "missingShown": false,
+      "changedShown": false,
+      "adminGuidanceShown": false,
+      "moreAvailableShown": false,
+      "recoveryActionShown": false,
+      "searchAgainShown": false,
+      "fileTextLength": 135,
+      "fileLineCount": 3,
+      "fileHasBlankLine": false,
+      "fileFirstLine": "# Orchid edit target",
+      "fileLastLine": "Edited orchid body with a fresh revision for the stale-hit proof."
+    }
+  },
+  "frames": [
+    {
+      "t": 8723,
+      "dir": "c2s",
+      "id": "1:1060b434-b803-4107-921a-235602148c6b",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "bootstrapToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 8807,
+      "dir": "s2c",
+      "id": "1:1060b434-b803-4107-921a-235602148c6b",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "bootstrap-token",
+          "role": "operator",
+          "scopes": [
+            "operator.admin",
+            "operator.approvals",
+            "operator.pairing",
+            "operator.questions",
+            "operator.read",
+            "operator.talk.secrets",
+            "operator.write"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": true
+      }
+    },
+    {
+      "t": 8822,
+      "dir": "c2s",
+      "id": "1:fda8460a-fff1-4c5e-a54e-f2d84a633b95",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "deviceToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 8829,
+      "dir": "s2c",
+      "id": "1:fda8460a-fff1-4c5e-a54e-f2d84a633b95",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "device-token",
+          "role": "operator",
+          "scopes": [
+            "operator.admin",
+            "operator.approvals",
+            "operator.pairing",
+            "operator.questions",
+            "operator.read",
+            "operator.talk.secrets",
+            "operator.write"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": false
+      }
+    },
+    {
+      "t": 9838,
+      "dir": "c2s",
+      "id": "30:f158fffe-9875-4b1e-85c8-b51363da3d31",
+      "method": "memory.search",
+      "params": {
+        "query": "orchid",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 9845,
+      "dir": "s2c",
+      "id": "30:f158fffe-9875-4b1e-85c8-b51363da3d31",
+      "method": "memory.search",
+      "ok": false,
+      "error": {
+        "code": "INVALID_REQUEST",
+        "message": "memory plugin \"knowledge\" uses the provider runtime; retry memory.search with version: 2"
+      }
+    },
+    {
+      "t": 9851,
+      "dir": "c2s",
+      "id": "32:37e4c930-ef2f-4df8-92eb-6ee3aef141b8",
+      "method": "memory.search",
+      "params": {
+        "version": 2,
+        "query": "orchid",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 10404,
+      "dir": "s2c",
+      "id": "32:37e4c930-ef2f-4df8-92eb-6ee3aef141b8",
+      "method": "memory.search",
+      "ok": true,
+      "payload": {
+        "version": 2,
+        "agentId": "main",
+        "providerId": "knowledge",
+        "hitCount": 1,
+        "hits": [
+          {
+            "reference": {
+              "providerId": "knowledge",
+              "id": "ee856dda-303c-49c4-b4ed-fee7dcbc78cd",
+              "revision": "1:a90a644fed5cc28eb5128c63bbea5a725ef1825f27388e5976b3cf68d502ba28@e186fb5f-809f-4a52-be57-4c1aea11fb2a"
+            },
+            "excerpt": "Orchid edit target\nOrigin: not recorded; attribution: not recorded.\nOriginal orchid body that will be edited before opening the old hit.",
+            "score": 1.7994516904933815,
+            "source": "memory"
+          }
+        ],
+        "coverage": "complete",
+        "warning": "Current eligible scoped records only. Ranked search is not exhaustive vault listing."
+      }
+    },
+    {
+      "t": 32978,
+      "dir": "c2s",
+      "id": "33:73ff5c07-4ddb-47fa-85db-8f5170016f91",
+      "method": "memory.get",
+      "params": {
+        "agentId": "main",
+        "reference": {
+          "providerId": "knowledge",
+          "id": "ee856dda-303c-49c4-b4ed-fee7dcbc78cd",
+          "revision": "1:a90a644fed5cc28eb5128c63bbea5a725ef1825f27388e5976b3cf68d502ba28@e186fb5f-809f-4a52-be57-4c1aea11fb2a"
+        }
+      }
+    },
+    {
+      "t": 32999,
+      "dir": "s2c",
+      "id": "33:73ff5c07-4ddb-47fa-85db-8f5170016f91",
+      "method": "memory.get",
+      "ok": false,
+      "error": {
+        "code": "UNAVAILABLE",
+        "message": "Knowledge record changed; search again before reading this revision."
+      }
+    },
+    {
+      "t": 33509,
+      "dir": "c2s",
+      "id": "34:f0d18d01-2b54-4ca9-aea1-13fc0ef83dfc",
+      "method": "memory.search",
+      "params": {
+        "version": 2,
+        "query": "orchid",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 33536,
+      "dir": "s2c",
+      "id": "34:f0d18d01-2b54-4ca9-aea1-13fc0ef83dfc",
+      "method": "memory.search",
+      "ok": true,
+      "payload": {
+        "version": 2,
+        "agentId": "main",
+        "providerId": "knowledge",
+        "hitCount": 1,
+        "hits": [
+          {
+            "reference": {
+              "providerId": "knowledge",
+              "id": "ee856dda-303c-49c4-b4ed-fee7dcbc78cd",
+              "revision": "2:71458ae6a4b13a51ffddb27dac12ff256905f53dfd265d227390e6e1b63b2afd@e186fb5f-809f-4a52-be57-4c1aea11fb2a"
+            },
+            "excerpt": "Orchid edit target\nOrigin: not recorded; attribution: not recorded.\nEdited orchid body with a fresh revision for the stale-hit proof.",
+            "score": 1.7994516904933815,
+            "source": "memory"
+          }
+        ],
+        "coverage": "complete",
+        "warning": "Current eligible scoped records only. Ranked search is not exhaustive vault listing."
+      }
+    },
+    {
+      "t": 34143,
+      "dir": "c2s",
+      "id": "35:f162d0d0-a31d-4781-930f-962c281e2aea",
+      "method": "memory.get",
+      "params": {
+        "agentId": "main",
+        "reference": {
+          "providerId": "knowledge",
+          "id": "ee856dda-303c-49c4-b4ed-fee7dcbc78cd",
+          "revision": "2:71458ae6a4b13a51ffddb27dac12ff256905f53dfd265d227390e6e1b63b2afd@e186fb5f-809f-4a52-be57-4c1aea11fb2a"
+        }
+      }
+    },
+    {
+      "t": 34150,
+      "dir": "s2c",
+      "id": "35:f162d0d0-a31d-4781-930f-962c281e2aea",
+      "method": "memory.get",
+      "ok": true,
+      "payload": {
+        "version": 2,
+        "agentId": "main",
+        "providerId": "knowledge",
+        "status": "ok",
+        "reference": {
+          "providerId": "knowledge",
+          "id": "ee856dda-303c-49c4-b4ed-fee7dcbc78cd",
+          "revision": "2:71458ae6a4b13a51ffddb27dac12ff256905f53dfd265d227390e6e1b63b2afd@e186fb5f-809f-4a52-be57-4c1aea11fb2a"
+        },
+        "text": "# Orchid edit target\nOrigin: not recorded; attribution: not recorded.\nEdited orchid body with a fresh revision for the stale-hit proof.",
+        "truncated": false,
+        "from": 1,
+        "lines": 3
+      }
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "pageErrors": [],
+  "finalFrames": [
+    {
+      "t": 8723,
+      "dir": "c2s",
+      "id": "1:1060b434-b803-4107-921a-235602148c6b",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "bootstrapToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 8807,
+      "dir": "s2c",
+      "id": "1:1060b434-b803-4107-921a-235602148c6b",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "bootstrap-token",
+          "role": "operator",
+          "scopes": [
+            "operator.admin",
+            "operator.approvals",
+            "operator.pairing",
+            "operator.questions",
+            "operator.read",
+            "operator.talk.secrets",
+            "operator.write"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": true
+      }
+    },
+    {
+      "t": 8822,
+      "dir": "c2s",
+      "id": "1:fda8460a-fff1-4c5e-a54e-f2d84a633b95",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "deviceToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 8829,
+      "dir": "s2c",
+      "id": "1:fda8460a-fff1-4c5e-a54e-f2d84a633b95",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "device-token",
+          "role": "operator",
+          "scopes": [
+            "operator.admin",
+            "operator.approvals",
+            "operator.pairing",
+            "operator.questions",
+            "operator.read",
+            "operator.talk.secrets",
+            "operator.write"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": false
+      }
+    },
+    {
+      "t": 9838,
+      "dir": "c2s",
+      "id": "30:f158fffe-9875-4b1e-85c8-b51363da3d31",
+      "method": "memory.search",
+      "params": {
+        "query": "orchid",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 9845,
+      "dir": "s2c",
+      "id": "30:f158fffe-9875-4b1e-85c8-b51363da3d31",
+      "method": "memory.search",
+      "ok": false,
+      "error": {
+        "code": "INVALID_REQUEST",
+        "message": "memory plugin \"knowledge\" uses the provider runtime; retry memory.search with version: 2"
+      }
+    },
+    {
+      "t": 9851,
+      "dir": "c2s",
+      "id": "32:37e4c930-ef2f-4df8-92eb-6ee3aef141b8",
+      "method": "memory.search",
+      "params": {
+        "version": 2,
+        "query": "orchid",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 10404,
+      "dir": "s2c",
+      "id": "32:37e4c930-ef2f-4df8-92eb-6ee3aef141b8",
+      "method": "memory.search",
+      "ok": true,
+      "payload": {
+        "version": 2,
+        "agentId": "main",
+        "providerId": "knowledge",
+        "hitCount": 1,
+        "hits": [
+          {
+            "reference": {
+              "providerId": "knowledge",
+              "id": "ee856dda-303c-49c4-b4ed-fee7dcbc78cd",
+              "revision": "1:a90a644fed5cc28eb5128c63bbea5a725ef1825f27388e5976b3cf68d502ba28@e186fb5f-809f-4a52-be57-4c1aea11fb2a"
+            },
+            "excerpt": "Orchid edit target\nOrigin: not recorded; attribution: not recorded.\nOriginal orchid body that will be edited before opening the old hit.",
+            "score": 1.7994516904933815,
+            "source": "memory"
+          }
+        ],
+        "coverage": "complete",
+        "warning": "Current eligible scoped records only. Ranked search is not exhaustive vault listing."
+      }
+    },
+    {
+      "t": 32978,
+      "dir": "c2s",
+      "id": "33:73ff5c07-4ddb-47fa-85db-8f5170016f91",
+      "method": "memory.get",
+      "params": {
+        "agentId": "main",
+        "reference": {
+          "providerId": "knowledge",
+          "id": "ee856dda-303c-49c4-b4ed-fee7dcbc78cd",
+          "revision": "1:a90a644fed5cc28eb5128c63bbea5a725ef1825f27388e5976b3cf68d502ba28@e186fb5f-809f-4a52-be57-4c1aea11fb2a"
+        }
+      }
+    },
+    {
+      "t": 32999,
+      "dir": "s2c",
+      "id": "33:73ff5c07-4ddb-47fa-85db-8f5170016f91",
+      "method": "memory.get",
+      "ok": false,
+      "error": {
+        "code": "UNAVAILABLE",
+        "message": "Knowledge record changed; search again before reading this revision."
+      }
+    },
+    {
+      "t": 33509,
+      "dir": "c2s",
+      "id": "34:f0d18d01-2b54-4ca9-aea1-13fc0ef83dfc",
+      "method": "memory.search",
+      "params": {
+        "version": 2,
+        "query": "orchid",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 33536,
+      "dir": "s2c",
+      "id": "34:f0d18d01-2b54-4ca9-aea1-13fc0ef83dfc",
+      "method": "memory.search",
+      "ok": true,
+      "payload": {
+        "version": 2,
+        "agentId": "main",
+        "providerId": "knowledge",
+        "hitCount": 1,
+        "hits": [
+          {
+            "reference": {
+              "providerId": "knowledge",
+              "id": "ee856dda-303c-49c4-b4ed-fee7dcbc78cd",
+              "revision": "2:71458ae6a4b13a51ffddb27dac12ff256905f53dfd265d227390e6e1b63b2afd@e186fb5f-809f-4a52-be57-4c1aea11fb2a"
+            },
+            "excerpt": "Orchid edit target\nOrigin: not recorded; attribution: not recorded.\nEdited orchid body with a fresh revision for the stale-hit proof.",
+            "score": 1.7994516904933815,
+            "source": "memory"
+          }
+        ],
+        "coverage": "complete",
+        "warning": "Current eligible scoped records only. Ranked search is not exhaustive vault listing."
+      }
+    },
+    {
+      "t": 34143,
+      "dir": "c2s",
+      "id": "35:f162d0d0-a31d-4781-930f-962c281e2aea",
+      "method": "memory.get",
+      "params": {
+        "agentId": "main",
+        "reference": {
+          "providerId": "knowledge",
+          "id": "ee856dda-303c-49c4-b4ed-fee7dcbc78cd",
+          "revision": "2:71458ae6a4b13a51ffddb27dac12ff256905f53dfd265d227390e6e1b63b2afd@e186fb5f-809f-4a52-be57-4c1aea11fb2a"
+        }
+      }
+    },
+    {
+      "t": 34150,
+      "dir": "s2c",
+      "id": "35:f162d0d0-a31d-4781-930f-962c281e2aea",
+      "method": "memory.get",
+      "ok": true,
+      "payload": {
+        "version": 2,
+        "agentId": "main",
+        "providerId": "knowledge",
+        "status": "ok",
+        "reference": {
+          "providerId": "knowledge",
+          "id": "ee856dda-303c-49c4-b4ed-fee7dcbc78cd",
+          "revision": "2:71458ae6a4b13a51ffddb27dac12ff256905f53dfd265d227390e6e1b63b2afd@e186fb5f-809f-4a52-be57-4c1aea11fb2a"
+        },
+        "text": "# Orchid edit target\nOrigin: not recorded; attribution: not recorded.\nEdited orchid body with a fresh revision for the stale-hit proof.",
+        "truncated": false,
+        "from": 1,
+        "lines": 3
+      }
+    }
+  ]
+}
