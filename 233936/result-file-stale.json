@@ -1,0 +1,247 @@
+{
+  "leg": "file-stale",
+  "at": "2026-12-27T09:31:14.764Z",
+  "nonAdmin": true,
+  "steps": {
+    "search": {
+      "text": "Search memoriesSearchMemory index is stale: index FTS tokenizer changed (owner: configuration, code: fts_tokenizer). Search results may be incomplete.Run: openclaw memory status --index --agent main. Rebuilding uses keyword indexing only and does not call an embedding provider.No memories matched “zebraq150”.",
+      "summary": "",
+      "warning": "Memory index is stale: index FTS tokenizer changed (owner: configuration, code: fts_tokenizer). Search results may be incomplete.Run: openclaw memory status --index --agent main. Rebuilding uses keyword indexing only and does not call an embedding provider.",
+      "rows": 0,
+      "nonExpandableRows": 0,
+      "detail": "",
+      "match": null,
+      "alert": "",
+      "loadingShown": false,
+      "missingShown": false,
+      "recoveryActionShown": true,
+      "searchAgainShown": false
+    },
+    "controlProbe": {
+      "id": "proof-probe-v2-search",
+      "ok": false,
+      "error": {
+        "code": "UNAVAILABLE",
+        "message": "On a shared Gateway, reading an agent's private memory requires an administrator."
+      }
+    }
+  },
+  "frames": [
+    {
+      "t": 8711,
+      "dir": "c2s",
+      "id": "1:ee2de053-eea0-4314-a312-ba8edeecbdf4",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "bootstrapToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 8811,
+      "dir": "s2c",
+      "id": "1:ee2de053-eea0-4314-a312-ba8edeecbdf4",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "bootstrap-token",
+          "role": "operator",
+          "scopes": [
+            "operator.read"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": true
+      }
+    },
+    {
+      "t": 8834,
+      "dir": "c2s",
+      "id": "1:f5799f5c-ca9a-4bb0-94a2-845ee752e1ee",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.read"
+        ],
+        "auth": [
+          "deviceToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 8841,
+      "dir": "s2c",
+      "id": "1:f5799f5c-ca9a-4bb0-94a2-845ee752e1ee",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "device-token",
+          "role": "operator",
+          "scopes": [
+            "operator.read"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": false
+      }
+    },
+    {
+      "t": 9786,
+      "dir": "c2s",
+      "id": "21:fbe9c120-a5b6-4595-8a97-3db5e1966e75",
+      "method": "memory.search",
+      "params": {
+        "query": "zebraq150",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 10417,
+      "dir": "s2c",
+      "id": "21:fbe9c120-a5b6-4595-8a97-3db5e1966e75",
+      "method": "memory.search",
+      "ok": true,
+      "payload": {
+        "agentId": "main",
+        "provider": "none",
+        "searchMode": "fts-only",
+        "stale": true,
+        "warning": "Memory index is stale: index FTS tokenizer changed (owner: configuration, code: fts_tokenizer). Search results may be incomplete.",
+        "action": "Run: openclaw memory status --index --agent main. Rebuilding uses keyword indexing only and does not call an embedding provider.",
+        "resultCount": 0,
+        "results": []
+      }
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "pageErrors": [],
+  "finalFrames": [
+    {
+      "t": 8711,
+      "dir": "c2s",
+      "id": "1:ee2de053-eea0-4314-a312-ba8edeecbdf4",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.questions",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "auth": [
+          "bootstrapToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 8811,
+      "dir": "s2c",
+      "id": "1:ee2de053-eea0-4314-a312-ba8edeecbdf4",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "bootstrap-token",
+          "role": "operator",
+          "scopes": [
+            "operator.read"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": true
+      }
+    },
+    {
+      "t": 8834,
+      "dir": "c2s",
+      "id": "1:f5799f5c-ca9a-4bb0-94a2-845ee752e1ee",
+      "method": "connect",
+      "params": {
+        "client": "openclaw-control-ui",
+        "mode": "webchat",
+        "role": "operator",
+        "scopes": [
+          "operator.read"
+        ],
+        "auth": [
+          "deviceToken:<redacted>"
+        ]
+      }
+    },
+    {
+      "t": 8841,
+      "dir": "s2c",
+      "id": "1:f5799f5c-ca9a-4bb0-94a2-845ee752e1ee",
+      "method": "connect",
+      "ok": true,
+      "payload": {
+        "type": "hello-ok",
+        "auth": {
+          "method": "device-token",
+          "role": "operator",
+          "scopes": [
+            "operator.read"
+          ],
+          "deviceToken": "<redacted>"
+        },
+        "advertisesMemorySearch": false
+      }
+    },
+    {
+      "t": 9786,
+      "dir": "c2s",
+      "id": "21:fbe9c120-a5b6-4595-8a97-3db5e1966e75",
+      "method": "memory.search",
+      "params": {
+        "query": "zebraq150",
+        "agentId": "main"
+      }
+    },
+    {
+      "t": 10417,
+      "dir": "s2c",
+      "id": "21:fbe9c120-a5b6-4595-8a97-3db5e1966e75",
+      "method": "memory.search",
+      "ok": true,
+      "payload": {
+        "agentId": "main",
+        "provider": "none",
+        "searchMode": "fts-only",
+        "stale": true,
+        "warning": "Memory index is stale: index FTS tokenizer changed (owner: configuration, code: fts_tokenizer). Search results may be incomplete.",
+        "action": "Run: openclaw memory status --index --agent main. Rebuilding uses keyword indexing only and does not call an embedding provider.",
+        "resultCount": 0,
+        "results": []
+      }
+    }
+  ]
+}
