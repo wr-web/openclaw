@@ -1,0 +1,24 @@
+Windows 11   /   PR #198374   /   eb3e014a6259
+Doctor  |  maybeRepairGatewayServiceConfig  |  incomplete gateway.vbs
+|
+o  Gateway service config -------------------------------------------------+
+|                                                                          |
+|  Effective Scheduled Task service command could not be inspected. The    |
+|  task action was refused: Unrecognized Scheduled Task launcher.          |
+|  Accepted Scheduled Task action shapes: one executable action: a native  |
+|  .exe; Program C:\Windows\System32\cmd.exe with Arguments /d /s /c       |
+|  ""<launcher>.cmd""; wscript.exe with Arguments "<launcher>.vbs".        |
+|                                                                          |
++--------------------------------------------------------------------------+
+
+Task Scheduler  |  registered action
+Program    C:\WINDOWS\System32\cmd.exe
+Arguments  /d /s /c ""<rig>\gateway.cmd""
+
+openclaw gateway status --deep --json  |  service.command (selected fields)
+sourcePath        <rig>\gateway.cmd
+programArguments  C:\Program Files\nodejs\node.exe | C:\Services\Gateway\openclaw.mjs | gateway | --port | 28793
+
+Hidden Startup  |  malformed .vbs  |  production reader
+fallback Effective Scheduled Task service command could not be inspected. The startup entry was refused: Unrecognized VBS Startup launcher. Accepted VBS Startup wrapper: WScript.Quit CreateObject("WScript.Shell").Run("""<launcher>.cmd""", 0, True).
+direct Startup service command could not be inspected. The startup entry was refused: Unrecognized VBS Startup launcher. Accepted VBS Startup wrapper: WScript.Quit CreateObject("WScript.Shell").Run("""<launcher>.cmd""", 0, True).
