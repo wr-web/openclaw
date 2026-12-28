@@ -1,0 +1,183 @@
+{
+  "head": "697f8f0ad32f639942b07ca553f52263931da74d",
+  "viewport": 400,
+  "fixture": "Edge, real Gateway, one WS response changed to last 8 of 64 rows with hasMore=true and no cursor",
+  "phases": [
+    {
+      "count": 8,
+      "first": "Synthetic prompt 1043",
+      "name": "cached",
+      "duplicates": 0,
+      "pagination": {
+        "hasMore": true,
+        "needsBoundary": false,
+        "hasOlderCursor": true,
+        "nextOffset": 8,
+        "totalMessages": 1050
+      },
+      "last": "Synthetic reply 1050"
+    },
+    {
+      "count": 24,
+      "first": "Synthetic prompt 1027",
+      "name": "arrival",
+      "duplicates": 0,
+      "pagination": {
+        "hasMore": true,
+        "needsBoundary": false,
+        "hasOlderCursor": true,
+        "totalMessages": 1050
+      },
+      "last": "Synthetic reply 1050"
+    },
+    {
+      "count": 80,
+      "first": "Synthetic prompt 1091",
+      "name": "backscroll",
+      "duplicates": 0,
+      "pagination": {
+        "hasMore": true,
+        "needsBoundary": false,
+        "hasOlderCursor": true,
+        "nextOffset": 80,
+        "totalMessages": 1170
+      },
+      "last": "Synthetic reply 1170"
+    },
+    {
+      "count": 1080,
+      "first": "Synthetic prompt 91",
+      "name": "older",
+      "duplicates": 0,
+      "pagination": {
+        "hasMore": true,
+        "needsBoundary": false,
+        "hasOlderCursor": true,
+        "totalMessages": 1170
+      },
+      "last": "Synthetic reply 1170"
+    }
+  ],
+  "history": [
+    {
+      "limit": 16,
+      "reset": null,
+      "messages": null,
+      "ms": 19871,
+      "last": null,
+      "anchor": "Synthetic prompt 1043",
+      "direction": "c2s",
+      "first": null
+    },
+    {
+      "limit": null,
+      "reset": null,
+      "messages": 16,
+      "ms": 20263,
+      "last": "Synthetic reply 1042",
+      "anchor": null,
+      "direction": "s2c",
+      "first": "Synthetic prompt 1027"
+    },
+    {
+      "limit": 1000,
+      "reset": null,
+      "messages": null,
+      "ms": 32678,
+      "last": null,
+      "anchor": "Synthetic prompt 1027",
+      "direction": "c2s",
+      "first": null
+    },
+    {
+      "limit": null,
+      "reset": true,
+      "messages": 0,
+      "ms": 32970,
+      "last": null,
+      "anchor": null,
+      "direction": "s2c",
+      "first": null
+    },
+    {
+      "limit": 80,
+      "reset": null,
+      "messages": null,
+      "ms": 32986,
+      "last": null,
+      "anchor": null,
+      "direction": "c2s",
+      "first": null
+    },
+    {
+      "limit": null,
+      "reset": null,
+      "messages": 80,
+      "ms": 33191,
+      "last": "Synthetic reply 1170",
+      "anchor": null,
+      "direction": "s2c",
+      "first": "Synthetic prompt 1091"
+    },
+    {
+      "limit": 64,
+      "reset": null,
+      "messages": null,
+      "ms": 33208,
+      "last": null,
+      "anchor": "Synthetic prompt 1091",
+      "direction": "c2s",
+      "first": null
+    },
+    {
+      "limit": null,
+      "reset": null,
+      "messages": 8,
+      "ms": 33396,
+      "last": "Synthetic reply 1090",
+      "anchor": null,
+      "direction": "s2c",
+      "first": "Synthetic prompt 1083"
+    },
+    {
+      "limit": 1000,
+      "reset": null,
+      "messages": null,
+      "ms": 35297,
+      "last": null,
+      "anchor": "Synthetic prompt 1091",
+      "direction": "c2s",
+      "first": null
+    },
+    {
+      "limit": null,
+      "reset": null,
+      "messages": 1000,
+      "ms": 35641,
+      "last": "Synthetic reply 1090",
+      "anchor": null,
+      "direction": "s2c",
+      "first": "Synthetic prompt 91"
+    },
+    {
+      "limit": 1000,
+      "reset": null,
+      "messages": null,
+      "ms": 35763,
+      "last": null,
+      "anchor": "Synthetic prompt 91",
+      "direction": "c2s",
+      "first": null
+    },
+    {
+      "limit": null,
+      "reset": null,
+      "messages": 90,
+      "ms": 36031,
+      "last": "Synthetic reply 90",
+      "anchor": null,
+      "direction": "s2c",
+      "first": "Synthetic prompt 1"
+    }
+  ]
+}
