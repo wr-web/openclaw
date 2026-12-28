@@ -1,0 +1,1735 @@
+{
+  "head": "db4bc445baf0b11e232049873e38618cefba084c",
+  "browser": "Edge Chromium",
+  "history": [
+    {
+      "scenario": "nativetwo",
+      "width": 400,
+      "assets": [
+        "index-D5EojMKq.js",
+        "chat-history-held-gap-CtPIerm9.js"
+      ],
+      "frames": [
+        {
+          "ms": 11680,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 1,
+          "limit": 8,
+          "selector": "subscription"
+        },
+        {
+          "ms": 12134,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 1,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "initialHistory",
+          "messages": 8,
+          "totalMessages": 1100,
+          "nextOffset": 8,
+          "hasMore": true,
+          "deltaCursor": true,
+          "first": "Native row 1093",
+          "last": "Native row 1100"
+        },
+        {
+          "ms": 20517,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 2,
+          "limit": 80,
+          "selector": "subscription"
+        },
+        {
+          "ms": 20592,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 2,
+          "ok": true,
+          "olderCursor": false,
+          "kind": "reset",
+          "payloadFrom": "initialHistory"
+        },
+        {
+          "ms": 20607,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 3,
+          "limit": null,
+          "selector": "subscription"
+        },
+        {
+          "ms": 20608,
+          "direction": "c2s",
+          "method": "chat.startup",
+          "request": 4,
+          "limit": 80,
+          "selector": "newest"
+        },
+        {
+          "ms": 20663,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 3,
+          "ok": true,
+          "olderCursor": false
+        },
+        {
+          "ms": 20722,
+          "direction": "s2c",
+          "method": "chat.startup",
+          "request": 4,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 80,
+          "totalMessages": 1310,
+          "nextOffset": 80,
+          "hasMore": true,
+          "deltaCursor": true,
+          "first": "Native row 1231",
+          "last": "Native row 1310"
+        },
+        {
+          "ms": 20761,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 5,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 20833,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 5,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 1000,
+          "first": "Native row 231",
+          "last": "Native row 1230"
+        },
+        {
+          "ms": 33320,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 6,
+          "limit": 80,
+          "selector": "subscription"
+        },
+        {
+          "ms": 34301,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 6,
+          "ok": true,
+          "olderCursor": false,
+          "kind": "reset",
+          "payloadFrom": "initialHistory"
+        },
+        {
+          "ms": 34352,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 7,
+          "limit": null,
+          "selector": "subscription"
+        },
+        {
+          "ms": 34367,
+          "direction": "c2s",
+          "method": "chat.startup",
+          "request": 8,
+          "limit": 80,
+          "selector": "newest"
+        },
+        {
+          "ms": 34472,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 7,
+          "ok": true,
+          "olderCursor": false
+        },
+        {
+          "ms": 34523,
+          "direction": "s2c",
+          "method": "chat.startup",
+          "request": 8,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 80,
+          "totalMessages": 1520,
+          "nextOffset": 80,
+          "hasMore": true,
+          "deltaCursor": true,
+          "first": "Native row 1441",
+          "last": "Native row 1520"
+        },
+        {
+          "ms": 34529,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 9,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 34597,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 9,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 1000,
+          "first": "Native row 441",
+          "last": "Native row 1440"
+        },
+        {
+          "ms": 40657,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 10,
+          "limit": 1,
+          "selector": "message anchor"
+        },
+        {
+          "ms": 40728,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 10,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 1,
+          "first": "Native row 1093",
+          "last": "Native row 1093"
+        },
+        {
+          "ms": 40745,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 11,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 40813,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 11,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 1000,
+          "first": "Native row 93",
+          "last": "Native row 1092"
+        },
+        {
+          "ms": 41892,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 12,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 42677,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 12,
+          "ok": true,
+          "olderCursor": false,
+          "payloadFrom": "direct",
+          "messages": 92,
+          "first": "Native row 1",
+          "last": "Native row 92"
+        }
+      ],
+      "snapshots": {
+        "cached": {
+          "count": 8,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 8,
+            "totalMessages": 1100
+          },
+          "deltaCursorPresent": true,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [],
+          "first": 1093,
+          "last": 1100,
+          "contiguous": true
+        },
+        "arrival": {
+          "count": 218,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": true,
+            "hasOlderCursor": false,
+            "nextOffset": 218,
+            "totalMessages": 1310
+          },
+          "deltaCursorPresent": true,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [],
+          "first": 1093,
+          "last": 1310,
+          "contiguous": true
+        },
+        "secondArrival": {
+          "count": 428,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": true,
+            "hasOlderCursor": false,
+            "nextOffset": 428,
+            "totalMessages": 1520
+          },
+          "deltaCursorPresent": true,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [],
+          "first": 1093,
+          "last": 1520,
+          "contiguous": true
+        },
+        "backscroll": {
+          "count": 1428,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1520
+          },
+          "deltaCursorPresent": true,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [
+            0.17381944444444444
+          ],
+          "first": 93,
+          "last": 1520,
+          "contiguous": true
+        }
+      }
+    },
+    {
+      "scenario": "nativetwo",
+      "width": 820,
+      "assets": [
+        "index-D5EojMKq.js",
+        "chat-history-held-gap-CtPIerm9.js"
+      ],
+      "frames": [
+        {
+          "ms": 9977,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 1,
+          "limit": 8,
+          "selector": "subscription"
+        },
+        {
+          "ms": 10071,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 1,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "initialHistory",
+          "messages": 8,
+          "totalMessages": 1940,
+          "nextOffset": 8,
+          "hasMore": true,
+          "deltaCursor": true,
+          "first": "Native row 1933",
+          "last": "Native row 1940"
+        },
+        {
+          "ms": 18670,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 2,
+          "limit": 80,
+          "selector": "subscription"
+        },
+        {
+          "ms": 18754,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 2,
+          "ok": true,
+          "olderCursor": false,
+          "kind": "reset",
+          "payloadFrom": "initialHistory"
+        },
+        {
+          "ms": 18768,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 3,
+          "limit": null,
+          "selector": "subscription"
+        },
+        {
+          "ms": 18769,
+          "direction": "c2s",
+          "method": "chat.startup",
+          "request": 4,
+          "limit": 80,
+          "selector": "newest"
+        },
+        {
+          "ms": 18845,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 3,
+          "ok": true,
+          "olderCursor": false
+        },
+        {
+          "ms": 18912,
+          "direction": "s2c",
+          "method": "chat.startup",
+          "request": 4,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 80,
+          "totalMessages": 2150,
+          "nextOffset": 80,
+          "hasMore": true,
+          "deltaCursor": true,
+          "first": "Native row 2071",
+          "last": "Native row 2150"
+        },
+        {
+          "ms": 18965,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 5,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 19038,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 5,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 1000,
+          "first": "Native row 1071",
+          "last": "Native row 2070"
+        },
+        {
+          "ms": 31155,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 6,
+          "limit": 80,
+          "selector": "subscription"
+        },
+        {
+          "ms": 31439,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 6,
+          "ok": true,
+          "olderCursor": false,
+          "kind": "reset",
+          "payloadFrom": "initialHistory"
+        },
+        {
+          "ms": 31489,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 7,
+          "limit": null,
+          "selector": "subscription"
+        },
+        {
+          "ms": 31495,
+          "direction": "c2s",
+          "method": "chat.startup",
+          "request": 8,
+          "limit": 80,
+          "selector": "newest"
+        },
+        {
+          "ms": 31772,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 7,
+          "ok": true,
+          "olderCursor": false
+        },
+        {
+          "ms": 31775,
+          "direction": "s2c",
+          "method": "chat.startup",
+          "request": 8,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 80,
+          "totalMessages": 2360,
+          "nextOffset": 80,
+          "hasMore": true,
+          "deltaCursor": true,
+          "first": "Native row 2281",
+          "last": "Native row 2360"
+        },
+        {
+          "ms": 31887,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 9,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 31947,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 9,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 1000,
+          "first": "Native row 1281",
+          "last": "Native row 2280"
+        },
+        {
+          "ms": 38713,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 10,
+          "limit": 1,
+          "selector": "message anchor"
+        },
+        {
+          "ms": 38759,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 10,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 1,
+          "first": "Native row 1933",
+          "last": "Native row 1933"
+        },
+        {
+          "ms": 38775,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 11,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 38833,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 11,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 1000,
+          "first": "Native row 933",
+          "last": "Native row 1932"
+        },
+        {
+          "ms": 39643,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 12,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 40321,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 12,
+          "ok": true,
+          "olderCursor": false,
+          "payloadFrom": "direct",
+          "messages": 932,
+          "first": "Native row 1",
+          "last": "Native row 932"
+        }
+      ],
+      "snapshots": {
+        "cached": {
+          "count": 8,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 8,
+            "totalMessages": 1940
+          },
+          "deltaCursorPresent": true,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [
+            0.0006018157181571816
+          ],
+          "first": 1933,
+          "last": 1940,
+          "contiguous": true
+        },
+        "arrival": {
+          "count": 218,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": true,
+            "hasOlderCursor": false,
+            "nextOffset": 218,
+            "totalMessages": 2150
+          },
+          "deltaCursorPresent": true,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [
+            0.0006018157181571816
+          ],
+          "first": 1933,
+          "last": 2150,
+          "contiguous": true
+        },
+        "secondArrival": {
+          "count": 428,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": true,
+            "hasOlderCursor": false,
+            "nextOffset": 428,
+            "totalMessages": 2360
+          },
+          "deltaCursorPresent": true,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [
+            0.0006018157181571816
+          ],
+          "first": 1933,
+          "last": 2360,
+          "contiguous": true
+        },
+        "backscroll": {
+          "count": 1428,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 2360
+          },
+          "deltaCursorPresent": true,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [
+            0.0006018157181571816,
+            0.13413550135501354
+          ],
+          "first": 933,
+          "last": 2360,
+          "contiguous": true
+        }
+      }
+    },
+    {
+      "scenario": "nativetwo",
+      "width": 1280,
+      "assets": [
+        "index-D5EojMKq.js",
+        "chat-history-held-gap-CtPIerm9.js"
+      ],
+      "frames": [
+        {
+          "ms": 9674,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 1,
+          "limit": 8,
+          "selector": "subscription"
+        },
+        {
+          "ms": 9700,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 1,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "initialHistory",
+          "messages": 8,
+          "totalMessages": 1100,
+          "nextOffset": 8,
+          "hasMore": true,
+          "deltaCursor": true,
+          "first": "Native row 1093",
+          "last": "Native row 1100"
+        },
+        {
+          "ms": 17018,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 2,
+          "limit": 80,
+          "selector": "subscription"
+        },
+        {
+          "ms": 17116,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 2,
+          "ok": true,
+          "olderCursor": false,
+          "kind": "reset",
+          "payloadFrom": "initialHistory"
+        },
+        {
+          "ms": 17146,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 3,
+          "limit": null,
+          "selector": "subscription"
+        },
+        {
+          "ms": 17147,
+          "direction": "c2s",
+          "method": "chat.startup",
+          "request": 4,
+          "limit": 80,
+          "selector": "newest"
+        },
+        {
+          "ms": 17251,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 3,
+          "ok": true,
+          "olderCursor": false
+        },
+        {
+          "ms": 17254,
+          "direction": "s2c",
+          "method": "chat.startup",
+          "request": 4,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 80,
+          "totalMessages": 1310,
+          "nextOffset": 80,
+          "hasMore": true,
+          "deltaCursor": true,
+          "first": "Native row 1231",
+          "last": "Native row 1310"
+        },
+        {
+          "ms": 17328,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 5,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 17391,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 5,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 1000,
+          "first": "Native row 231",
+          "last": "Native row 1230"
+        },
+        {
+          "ms": 29266,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 6,
+          "limit": 80,
+          "selector": "subscription"
+        },
+        {
+          "ms": 29607,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 6,
+          "ok": true,
+          "olderCursor": false,
+          "kind": "reset",
+          "payloadFrom": "initialHistory"
+        },
+        {
+          "ms": 29652,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 7,
+          "limit": null,
+          "selector": "subscription"
+        },
+        {
+          "ms": 29657,
+          "direction": "c2s",
+          "method": "chat.startup",
+          "request": 8,
+          "limit": 80,
+          "selector": "newest"
+        },
+        {
+          "ms": 30019,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 7,
+          "ok": true,
+          "olderCursor": false
+        },
+        {
+          "ms": 30107,
+          "direction": "s2c",
+          "method": "chat.startup",
+          "request": 8,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 80,
+          "totalMessages": 1520,
+          "nextOffset": 80,
+          "hasMore": true,
+          "deltaCursor": true,
+          "first": "Native row 1441",
+          "last": "Native row 1520"
+        },
+        {
+          "ms": 30140,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 9,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 30204,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 9,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 1000,
+          "first": "Native row 441",
+          "last": "Native row 1440"
+        },
+        {
+          "ms": 36789,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 10,
+          "limit": 1,
+          "selector": "message anchor"
+        },
+        {
+          "ms": 36842,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 10,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 1,
+          "first": "Native row 1093",
+          "last": "Native row 1093"
+        },
+        {
+          "ms": 36858,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 11,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 36920,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 11,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 1000,
+          "first": "Native row 93",
+          "last": "Native row 1092"
+        },
+        {
+          "ms": 37956,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 12,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 38830,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 12,
+          "ok": true,
+          "olderCursor": false,
+          "payloadFrom": "direct",
+          "messages": 92,
+          "first": "Native row 1",
+          "last": "Native row 92"
+        }
+      ],
+      "snapshots": {
+        "cached": {
+          "count": 8,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 8,
+            "totalMessages": 1100
+          },
+          "deltaCursorPresent": true,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [],
+          "first": 1093,
+          "last": 1100,
+          "contiguous": true
+        },
+        "arrival": {
+          "count": 218,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": true,
+            "hasOlderCursor": false,
+            "nextOffset": 218,
+            "totalMessages": 1310
+          },
+          "deltaCursorPresent": true,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [],
+          "first": 1093,
+          "last": 1310,
+          "contiguous": true
+        },
+        "secondArrival": {
+          "count": 428,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": true,
+            "hasOlderCursor": false,
+            "nextOffset": 428,
+            "totalMessages": 1520
+          },
+          "deltaCursorPresent": true,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [],
+          "first": 1093,
+          "last": 1520,
+          "contiguous": true
+        },
+        "backscroll": {
+          "count": 1428,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1520
+          },
+          "deltaCursorPresent": true,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [
+            0.08995225694444445
+          ],
+          "first": 93,
+          "last": 1520,
+          "contiguous": true
+        }
+      }
+    },
+    {
+      "scenario": "racegrow",
+      "width": 400,
+      "assets": [
+        "index-D5EojMKq.js",
+        "chat-history-held-gap-CtPIerm9.js"
+      ],
+      "frames": [
+        {
+          "ms": 9561,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 1,
+          "limit": 8,
+          "selector": "subscription"
+        },
+        {
+          "ms": 9799,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 1,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "initialHistory",
+          "messages": 8,
+          "totalMessages": 1050,
+          "nextOffset": 8,
+          "hasMore": true,
+          "inFlightRun": false,
+          "active": false
+        },
+        {
+          "ms": 9977,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 2,
+          "limit": 16,
+          "selector": "cursor"
+        },
+        {
+          "ms": 10203,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 2,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 16,
+          "inFlightRun": false,
+          "active": false
+        },
+        {
+          "ms": 10823,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 3,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 11094,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 3,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 1000,
+          "inFlightRun": false,
+          "active": false
+        },
+        {
+          "ms": 11181,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 4,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 11350,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 4,
+          "ok": true,
+          "olderCursor": false,
+          "payloadFrom": "direct",
+          "messages": 26,
+          "inFlightRun": false,
+          "active": false
+        },
+        {
+          "ms": 33958,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 5,
+          "limit": 80,
+          "selector": "subscription"
+        },
+        {
+          "ms": 34551,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 5,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "initialHistory",
+          "messages": 80,
+          "totalMessages": 1171,
+          "nextOffset": 80,
+          "hasMore": true,
+          "inFlightRun": true,
+          "status": "running",
+          "active": true
+        },
+        {
+          "ms": 34560,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 6,
+          "limit": null,
+          "selector": "subscription"
+        },
+        {
+          "ms": 34565,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 6,
+          "ok": true,
+          "olderCursor": false
+        },
+        {
+          "ms": 34572,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 7,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 34795,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 7,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 1000,
+          "inFlightRun": true,
+          "status": "running",
+          "active": true
+        },
+        {
+          "ms": 39608,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 8,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 39760,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 8,
+          "ok": true,
+          "olderCursor": false,
+          "payloadFrom": "direct",
+          "messages": 0,
+          "windowReset": true,
+          "inFlightRun": false,
+          "status": "killed",
+          "active": false
+        },
+        {
+          "ms": 39762,
+          "direction": "c2s",
+          "method": "chat.startup",
+          "request": 9,
+          "limit": 80,
+          "selector": "newest"
+        },
+        {
+          "ms": 39796,
+          "direction": "s2c",
+          "method": "chat.startup",
+          "request": 9,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 80,
+          "totalMessages": 1172,
+          "nextOffset": 80,
+          "hasMore": true,
+          "inFlightRun": false,
+          "status": "killed",
+          "active": false
+        },
+        {
+          "ms": 39800,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 10,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 39872,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 10,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 1000,
+          "inFlightRun": false,
+          "status": "killed",
+          "active": false
+        },
+        {
+          "ms": 39884,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 11,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 39898,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 11,
+          "ok": true,
+          "olderCursor": false,
+          "payloadFrom": "direct",
+          "messages": 92,
+          "inFlightRun": false,
+          "status": "killed",
+          "active": false
+        },
+        {
+          "ms": 45722,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 12,
+          "limit": 80,
+          "selector": "newest"
+        },
+        {
+          "ms": 45780,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 12,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 80,
+          "totalMessages": 1172,
+          "nextOffset": 80,
+          "hasMore": true,
+          "inFlightRun": false,
+          "status": "killed",
+          "active": false
+        },
+        {
+          "ms": 45790,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 13,
+          "limit": 80,
+          "selector": "newest"
+        },
+        {
+          "ms": 45817,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 13,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 80,
+          "totalMessages": 1172,
+          "nextOffset": 80,
+          "hasMore": true,
+          "inFlightRun": false,
+          "status": "killed",
+          "active": false
+        }
+      ],
+      "snapshots": {
+        "cached": {
+          "count": 1050,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": false,
+            "needsBoundary": false,
+            "hasOlderCursor": false,
+            "totalMessages": 1050
+          },
+          "stopVisible": false,
+          "deltaCursorPresent": false,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [
+            0.6048,
+            0.039312
+          ]
+        },
+        "navigation": {
+          "count": 1050,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": false,
+            "needsBoundary": false,
+            "hasOlderCursor": false,
+            "totalMessages": 1050
+          },
+          "stopVisible": false,
+          "deltaCursorPresent": false,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [
+            0.6048,
+            0.039312
+          ]
+        },
+        "pending": {
+          "count": 1050,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": false,
+            "needsBoundary": false,
+            "hasOlderCursor": false,
+            "totalMessages": 1050
+          },
+          "stopVisible": true,
+          "deltaCursorPresent": false,
+          "transcriptLoading": true,
+          "cumulativeLayoutShiftEntries": [
+            0.6048,
+            0.039312
+          ]
+        },
+        "beforeEvents": {
+          "count": 1172,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": false,
+            "needsBoundary": false,
+            "hasOlderCursor": false,
+            "totalMessages": 1172
+          },
+          "stopVisible": false,
+          "deltaCursorPresent": false,
+          "transcriptLoading": false,
+          "bufferedEvents": 29
+        },
+        "arrival": {
+          "count": 1172,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": false,
+            "needsBoundary": false,
+            "hasOlderCursor": false,
+            "totalMessages": 1172
+          },
+          "stopVisible": false,
+          "deltaCursorPresent": false,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [
+            0.6048,
+            0.039312
+          ]
+        },
+        "backscroll": {
+          "count": 1172,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": false,
+            "needsBoundary": false,
+            "hasOlderCursor": false,
+            "totalMessages": 1172
+          },
+          "stopVisible": false,
+          "deltaCursorPresent": false,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [
+            0.6048,
+            0.039312
+          ]
+        }
+      }
+    },
+    {
+      "scenario": "racegrow",
+      "width": 1280,
+      "assets": [
+        "index-D5EojMKq.js",
+        "chat-history-held-gap-CtPIerm9.js"
+      ],
+      "frames": [
+        {
+          "ms": 9198,
+          "direction": "c2s",
+          "method": "sessions.messages.subscribe",
+          "request": 1,
+          "limit": 8,
+          "selector": "subscription"
+        },
+        {
+          "ms": 9416,
+          "direction": "s2c",
+          "method": "sessions.messages.subscribe",
+          "request": 1,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "initialHistory",
+          "messages": 8,
+          "totalMessages": 1050,
+          "nextOffset": 8,
+          "hasMore": true,
+          "inFlightRun": false,
+          "active": false
+        },
+        {
+          "ms": 10676,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 2,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 10910,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 2,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 1000,
+          "inFlightRun": false,
+          "active": false
+        },
+        {
+          "ms": 10999,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 3,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 11166,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 3,
+          "ok": true,
+          "olderCursor": false,
+          "payloadFrom": "direct",
+          "messages": 42,
+          "inFlightRun": false,
+          "active": false
+        },
+        {
+          "ms": 30284,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 4,
+          "limit": 80,
+          "selector": "newest"
+        },
+        {
+          "ms": 30601,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 4,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 80,
+          "totalMessages": 1171,
+          "nextOffset": 80,
+          "hasMore": true,
+          "inFlightRun": true,
+          "status": "running",
+          "active": true
+        },
+        {
+          "ms": 30610,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 5,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 30726,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 5,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 1000,
+          "inFlightRun": true,
+          "status": "running",
+          "active": true
+        },
+        {
+          "ms": 36045,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 6,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 36200,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 6,
+          "ok": true,
+          "olderCursor": false,
+          "payloadFrom": "direct",
+          "messages": 0,
+          "windowReset": true,
+          "inFlightRun": false,
+          "status": "killed",
+          "active": false
+        },
+        {
+          "ms": 36202,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 7,
+          "limit": 80,
+          "selector": "newest"
+        },
+        {
+          "ms": 36233,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 7,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 80,
+          "totalMessages": 1172,
+          "nextOffset": 80,
+          "hasMore": true,
+          "inFlightRun": false,
+          "status": "killed",
+          "active": false
+        },
+        {
+          "ms": 36235,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 8,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 36322,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 8,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 1000,
+          "inFlightRun": false,
+          "status": "killed",
+          "active": false
+        },
+        {
+          "ms": 36337,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 9,
+          "limit": 1000,
+          "selector": "cursor"
+        },
+        {
+          "ms": 36354,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 9,
+          "ok": true,
+          "olderCursor": false,
+          "payloadFrom": "direct",
+          "messages": 92,
+          "inFlightRun": false,
+          "status": "killed",
+          "active": false
+        },
+        {
+          "ms": 42138,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 10,
+          "limit": 80,
+          "selector": "newest"
+        },
+        {
+          "ms": 42319,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 10,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 80,
+          "totalMessages": 1172,
+          "nextOffset": 80,
+          "hasMore": true,
+          "inFlightRun": false,
+          "status": "killed",
+          "active": false
+        },
+        {
+          "ms": 42339,
+          "direction": "c2s",
+          "method": "chat.history",
+          "request": 11,
+          "limit": 80,
+          "selector": "newest"
+        },
+        {
+          "ms": 42375,
+          "direction": "s2c",
+          "method": "chat.history",
+          "request": 11,
+          "ok": true,
+          "olderCursor": true,
+          "payloadFrom": "direct",
+          "messages": 80,
+          "totalMessages": 1172,
+          "nextOffset": 80,
+          "hasMore": true,
+          "inFlightRun": false,
+          "status": "killed",
+          "active": false
+        }
+      ],
+      "snapshots": {
+        "cached": {
+          "count": 1050,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": false,
+            "needsBoundary": false,
+            "hasOlderCursor": false,
+            "totalMessages": 1050
+          },
+          "stopVisible": false,
+          "deltaCursorPresent": false,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [
+            0.00010016682942708333,
+            0.00027108154296875004,
+            0.004686111111111111,
+            0.04801875
+          ]
+        },
+        "navigation": {
+          "count": 1050,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": false,
+            "needsBoundary": false,
+            "hasOlderCursor": false,
+            "totalMessages": 1050
+          },
+          "stopVisible": false,
+          "deltaCursorPresent": false,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [
+            0.00010016682942708333,
+            0.00027108154296875004,
+            0.004686111111111111,
+            0.04801875
+          ]
+        },
+        "pending": {
+          "count": 1051,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": false,
+            "needsBoundary": false,
+            "hasOlderCursor": false,
+            "totalMessages": 1050
+          },
+          "stopVisible": true,
+          "deltaCursorPresent": false,
+          "transcriptLoading": true,
+          "cumulativeLayoutShiftEntries": [
+            0.00010016682942708333,
+            0.00027108154296875004,
+            0.004686111111111111,
+            0.04801875,
+            0.035145833333333334
+          ]
+        },
+        "beforeEvents": {
+          "count": 1172,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": false,
+            "needsBoundary": false,
+            "hasOlderCursor": false,
+            "totalMessages": 1172
+          },
+          "stopVisible": true,
+          "deltaCursorPresent": false,
+          "transcriptLoading": false,
+          "bufferedEvents": 12
+        },
+        "arrival": {
+          "count": 1172,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": false,
+            "needsBoundary": false,
+            "hasOlderCursor": false,
+            "totalMessages": 1172
+          },
+          "stopVisible": false,
+          "deltaCursorPresent": false,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [
+            0.00010016682942708333,
+            0.00027108154296875004,
+            0.004686111111111111,
+            0.04801875,
+            0.035145833333333334
+          ]
+        },
+        "backscroll": {
+          "count": 1172,
+          "duplicates": 0,
+          "pagination": {
+            "hasMore": false,
+            "needsBoundary": false,
+            "hasOlderCursor": false,
+            "totalMessages": 1172
+          },
+          "stopVisible": false,
+          "deltaCursorPresent": false,
+          "transcriptLoading": false,
+          "cumulativeLayoutShiftEntries": [
+            0.00010016682942708333,
+            0.00027108154296875004,
+            0.004686111111111111,
+            0.04801875,
+            0.035145833333333334
+          ]
+        }
+      }
+    }
+  ]
+}
