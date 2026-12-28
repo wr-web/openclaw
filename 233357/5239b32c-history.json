@@ -1,0 +1,2690 @@
+{
+  "browser": "Edge Chromium",
+  "note": "Synthetic rows. Inclusive contiguous ranges. PerformanceObserver entries cumulative, including recent input.",
+  "runs": [
+    {
+      "width": 400,
+      "scenario": "Claude CLI fixture via Usage",
+      "sha256": {
+        "index-CEAxWlom.js": "17ec6532d16eca4d51d5674558c47950a5fc7ca3ffa3c5438a042283b26b76a2",
+        "control-ui-boot-chat-fQkNCEXB.js": "d98cc6c270dca67ef5f02a631d391eb79ab4260898bef2e72b62fa7518c94c5a",
+        "chat-history-held-gap-CqiBERNl.js": "cc10a4d5dbf1b1c3974dc659f6fdd03ab009de51518d4adc06de84d6c6392577"
+      },
+      "phases": {
+        "cached": {
+          "range": [
+            1027,
+            1050
+          ],
+          "rows": 24,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1050
+          },
+          "shifts": [
+            {
+              "ms": 2222,
+              "value": 0.6813333333333333,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 2248,
+              "value": 0.07145719907407408,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 2287,
+              "value": 0.6165238657407407,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 2329,
+              "value": 0.1816888888888889,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 2359,
+              "value": 0.09084444444444445,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            }
+          ]
+        },
+        "awayRoute": {
+          "range": [],
+          "rows": 0,
+          "pagination": null,
+          "shifts": [
+            {
+              "ms": 2222,
+              "value": 0.6813333333333333,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 2248,
+              "value": 0.07145719907407408,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 2287,
+              "value": 0.6165238657407407,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 2329,
+              "value": 0.1816888888888889,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 2359,
+              "value": 0.09084444444444445,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            }
+          ]
+        },
+        "navigation": {
+          "range": [
+            1027,
+            1050
+          ],
+          "rows": 24,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1050
+          },
+          "shifts": [
+            {
+              "ms": 2222,
+              "value": 0.6813333333333333,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 2248,
+              "value": 0.07145719907407408,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 2287,
+              "value": 0.6165238657407407,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 2329,
+              "value": 0.1816888888888889,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 2359,
+              "value": 0.09084444444444445,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            }
+          ]
+        },
+        "arrival": {
+          "range": [
+            1027,
+            1050
+          ],
+          "rows": 24,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1050
+          },
+          "shifts": [
+            {
+              "ms": 2222,
+              "value": 0.6813333333333333,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 2248,
+              "value": 0.07145719907407408,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 2287,
+              "value": 0.6165238657407407,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 2329,
+              "value": 0.1816888888888889,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 2359,
+              "value": 0.09084444444444445,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            }
+          ]
+        },
+        "backscroll": {
+          "range": [
+            1027,
+            1170
+          ],
+          "rows": 144,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 144,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "ms": 2222,
+              "value": 0.6813333333333333,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 2248,
+              "value": 0.07145719907407408,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 2287,
+              "value": 0.6165238657407407,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 2329,
+              "value": 0.1816888888888889,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 2359,
+              "value": 0.09084444444444445,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 14818,
+              "value": 0.30297562037037035,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track",
+                "div.chat-virtual-row",
+                "div.chat-virtual-row"
+              ]
+            },
+            {
+              "ms": 15459,
+              "value": 0.7578666666666667,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            }
+          ]
+        },
+        "older": {
+          "range": [
+            27,
+            1170
+          ],
+          "rows": 1144,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "ms": 2222,
+              "value": 0.6813333333333333,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 2248,
+              "value": 0.07145719907407408,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 2287,
+              "value": 0.6165238657407407,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 2329,
+              "value": 0.1816888888888889,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 2359,
+              "value": 0.09084444444444445,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 14818,
+              "value": 0.30297562037037035,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track",
+                "div.chat-virtual-row",
+                "div.chat-virtual-row"
+              ]
+            },
+            {
+              "ms": 15459,
+              "value": 0.7578666666666667,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 17903,
+              "value": 0.7644,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 17953,
+              "value": 0.71344,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 18000,
+              "value": 0.20384,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 18041,
+              "value": 0.10192,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            }
+          ]
+        }
+      },
+      "frames": [
+        {
+          "ms": 13646,
+          "method": "sessions.messages.subscribe",
+          "direction": "c2s",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 14268,
+          "method": "sessions.messages.subscribe",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 8,
+          "totalMessages": 1050,
+          "nextOffset": 8,
+          "hasMore": true
+        },
+        {
+          "ms": 14534,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 16,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 14874,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 16
+        },
+        {
+          "ms": 27528,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 27784,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 0,
+          "windowReset": true
+        },
+        {
+          "ms": 27796,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 80,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 28003,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 80,
+          "totalMessages": 1170,
+          "nextOffset": 80,
+          "hasMore": true
+        },
+        {
+          "ms": 28014,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 64,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 28168,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 64
+        },
+        {
+          "ms": 30146,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 30509,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 1000
+        },
+        {
+          "ms": 30622,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 30894,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 26
+        }
+      ]
+    },
+    {
+      "width": 820,
+      "scenario": "Claude CLI fixture via Usage",
+      "sha256": {
+        "index-CEAxWlom.js": "17ec6532d16eca4d51d5674558c47950a5fc7ca3ffa3c5438a042283b26b76a2",
+        "control-ui-boot-chat-fQkNCEXB.js": "d98cc6c270dca67ef5f02a631d391eb79ab4260898bef2e72b62fa7518c94c5a",
+        "chat-history-held-gap-CqiBERNl.js": "cc10a4d5dbf1b1c3974dc659f6fdd03ab009de51518d4adc06de84d6c6392577"
+      },
+      "phases": {
+        "cached": {
+          "range": [
+            1043,
+            1050
+          ],
+          "rows": 8,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 8,
+            "totalMessages": 1050
+          },
+          "shifts": [
+            {
+              "ms": 1772,
+              "value": 0.0025562330623306235,
+              "recentInput": false,
+              "nodes": [
+                "div.agent-chat__composer-controls",
+                "span.chat-controls__inline-select-label"
+              ]
+            }
+          ]
+        },
+        "awayRoute": {
+          "range": [],
+          "rows": 0,
+          "pagination": null,
+          "shifts": [
+            {
+              "ms": 1772,
+              "value": 0.0025562330623306235,
+              "recentInput": false,
+              "nodes": [
+                "div.agent-chat__composer-controls",
+                "span.chat-controls__inline-select-label"
+              ]
+            },
+            {
+              "ms": 3065,
+              "value": 0.06444444444444444,
+              "recentInput": false,
+              "nodes": [
+                "main.content.content--settings-page.content--settings-wide"
+              ]
+            }
+          ]
+        },
+        "navigation": {
+          "range": [
+            1043,
+            1050
+          ],
+          "rows": 8,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 8,
+            "totalMessages": 1050
+          },
+          "shifts": [
+            {
+              "ms": 1772,
+              "value": 0.0025562330623306235,
+              "recentInput": false,
+              "nodes": [
+                "div.agent-chat__composer-controls",
+                "span.chat-controls__inline-select-label"
+              ]
+            },
+            {
+              "ms": 3065,
+              "value": 0.06444444444444444,
+              "recentInput": false,
+              "nodes": [
+                "main.content.content--settings-page.content--settings-wide"
+              ]
+            }
+          ]
+        },
+        "arrival": {
+          "range": [
+            1043,
+            1050
+          ],
+          "rows": 8,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 8,
+            "totalMessages": 1050
+          },
+          "shifts": [
+            {
+              "ms": 1772,
+              "value": 0.0025562330623306235,
+              "recentInput": false,
+              "nodes": [
+                "div.agent-chat__composer-controls",
+                "span.chat-controls__inline-select-label"
+              ]
+            },
+            {
+              "ms": 3065,
+              "value": 0.06444444444444444,
+              "recentInput": false,
+              "nodes": [
+                "main.content.content--settings-page.content--settings-wide"
+              ]
+            }
+          ]
+        },
+        "backscroll": {
+          "range": [
+            1043,
+            1170
+          ],
+          "rows": 128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 128,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "ms": 1772,
+              "value": 0.0025562330623306235,
+              "recentInput": false,
+              "nodes": [
+                "div.agent-chat__composer-controls",
+                "span.chat-controls__inline-select-label"
+              ]
+            },
+            {
+              "ms": 3065,
+              "value": 0.06444444444444444,
+              "recentInput": false,
+              "nodes": [
+                "main.content.content--settings-page.content--settings-wide"
+              ]
+            },
+            {
+              "ms": 16337,
+              "value": 0.7696910569105692,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 16387,
+              "value": 0.17759017615176154,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 16410,
+              "value": 0.05919672538392051,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 16436,
+              "value": 0.01848060298102981,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            }
+          ]
+        },
+        "older": {
+          "range": [
+            43,
+            1170
+          ],
+          "rows": 1128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "ms": 1772,
+              "value": 0.0025562330623306235,
+              "recentInput": false,
+              "nodes": [
+                "div.agent-chat__composer-controls",
+                "span.chat-controls__inline-select-label"
+              ]
+            },
+            {
+              "ms": 3065,
+              "value": 0.06444444444444444,
+              "recentInput": false,
+              "nodes": [
+                "main.content.content--settings-page.content--settings-wide"
+              ]
+            },
+            {
+              "ms": 16337,
+              "value": 0.7696910569105692,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 16387,
+              "value": 0.17759017615176154,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 16410,
+              "value": 0.05919672538392051,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 16436,
+              "value": 0.01848060298102981,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 18305,
+              "value": 0.7766341463414634,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 18343,
+              "value": 0.6213073170731708,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 18380,
+              "value": 0.20710243902439024,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 18415,
+              "value": 0.10355121951219512,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            }
+          ]
+        }
+      },
+      "frames": [
+        {
+          "ms": 14076,
+          "method": "sessions.messages.subscribe",
+          "direction": "c2s",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 14653,
+          "method": "sessions.messages.subscribe",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 8,
+          "totalMessages": 1050,
+          "nextOffset": 8,
+          "hasMore": true
+        },
+        {
+          "ms": 27875,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 28973,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 0,
+          "windowReset": true
+        },
+        {
+          "ms": 28997,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 80,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 29214,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 80,
+          "totalMessages": 1170,
+          "nextOffset": 80,
+          "hasMore": true
+        },
+        {
+          "ms": 29225,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 48,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 29386,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 48
+        },
+        {
+          "ms": 30510,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 31281,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 1000
+        },
+        {
+          "ms": 31377,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 31579,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 42
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "scenario": "Claude CLI fixture via Usage",
+      "sha256": {
+        "index-CEAxWlom.js": "17ec6532d16eca4d51d5674558c47950a5fc7ca3ffa3c5438a042283b26b76a2",
+        "control-ui-boot-chat-fQkNCEXB.js": "d98cc6c270dca67ef5f02a631d391eb79ab4260898bef2e72b62fa7518c94c5a",
+        "chat-history-held-gap-CqiBERNl.js": "cc10a4d5dbf1b1c3974dc659f6fdd03ab009de51518d4adc06de84d6c6392577"
+      },
+      "phases": {
+        "cached": {
+          "range": [
+            1043,
+            1050
+          ],
+          "rows": 8,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 8,
+            "totalMessages": 1050
+          },
+          "shifts": [
+            {
+              "ms": 1865,
+              "value": 0.005764017910427517,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-pane__header-trailing",
+                "div.agent-chat__composer-controls",
+                "span.chat-controls__inline-select-label",
+                "div.session-menu.chat-header-session-menu"
+              ]
+            },
+            {
+              "ms": 2172,
+              "value": 0.004686111111111111,
+              "recentInput": false,
+              "nodes": [
+                "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                "span.sidebar-recent-session__name.hover-marquee.hover-marquee--overflowing"
+              ]
+            }
+          ]
+        },
+        "awayRoute": {
+          "range": [],
+          "rows": 0,
+          "pagination": null,
+          "shifts": [
+            {
+              "ms": 1865,
+              "value": 0.005764017910427517,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-pane__header-trailing",
+                "div.agent-chat__composer-controls",
+                "span.chat-controls__inline-select-label",
+                "div.session-menu.chat-header-session-menu"
+              ]
+            },
+            {
+              "ms": 2172,
+              "value": 0.004686111111111111,
+              "recentInput": false,
+              "nodes": [
+                "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                "span.sidebar-recent-session__name.hover-marquee.hover-marquee--overflowing"
+              ]
+            }
+          ]
+        },
+        "navigation": {
+          "range": [
+            1043,
+            1050
+          ],
+          "rows": 8,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 8,
+            "totalMessages": 1050
+          },
+          "shifts": [
+            {
+              "ms": 1865,
+              "value": 0.005764017910427517,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-pane__header-trailing",
+                "div.agent-chat__composer-controls",
+                "span.chat-controls__inline-select-label",
+                "div.session-menu.chat-header-session-menu"
+              ]
+            },
+            {
+              "ms": 2172,
+              "value": 0.004686111111111111,
+              "recentInput": false,
+              "nodes": [
+                "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                "span.sidebar-recent-session__name.hover-marquee.hover-marquee--overflowing"
+              ]
+            }
+          ]
+        },
+        "arrival": {
+          "range": [
+            1043,
+            1050
+          ],
+          "rows": 8,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 8,
+            "totalMessages": 1050
+          },
+          "shifts": [
+            {
+              "ms": 1865,
+              "value": 0.005764017910427517,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-pane__header-trailing",
+                "div.agent-chat__composer-controls",
+                "span.chat-controls__inline-select-label",
+                "div.session-menu.chat-header-session-menu"
+              ]
+            },
+            {
+              "ms": 2172,
+              "value": 0.004686111111111111,
+              "recentInput": false,
+              "nodes": [
+                "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                "span.sidebar-recent-session__name.hover-marquee.hover-marquee--overflowing"
+              ]
+            }
+          ]
+        },
+        "backscroll": {
+          "range": [
+            1043,
+            1170
+          ],
+          "rows": 128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 128,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "ms": 1865,
+              "value": 0.005764017910427517,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-pane__header-trailing",
+                "div.agent-chat__composer-controls",
+                "span.chat-controls__inline-select-label",
+                "div.session-menu.chat-header-session-menu"
+              ]
+            },
+            {
+              "ms": 2172,
+              "value": 0.004686111111111111,
+              "recentInput": false,
+              "nodes": [
+                "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                "span.sidebar-recent-session__name.hover-marquee.hover-marquee--overflowing"
+              ]
+            },
+            {
+              "ms": 15340,
+              "value": 0.5253333333333333,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 15361,
+              "value": 0.019539680989583332,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 15405,
+              "value": 0.49866666666666665,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 15452,
+              "value": 0.028202180989583332,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 15492,
+              "value": 0.30870218098958335,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 15519,
+              "value": 0.04675,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 15553,
+              "value": 0.04675,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            }
+          ]
+        },
+        "older": {
+          "range": [
+            43,
+            1170
+          ],
+          "rows": 1128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "ms": 1865,
+              "value": 0.005764017910427517,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-pane__header-trailing",
+                "div.agent-chat__composer-controls",
+                "span.chat-controls__inline-select-label",
+                "div.session-menu.chat-header-session-menu"
+              ]
+            },
+            {
+              "ms": 2172,
+              "value": 0.004686111111111111,
+              "recentInput": false,
+              "nodes": [
+                "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                "span.sidebar-recent-session__name.hover-marquee.hover-marquee--overflowing"
+              ]
+            },
+            {
+              "ms": 15340,
+              "value": 0.5253333333333333,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 15361,
+              "value": 0.019539680989583332,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 15405,
+              "value": 0.49866666666666665,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 15452,
+              "value": 0.028202180989583332,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 15492,
+              "value": 0.30870218098958335,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 15519,
+              "value": 0.04675,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 15553,
+              "value": 0.04675,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 17310,
+              "value": 0.4786666666666667,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 17348,
+              "value": 0.08457666015625,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 17377,
+              "value": 0.02819222005208333,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 17406,
+              "value": 0.008801318359375001,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 17776,
+              "value": 0.526,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 17823,
+              "value": 0.295875,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 17868,
+              "value": 0.098625,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            },
+            {
+              "ms": 17909,
+              "value": 0.0493125,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-block"
+              ]
+            }
+          ]
+        }
+      },
+      "frames": [
+        {
+          "ms": 14223,
+          "method": "sessions.messages.subscribe",
+          "direction": "c2s",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 14616,
+          "method": "sessions.messages.subscribe",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 8,
+          "totalMessages": 1050,
+          "nextOffset": 8,
+          "hasMore": true
+        },
+        {
+          "ms": 27632,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 27815,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 0,
+          "windowReset": true
+        },
+        {
+          "ms": 27834,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 80,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 28037,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 80,
+          "totalMessages": 1170,
+          "nextOffset": 80,
+          "hasMore": true
+        },
+        {
+          "ms": 28046,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 48,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 28207,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 48
+        },
+        {
+          "ms": 30252,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 30619,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 1000
+        },
+        {
+          "ms": 30728,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 30982,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 42
+        }
+      ]
+    },
+    {
+      "width": 400,
+      "scenario": "native resets",
+      "sha256": {
+        "index-CEAxWlom.js": "17ec6532d16eca4d51d5674558c47950a5fc7ca3ffa3c5438a042283b26b76a2",
+        "control-ui-boot-chat-fQkNCEXB.js": "d98cc6c270dca67ef5f02a631d391eb79ab4260898bef2e72b62fa7518c94c5a",
+        "chat-history-held-gap-CqiBERNl.js": "cc10a4d5dbf1b1c3974dc659f6fdd03ab009de51518d4adc06de84d6c6392577"
+      },
+      "phases": {
+        "cached": {
+          "range": [
+            2353,
+            2360
+          ],
+          "rows": 8,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 8,
+            "totalMessages": 1500
+          },
+          "shifts": []
+        },
+        "arrival": {
+          "range": [
+            2353,
+            2570
+          ],
+          "rows": 218,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": true,
+            "hasOlderCursor": false,
+            "nextOffset": 218,
+            "totalMessages": 1710
+          },
+          "shifts": [
+            {
+              "ms": 17812,
+              "value": 0.6813333333333333,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            }
+          ]
+        },
+        "secondArrival": {
+          "range": [
+            2353,
+            2780
+          ],
+          "rows": 428,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": true,
+            "hasOlderCursor": false,
+            "nextOffset": 428,
+            "totalMessages": 1920
+          },
+          "shifts": [
+            {
+              "ms": 17812,
+              "value": 0.6813333333333333,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 34445,
+              "value": 0.6813333333333333,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            }
+          ]
+        },
+        "backscroll": {
+          "range": [
+            1353,
+            2780
+          ],
+          "rows": 1428,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1920
+          },
+          "shifts": [
+            {
+              "ms": 17812,
+              "value": 0.6813333333333333,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 34445,
+              "value": 0.6813333333333333,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 43645,
+              "value": 0.17943055555555557,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-bubble",
+                "div.chat-bubble",
+                "div.chat-bubble"
+              ]
+            },
+            {
+              "ms": 43662,
+              "value": 0.7644,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            }
+          ]
+        },
+        "older": {
+          "range": [
+            1353,
+            2780
+          ],
+          "rows": 1428,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1920
+          },
+          "shifts": [
+            {
+              "ms": 17812,
+              "value": 0.6813333333333333,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 34445,
+              "value": 0.6813333333333333,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 43645,
+              "value": 0.17943055555555557,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-bubble",
+                "div.chat-bubble",
+                "div.chat-bubble"
+              ]
+            },
+            {
+              "ms": 43662,
+              "value": 0.7644,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            }
+          ]
+        }
+      },
+      "frames": [
+        {
+          "ms": 16128,
+          "method": "sessions.messages.subscribe",
+          "direction": "c2s",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 16772,
+          "method": "sessions.messages.subscribe",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 8,
+          "totalMessages": 1500,
+          "nextOffset": 8,
+          "hasMore": true
+        },
+        {
+          "ms": 31741,
+          "method": "sessions.messages.subscribe",
+          "direction": "c2s",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 31892,
+          "method": "sessions.messages.subscribe",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "kind": "reset"
+        },
+        {
+          "ms": 31904,
+          "method": "sessions.messages.subscribe",
+          "direction": "c2s",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 31989,
+          "method": "sessions.messages.subscribe",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 32186,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 32261,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 1000
+        },
+        {
+          "ms": 47141,
+          "method": "sessions.messages.subscribe",
+          "direction": "c2s",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 47730,
+          "method": "sessions.messages.subscribe",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "kind": "reset"
+        },
+        {
+          "ms": 47806,
+          "method": "sessions.messages.subscribe",
+          "direction": "c2s",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 48357,
+          "method": "sessions.messages.subscribe",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 48556,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 48616,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 1000
+        },
+        {
+          "ms": 54458,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1,
+          "anchor": true,
+          "cursor": false
+        },
+        {
+          "ms": 54728,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 1
+        },
+        {
+          "ms": 54757,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 54840,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 1000
+        },
+        {
+          "ms": 56857,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 58903,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 492
+        }
+      ]
+    },
+    {
+      "width": 820,
+      "scenario": "native resets",
+      "sha256": {
+        "index-CEAxWlom.js": "17ec6532d16eca4d51d5674558c47950a5fc7ca3ffa3c5438a042283b26b76a2",
+        "control-ui-boot-chat-fQkNCEXB.js": "d98cc6c270dca67ef5f02a631d391eb79ab4260898bef2e72b62fa7518c94c5a",
+        "chat-history-held-gap-CqiBERNl.js": "cc10a4d5dbf1b1c3974dc659f6fdd03ab009de51518d4adc06de84d6c6392577"
+      },
+      "phases": {
+        "cached": {
+          "range": [
+            2353,
+            2360
+          ],
+          "rows": 8,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 8,
+            "totalMessages": 1500
+          },
+          "shifts": [
+            {
+              "ms": 1273,
+              "value": 0.0002678048780487805,
+              "recentInput": false,
+              "nodes": [
+                "div.agent-chat__composer-controls",
+                "span.chat-controls__inline-select-chevron"
+              ]
+            },
+            {
+              "ms": 1536,
+              "value": 0.0006018157181571816,
+              "recentInput": false,
+              "nodes": [
+                "div.agent-chat__composer-trail"
+              ]
+            }
+          ]
+        },
+        "arrival": {
+          "range": [
+            2353,
+            2570
+          ],
+          "rows": 218,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": true,
+            "hasOlderCursor": false,
+            "nextOffset": 218,
+            "totalMessages": 1710
+          },
+          "shifts": [
+            {
+              "ms": 1273,
+              "value": 0.0002678048780487805,
+              "recentInput": false,
+              "nodes": [
+                "div.agent-chat__composer-controls",
+                "span.chat-controls__inline-select-chevron"
+              ]
+            },
+            {
+              "ms": 1536,
+              "value": 0.0006018157181571816,
+              "recentInput": false,
+              "nodes": [
+                "div.agent-chat__composer-trail"
+              ]
+            },
+            {
+              "ms": 17527,
+              "value": 0.6883577235772358,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            }
+          ]
+        },
+        "secondArrival": {
+          "range": [
+            2353,
+            2780
+          ],
+          "rows": 428,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": true,
+            "hasOlderCursor": false,
+            "nextOffset": 428,
+            "totalMessages": 1920
+          },
+          "shifts": [
+            {
+              "ms": 1273,
+              "value": 0.0002678048780487805,
+              "recentInput": false,
+              "nodes": [
+                "div.agent-chat__composer-controls",
+                "span.chat-controls__inline-select-chevron"
+              ]
+            },
+            {
+              "ms": 1536,
+              "value": 0.0006018157181571816,
+              "recentInput": false,
+              "nodes": [
+                "div.agent-chat__composer-trail"
+              ]
+            },
+            {
+              "ms": 17527,
+              "value": 0.6883577235772358,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 33834,
+              "value": 0.6883577235772358,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            }
+          ]
+        },
+        "backscroll": {
+          "range": [
+            1353,
+            2780
+          ],
+          "rows": 1428,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1920
+          },
+          "shifts": [
+            {
+              "ms": 1273,
+              "value": 0.0002678048780487805,
+              "recentInput": false,
+              "nodes": [
+                "div.agent-chat__composer-controls",
+                "span.chat-controls__inline-select-chevron"
+              ]
+            },
+            {
+              "ms": 1536,
+              "value": 0.0006018157181571816,
+              "recentInput": false,
+              "nodes": [
+                "div.agent-chat__composer-trail"
+              ]
+            },
+            {
+              "ms": 17527,
+              "value": 0.6883577235772358,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 33834,
+              "value": 0.6883577235772358,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 42846,
+              "value": 0.13288753387533875,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-bubble",
+                "div.chat-bubble",
+                "div.chat-message-actions-row",
+                "div.chat-message-actions-row",
+                "div.chat-bubble"
+              ]
+            },
+            {
+              "ms": 42867,
+              "value": 0.7766341463414634,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            }
+          ]
+        },
+        "older": {
+          "range": [
+            1353,
+            2780
+          ],
+          "rows": 1428,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1920
+          },
+          "shifts": [
+            {
+              "ms": 1273,
+              "value": 0.0002678048780487805,
+              "recentInput": false,
+              "nodes": [
+                "div.agent-chat__composer-controls",
+                "span.chat-controls__inline-select-chevron"
+              ]
+            },
+            {
+              "ms": 1536,
+              "value": 0.0006018157181571816,
+              "recentInput": false,
+              "nodes": [
+                "div.agent-chat__composer-trail"
+              ]
+            },
+            {
+              "ms": 17527,
+              "value": 0.6883577235772358,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 33834,
+              "value": 0.6883577235772358,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 42846,
+              "value": 0.13288753387533875,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-bubble",
+                "div.chat-bubble",
+                "div.chat-message-actions-row",
+                "div.chat-message-actions-row",
+                "div.chat-bubble"
+              ]
+            },
+            {
+              "ms": 42867,
+              "value": 0.7766341463414634,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            }
+          ]
+        }
+      },
+      "frames": [
+        {
+          "ms": 15904,
+          "method": "sessions.messages.subscribe",
+          "direction": "c2s",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 16011,
+          "method": "sessions.messages.subscribe",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 8,
+          "totalMessages": 1500,
+          "nextOffset": 8,
+          "hasMore": true
+        },
+        {
+          "ms": 31429,
+          "method": "sessions.messages.subscribe",
+          "direction": "c2s",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 31507,
+          "method": "sessions.messages.subscribe",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "kind": "reset"
+        },
+        {
+          "ms": 31521,
+          "method": "sessions.messages.subscribe",
+          "direction": "c2s",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 31588,
+          "method": "sessions.messages.subscribe",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 31728,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 31854,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 1000
+        },
+        {
+          "ms": 46694,
+          "method": "sessions.messages.subscribe",
+          "direction": "c2s",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 47107,
+          "method": "sessions.messages.subscribe",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "kind": "reset"
+        },
+        {
+          "ms": 47155,
+          "method": "sessions.messages.subscribe",
+          "direction": "c2s",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 47694,
+          "method": "sessions.messages.subscribe",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 47931,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 47998,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 1000
+        },
+        {
+          "ms": 54241,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1,
+          "anchor": true,
+          "cursor": false
+        },
+        {
+          "ms": 54454,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 1
+        },
+        {
+          "ms": 54472,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 54534,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 1000
+        },
+        {
+          "ms": 56203,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 57999,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 492
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "scenario": "native resets",
+      "sha256": {
+        "index-CEAxWlom.js": "17ec6532d16eca4d51d5674558c47950a5fc7ca3ffa3c5438a042283b26b76a2",
+        "control-ui-boot-chat-fQkNCEXB.js": "d98cc6c270dca67ef5f02a631d391eb79ab4260898bef2e72b62fa7518c94c5a",
+        "chat-history-held-gap-CqiBERNl.js": "cc10a4d5dbf1b1c3974dc659f6fdd03ab009de51518d4adc06de84d6c6392577"
+      },
+      "phases": {
+        "cached": {
+          "range": [
+            2353,
+            2360
+          ],
+          "rows": 8,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 8,
+            "totalMessages": 1500
+          },
+          "shifts": [
+            {
+              "ms": 1651,
+              "value": 0.0028474680582682294,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-pane__header-trailing",
+                "div.agent-chat__composer-trail",
+                "div.session-menu.chat-header-session-menu"
+              ]
+            }
+          ]
+        },
+        "arrival": {
+          "range": [
+            2353,
+            2570
+          ],
+          "rows": 218,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": true,
+            "hasOlderCursor": false,
+            "nextOffset": 218,
+            "totalMessages": 1710
+          },
+          "shifts": [
+            {
+              "ms": 1651,
+              "value": 0.0028474680582682294,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-pane__header-trailing",
+                "div.agent-chat__composer-trail",
+                "div.session-menu.chat-header-session-menu"
+              ]
+            },
+            {
+              "ms": 16858,
+              "value": 0.0010041666666666669,
+              "recentInput": false,
+              "nodes": [
+                "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                "span.sidebar-recent-session__name.hover-marquee.hover-marquee--overflowing",
+                "span.sidebar-recent-session__name.hover-marquee.hover-marquee--overflowing"
+              ]
+            },
+            {
+              "ms": 17767,
+              "value": 0.49866666666666665,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            }
+          ]
+        },
+        "secondArrival": {
+          "range": [
+            2353,
+            2780
+          ],
+          "rows": 428,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": true,
+            "hasOlderCursor": false,
+            "nextOffset": 428,
+            "totalMessages": 1920
+          },
+          "shifts": [
+            {
+              "ms": 1651,
+              "value": 0.0028474680582682294,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-pane__header-trailing",
+                "div.agent-chat__composer-trail",
+                "div.session-menu.chat-header-session-menu"
+              ]
+            },
+            {
+              "ms": 16858,
+              "value": 0.0010041666666666669,
+              "recentInput": false,
+              "nodes": [
+                "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                "span.sidebar-recent-session__name.hover-marquee.hover-marquee--overflowing",
+                "span.sidebar-recent-session__name.hover-marquee.hover-marquee--overflowing"
+              ]
+            },
+            {
+              "ms": 17767,
+              "value": 0.49866666666666665,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 34193,
+              "value": 0.49866666666666665,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            }
+          ]
+        },
+        "backscroll": {
+          "range": [
+            1353,
+            2780
+          ],
+          "rows": 1428,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1920
+          },
+          "shifts": [
+            {
+              "ms": 1651,
+              "value": 0.0028474680582682294,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-pane__header-trailing",
+                "div.agent-chat__composer-trail",
+                "div.session-menu.chat-header-session-menu"
+              ]
+            },
+            {
+              "ms": 16858,
+              "value": 0.0010041666666666669,
+              "recentInput": false,
+              "nodes": [
+                "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                "span.sidebar-recent-session__name.hover-marquee.hover-marquee--overflowing",
+                "span.sidebar-recent-session__name.hover-marquee.hover-marquee--overflowing"
+              ]
+            },
+            {
+              "ms": 17767,
+              "value": 0.49866666666666665,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 34193,
+              "value": 0.49866666666666665,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 43329,
+              "value": 0.0917404513888889,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-bubble",
+                "div.chat-bubble",
+                "div.chat-message-actions-row",
+                "div.chat-message-actions-row",
+                "div.chat-bubble"
+              ]
+            },
+            {
+              "ms": 43357,
+              "value": 0.526,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            }
+          ]
+        },
+        "older": {
+          "range": [
+            1353,
+            2780
+          ],
+          "rows": 1428,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1920
+          },
+          "shifts": [
+            {
+              "ms": 1651,
+              "value": 0.0028474680582682294,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-pane__header-trailing",
+                "div.agent-chat__composer-trail",
+                "div.session-menu.chat-header-session-menu"
+              ]
+            },
+            {
+              "ms": 16858,
+              "value": 0.0010041666666666669,
+              "recentInput": false,
+              "nodes": [
+                "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                "span.sidebar-recent-session__name.hover-marquee.hover-marquee--overflowing",
+                "span.sidebar-recent-session__name.hover-marquee.hover-marquee--overflowing"
+              ]
+            },
+            {
+              "ms": 17767,
+              "value": 0.49866666666666665,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 34193,
+              "value": 0.49866666666666665,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            },
+            {
+              "ms": 43329,
+              "value": 0.0917404513888889,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-bubble",
+                "div.chat-bubble",
+                "div.chat-message-actions-row",
+                "div.chat-message-actions-row",
+                "div.chat-bubble"
+              ]
+            },
+            {
+              "ms": 43357,
+              "value": 0.526,
+              "recentInput": false,
+              "nodes": [
+                "div.chat-virtual-track"
+              ]
+            }
+          ]
+        }
+      },
+      "frames": [
+        {
+          "ms": 16288,
+          "method": "sessions.messages.subscribe",
+          "direction": "c2s",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 16429,
+          "method": "sessions.messages.subscribe",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 8,
+          "totalMessages": 1500,
+          "nextOffset": 8,
+          "hasMore": true
+        },
+        {
+          "ms": 31675,
+          "method": "sessions.messages.subscribe",
+          "direction": "c2s",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 31799,
+          "method": "sessions.messages.subscribe",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "kind": "reset"
+        },
+        {
+          "ms": 31831,
+          "method": "sessions.messages.subscribe",
+          "direction": "c2s",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 32020,
+          "method": "sessions.messages.subscribe",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 32193,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 32291,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 1000
+        },
+        {
+          "ms": 47106,
+          "method": "sessions.messages.subscribe",
+          "direction": "c2s",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 47511,
+          "method": "sessions.messages.subscribe",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "kind": "reset"
+        },
+        {
+          "ms": 47586,
+          "method": "sessions.messages.subscribe",
+          "direction": "c2s",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 48239,
+          "method": "sessions.messages.subscribe",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false
+        },
+        {
+          "ms": 48409,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 48473,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 1000
+        },
+        {
+          "ms": 54702,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1,
+          "anchor": true,
+          "cursor": false
+        },
+        {
+          "ms": 54983,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 1
+        },
+        {
+          "ms": 55034,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 55130,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 1000
+        },
+        {
+          "ms": 56912,
+          "method": "chat.history",
+          "direction": "c2s",
+          "limit": 1000,
+          "anchor": false,
+          "cursor": true
+        },
+        {
+          "ms": 58588,
+          "method": "chat.history",
+          "direction": "s2c",
+          "limit": null,
+          "anchor": false,
+          "cursor": false,
+          "messages": 492
+        }
+      ]
+    }
+  ]
+}
