@@ -1,0 +1,21 @@
+Windows 11   /   PR #198374   /   path validation
+Doctor  |  valid System32 CMD Program, relative working directory
+|
+o  Gateway service config -------------------------------------------------+
+|                                                                          |
+|  Effective Scheduled Task service command could not be inspected. The    |
+|  task action was refused: Scheduled Task working directory is not        |
+|  absolute and literal. Accepted Scheduled Task action shapes: one        |
+|  executable action: a native .exe; Program (paste the absolute path      |
+|  printed by PowerShell: Join-Path $env:SystemRoot System32\cmd.exe)      |
+|  with Arguments /d /s /c ""<launcher>.cmd""; wscript.exe with Arguments  |
+|  "<launcher>.vbs".                                                       |
+|                                                                          |
++--------------------------------------------------------------------------+
+
+PS> Join-Path $env:SystemRoot System32\cmd.exe
+C:\WINDOWS\System32\cmd.exe
+
+Startup VBS   /   valid wrapper, relative target
+fallback Effective Scheduled Task service command could not be inspected. The startup entry was refused: VBS Startup target is not absolute and literal. Accepted VBS Startup wrapper: WScript.Quit CreateObject("WScript.Shell").Run("""<launcher>.cmd""", 0, True).
+direct Startup service command could not be inspected. The startup entry was refused: VBS Startup target is not absolute and literal. Accepted VBS Startup wrapper: WScript.Quit CreateObject("WScript.Shell").Run("""<launcher>.cmd""", 0, True).
