@@ -1,0 +1,24 @@
+Malformed registered VBS / Doctor
+|
+o  Gateway service config -----------------------------------------------+
+|                                                                        |
+|  Effective Scheduled Task service command could not be inspected. The  |
+|  task action was refused: Unrecognized Scheduled Task VBS wrapper.     |
+|  Repair the VBS wrapper to run the intended Gateway .cmd file by its   |
+|  absolute, literal path: WScript.Quit                                  |
+|  CreateObject("WScript.Shell").Run("""<launcher>.cmd""", 0, True).     |
+|                                                                        |
++------------------------------------------------------------------------+
+Relative target / Doctor
+|
+o  Gateway service config -------------------------------------------------+
+|                                                                          |
+|  Effective Scheduled Task service command could not be inspected. The    |
+|  task action was refused: Scheduled Task VBS target is not absolute and  |
+|  literal. Repair the VBS wrapper to run the intended Gateway .cmd file   |
+|  by its absolute, literal path: WScript.Quit                             |
+|  CreateObject("WScript.Shell").Run("""<launcher>.cmd""", 0, True).       |
+|                                                                          |
++--------------------------------------------------------------------------+
+Conflicting Startup wrappers / missing task
+Effective Scheduled Task service command could not be inspected. The startup entry was refused: Startup launchers select different Gateway scripts. Verify the intended Gateway script and point both the CMD and VBS Startup entries to it.
