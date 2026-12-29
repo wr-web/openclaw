@@ -1,0 +1,24 @@
+Malformed registered VBS / Doctor
+|
+o  Gateway service config -------------------------------------------------+
+|                                                                          |
+|  Effective Scheduled Task service command could not be inspected. The    |
+|  task action was refused: Unrecognized Scheduled Task VBS wrapper. Keep  |
+|  the generated VBS setup, including any WScript launcher marker.         |
+|  Restore or fix only the Run call in place using the absolute, literal   |
+|  path to the intended Gateway .cmd file. Wait for the command to finish  |
+|  (0, True).                                                              |
+|                                                                          |
++--------------------------------------------------------------------------+
+Relative target / Doctor
+|
+o  Gateway service config -------------------------------------------------+
+|                                                                          |
+|  Effective Scheduled Task service command could not be inspected. The    |
+|  task action was refused: Scheduled Task VBS target is not absolute and  |
+|  literal. Keep the generated VBS setup, including any WScript launcher   |
+|  marker. Restore or fix only the Run call in place using the absolute,   |
+|  literal path to the intended Gateway .cmd file. Wait for the command    |
+|  to finish (0, True).                                                    |
+|                                                                          |
++--------------------------------------------------------------------------+
