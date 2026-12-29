@@ -1,0 +1,55 @@
+[
+  {
+    "t": 9273,
+    "method": "sessions.messages.subscribe",
+    "payload": {
+      "payloadFrom": "initialHistory",
+      "deltaCursor": true,
+      "messages": 8,
+      "first": "Native row 2353",
+      "last": "Native row 2360",
+      "positioned": 8,
+      "imported": 0,
+      "hasMore": true,
+      "nextOffset": 8,
+      "totalMessages": 210,
+      "olderCursor": {
+        "kind": "history-page",
+        "direction": "older",
+        "anchor": "Native row 2353",
+        "sessionId": "<session-id>"
+      },
+      "sessionId": "<session-id>"
+    }
+  },
+  {
+    "t": 16686,
+    "method": "sessions.messages.subscribe",
+    "payload": {
+      "payloadFrom": "initialHistory",
+      "kind": "reset"
+    }
+  },
+  {
+    "t": 16792,
+    "method": "sessions.messages.subscribe",
+    "payload": {
+      "subscribed": true
+    }
+  },
+  {
+    "t": 28571,
+    "method": "sessions.messages.subscribe",
+    "payload": {
+      "payloadFrom": "initialHistory",
+      "kind": "reset"
+    }
+  },
+  {
+    "t": 29015,
+    "method": "sessions.messages.subscribe",
+    "payload": {
+      "subscribed": true
+    }
+  }
+]
