@@ -1,0 +1,14 @@
+|
+o  Gateway service config -------------------------------------------------+
+|                                                                          |
+|  Effective Scheduled Task service command could not be inspected. The    |
+|  task action was refused: Unrecognized Scheduled Task VBS wrapper. Keep  |
+|  any WScript launcher marker in place. Restore the generated VBS         |
+|  wrapper structure. Remove extra statements and restore any missing      |
+|  shell setup or Run call. Use the absolute, literal path to the          |
+|  intended Gateway .cmd file and wait for it to finish (0, True).         |
+|                                                                          |
++--------------------------------------------------------------------------+
+Direct: Startup service command could not be inspected. The startup entry was refused: VBS Startup target is not absolute and literal. Keep any WScript launcher marker in place. Change only the Run target to the absolute, literal path to the intended Gateway .cmd file.
+Missing task: Effective Scheduled Task service command could not be inspected. The startup entry was refused: VBS Startup target is not absolute and literal. Keep any WScript launcher marker in place. Change only the Run target to the absolute, literal path to the intended Gateway .cmd file.
+Absolute path restored, WScript marker retained: true command read: true
