@@ -1,0 +1,5117 @@
+{
+  "sha256": {
+    "index-BbnZG0lt.js": "540bb09d633702c4f8fb73ef72366c4e25a803eacb091dbbfb33ff76d69ed124",
+    "control-ui-boot-chat-styles-BU8nClwy.js": "c34120058332e86d0bb683df46362e873413833680b4db25f1b9f5519f41e47c",
+    "control-ui-boot-chat-BJhaf3D1.js": "a8fd7e09bd1d99fccb7a750ee59ab17cb653f605edd047ce1c9ea9a61ed4f8e0",
+    "chat-history-tool-reconciliation-BTbRdt3G.js": "5aa55f06086a82ef21421c91c70c33205dcef2254d4d6ee188c19f892e00f4ba",
+    "chat-history-live-stream-CbTEMNxf.js": "e9d878fb3b9afbbf1166ef76e68b66416248db501a480e84c4dbdbf078269873",
+    "chat-history-held-gap-F3xZhX8n.js": "e1eed4e23dc0de67947dc2975400cb49224e88c757fda3737a056781a131a67f"
+  },
+  "runs": [
+    {
+      "width": 400,
+      "fixture": "reused",
+      "phases": {
+        "cached": {
+          "count": 24,
+          "first": "Synthetic prompt 1027",
+          "last": "Synthetic reply 1050",
+          "duplicates": 0,
+          "imported": 24,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1050
+          },
+          "shifts": [
+            {
+              "startTime": 1298,
+              "value": 0.6813333333333333,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 1327,
+              "value": 0.07145719907407408,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 1357,
+              "value": 0.6165238657407407,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 1380,
+              "value": 0.1816888888888889,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 1403,
+              "value": 0.09084444444444445,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "awayRoute": {
+          "count": null,
+          "first": null,
+          "last": null,
+          "duplicates": null,
+          "imported": null,
+          "pagination": null,
+          "shifts": []
+        },
+        "navigation": {
+          "count": 144,
+          "first": "Synthetic prompt 1027",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 144,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 144,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "startTime": 4499,
+              "value": 0.7644,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                },
+                {
+                  "node": null,
+                  "previousRect": [
+                    32,
+                    784,
+                    336,
+                    89
+                  ],
+                  "currentRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4538,
+              "value": 0.6813333333333333,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4588,
+              "value": 0.07145719907407408,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4627,
+              "value": 0.6165238657407407,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4658,
+              "value": 0.1816888888888889,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4694,
+              "value": 0.09084444444444445,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "arrival": {
+          "count": 144,
+          "first": "Synthetic prompt 1027",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 144,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 144,
+            "totalMessages": 1170
+          },
+          "shifts": []
+        },
+        "backscroll": {
+          "count": 1144,
+          "first": "Synthetic prompt 27",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 1144,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "startTime": 13780,
+              "value": 0.7578666666666667,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    32,
+                    61,
+                    336,
+                    812
+                  ],
+                  "currentRect": [
+                    32,
+                    61,
+                    336,
+                    812
+                  ]
+                },
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    32,
+                    125,
+                    336,
+                    748
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 14112,
+              "value": 0.7644,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 14152,
+              "value": 0.71344,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 14188,
+              "value": 0.20384,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 14222,
+              "value": 0.10192,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "older": {
+          "count": 1144,
+          "first": "Synthetic prompt 27",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 1144,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "startTime": 16375,
+              "value": 0.7644,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                },
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 16399,
+              "value": 0.71344,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 16423,
+              "value": 0.2623378333333333,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 16440,
+              "value": 0.10941802083333334,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 16463,
+              "value": 0.10192,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 16488,
+              "value": 0.021750895833333332,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "history": [
+        {
+          "t": 11291,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 16,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1043",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 11497,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 16,
+            "first": "Synthetic prompt 1027",
+            "last": "Synthetic reply 1042",
+            "positioned": 0,
+            "imported": 16,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1027",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 14346,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 80
+          }
+        },
+        {
+          "t": 14514,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 80,
+            "first": "Synthetic prompt 1091",
+            "last": "Synthetic reply 1170",
+            "positioned": 0,
+            "imported": 80,
+            "hasMore": true,
+            "nextOffset": 80,
+            "totalMessages": 1170,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1091",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 14523,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 64,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1091",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 14651,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 64,
+            "first": "Synthetic prompt 1027",
+            "last": "Synthetic reply 1090",
+            "positioned": 0,
+            "imported": 64,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1027",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 24006,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 1000,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1027",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 24253,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 1000,
+            "first": "Synthetic prompt 27",
+            "last": "Synthetic reply 1026",
+            "positioned": 0,
+            "imported": 1000,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 27",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 24356,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 1000,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 27",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 24522,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 26,
+            "first": "Synthetic prompt 1",
+            "last": "Synthetic reply 26",
+            "positioned": 0,
+            "imported": 26,
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        }
+      ],
+      "files": [
+        "index-BbnZG0lt.js",
+        "control-ui-boot-chat-styles-BU8nClwy.js",
+        "control-ui-boot-chat-BJhaf3D1.js",
+        "chat-history-tool-reconciliation-BTbRdt3G.js",
+        "chat-history-live-stream-CbTEMNxf.js",
+        "chat-history-held-gap-F3xZhX8n.js"
+      ]
+    },
+    {
+      "width": 820,
+      "fixture": "reused",
+      "phases": {
+        "cached": {
+          "count": 8,
+          "first": "Synthetic prompt 1043",
+          "last": "Synthetic reply 1050",
+          "duplicates": 0,
+          "imported": 8,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 8,
+            "totalMessages": 1050
+          },
+          "shifts": [
+            {
+              "startTime": 572,
+              "value": 0.000847940379403794,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.agent-chat__composer-controls",
+                  "previousRect": [
+                    603,
+                    851,
+                    114,
+                    32
+                  ],
+                  "currentRect": [
+                    516,
+                    851,
+                    201,
+                    32
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 718,
+              "value": 0.0013159620596205962,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.agent-chat__composer-controls",
+                  "previousRect": [
+                    516,
+                    851,
+                    201,
+                    32
+                  ],
+                  "currentRect": [
+                    423,
+                    851,
+                    294,
+                    32
+                  ]
+                },
+                {
+                  "node": "span.chat-controls__inline-select-label",
+                  "previousRect": [
+                    431,
+                    858,
+                    83,
+                    18
+                  ],
+                  "currentRect": [
+                    450,
+                    858,
+                    172,
+                    18
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "awayRoute": {
+          "count": null,
+          "first": null,
+          "last": null,
+          "duplicates": null,
+          "imported": null,
+          "pagination": null,
+          "shifts": [
+            {
+              "startTime": 1789,
+              "value": 0.06444444444444444,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "main.content.content--settings-page.content--settings-wide",
+                  "previousRect": [
+                    0,
+                    0,
+                    820,
+                    900
+                  ],
+                  "currentRect": [
+                    0,
+                    58,
+                    820,
+                    842
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "navigation": {
+          "count": 128,
+          "first": "Synthetic prompt 1043",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 128,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "startTime": 3777,
+              "value": 0.06444444444444444,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "main.content.content--chat.content--workbench",
+                  "previousRect": [
+                    0,
+                    58,
+                    820,
+                    842
+                  ],
+                  "currentRect": [
+                    0,
+                    0,
+                    820,
+                    900
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4209,
+              "value": 0.7766341463414634,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                },
+                {
+                  "node": null,
+                  "previousRect": [
+                    44,
+                    748,
+                    732,
+                    89
+                  ],
+                  "currentRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4246,
+              "value": 0.6883577235772358,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    694
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4297,
+              "value": 0.05536738425925926,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    694
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    694
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4324,
+              "value": 0.6060535631210479,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    694
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    694
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4346,
+              "value": 0.0917810298102981,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    694
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    694
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4370,
+              "value": 0.0917810298102981,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    694
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    694
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "arrival": {
+          "count": 128,
+          "first": "Synthetic prompt 1043",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 128,
+            "totalMessages": 1170
+          },
+          "shifts": []
+        },
+        "backscroll": {
+          "count": 1128,
+          "first": "Synthetic prompt 43",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 1128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "startTime": 13515,
+              "value": 0.7062113821138212,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    44,
+                    125,
+                    732,
+                    712
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 13541,
+              "value": 0.17759017615176154,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    44,
+                    61,
+                    732,
+                    776
+                  ],
+                  "currentRect": [
+                    44,
+                    61,
+                    732,
+                    776
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 13561,
+              "value": 0.05919672538392051,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    44,
+                    61,
+                    732,
+                    776
+                  ],
+                  "currentRect": [
+                    44,
+                    61,
+                    732,
+                    776
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 13580,
+              "value": 0.01848060298102981,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    44,
+                    61,
+                    732,
+                    776
+                  ],
+                  "currentRect": [
+                    44,
+                    61,
+                    732,
+                    776
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 13834,
+              "value": 0.7766341463414634,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 13874,
+              "value": 0.6213073170731708,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 13902,
+              "value": 0.20710243902439024,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 13929,
+              "value": 0.10355121951219512,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "older": {
+          "count": 1128,
+          "first": "Synthetic prompt 43",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 1128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "startTime": 16120,
+              "value": 0.7766341463414634,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                },
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 16144,
+              "value": 0.7248585365853659,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 16174,
+              "value": 0.23892286585365854,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 16202,
+              "value": 0.10355121951219512,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 16229,
+              "value": 0.04108340701219512,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "history": [
+        {
+          "t": 11106,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 80
+          }
+        },
+        {
+          "t": 11279,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 80,
+            "first": "Synthetic prompt 1091",
+            "last": "Synthetic reply 1170",
+            "positioned": 0,
+            "imported": 80,
+            "hasMore": true,
+            "nextOffset": 80,
+            "totalMessages": 1170,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1091",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 11290,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 48,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1091",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 11435,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 48,
+            "first": "Synthetic prompt 1043",
+            "last": "Synthetic reply 1090",
+            "positioned": 0,
+            "imported": 48,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1043",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 20815,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 1000,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1043",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 21045,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 1000,
+            "first": "Synthetic prompt 43",
+            "last": "Synthetic reply 1042",
+            "positioned": 0,
+            "imported": 1000,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 43",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 21144,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 1000,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 43",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 21306,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 42,
+            "first": "Synthetic prompt 1",
+            "last": "Synthetic reply 42",
+            "positioned": 0,
+            "imported": 42,
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        }
+      ],
+      "files": [
+        "index-BbnZG0lt.js",
+        "control-ui-boot-chat-styles-BU8nClwy.js",
+        "control-ui-boot-chat-BJhaf3D1.js",
+        "chat-history-live-stream-CbTEMNxf.js",
+        "chat-history-tool-reconciliation-BTbRdt3G.js",
+        "chat-history-held-gap-F3xZhX8n.js"
+      ]
+    },
+    {
+      "width": 1280,
+      "fixture": "reused",
+      "phases": {
+        "cached": {
+          "count": 8,
+          "first": "Synthetic prompt 1043",
+          "last": "Synthetic reply 1050",
+          "duplicates": 0,
+          "imported": 8,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 8,
+            "totalMessages": 1050
+          },
+          "shifts": [
+            {
+              "startTime": 699,
+              "value": 0.0023776601155598956,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-pane__header-trailing",
+                  "previousRect": [
+                    494,
+                    0,
+                    747,
+                    44
+                  ],
+                  "currentRect": [
+                    568,
+                    0,
+                    672,
+                    44
+                  ]
+                },
+                {
+                  "node": "div.agent-chat__composer-controls",
+                  "previousRect": [
+                    988,
+                    847,
+                    114,
+                    32
+                  ],
+                  "currentRect": [
+                    901,
+                    847,
+                    201,
+                    32
+                  ]
+                },
+                {
+                  "node": "div.session-menu.chat-header-session-menu",
+                  "previousRect": [
+                    462,
+                    8,
+                    28,
+                    28
+                  ],
+                  "currentRect": [
+                    536,
+                    8,
+                    28,
+                    28
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 830,
+              "value": 0.0007231709798177084,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.agent-chat__composer-controls",
+                  "previousRect": [
+                    901,
+                    847,
+                    201,
+                    32
+                  ],
+                  "currentRect": [
+                    793,
+                    847,
+                    309,
+                    32
+                  ]
+                },
+                {
+                  "node": "span.chat-controls__inline-select-label",
+                  "previousRect": [
+                    801,
+                    854,
+                    83,
+                    18
+                  ],
+                  "currentRect": [
+                    820,
+                    854,
+                    172,
+                    18
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 1146,
+              "value": 0.004686111111111111,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                  "previousRect": [
+                    60,
+                    50,
+                    241,
+                    32
+                  ],
+                  "currentRect": [
+                    60,
+                    498,
+                    241,
+                    32
+                  ]
+                },
+                {
+                  "node": "span.sidebar-recent-session__name.hover-marquee.hover-marquee--overflowing",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    100,
+                    504,
+                    189,
+                    20
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "awayRoute": {
+          "count": null,
+          "first": null,
+          "last": null,
+          "duplicates": null,
+          "imported": null,
+          "pagination": null,
+          "shifts": []
+        },
+        "navigation": {
+          "count": 128,
+          "first": "Synthetic prompt 1043",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 128,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "startTime": 4378,
+              "value": 0.5253333333333333,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    411,
+                    45,
+                    768,
+                    788
+                  ],
+                  "currentRect": [
+                    411,
+                    45,
+                    768,
+                    788
+                  ]
+                },
+                {
+                  "node": null,
+                  "previousRect": [
+                    411,
+                    792,
+                    768,
+                    41
+                  ],
+                  "currentRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4410,
+              "value": 0.49866666666666665,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    748
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4460,
+              "value": 0.028202180989583332,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    748
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    748
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4485,
+              "value": 0.30870218098958335,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    748
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    748
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4503,
+              "value": 0.04675,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    748
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    748
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4527,
+              "value": 0.04675,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    748
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    748
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "arrival": {
+          "count": 128,
+          "first": "Synthetic prompt 1043",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 128,
+            "totalMessages": 1170
+          },
+          "shifts": []
+        },
+        "backscroll": {
+          "count": 1128,
+          "first": "Synthetic prompt 43",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 1128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "startTime": 14426,
+              "value": 0.4786666666666667,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    411,
+                    115,
+                    768,
+                    718
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 14460,
+              "value": 0.08457666015625,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    411,
+                    51,
+                    768,
+                    782
+                  ],
+                  "currentRect": [
+                    411,
+                    51,
+                    768,
+                    782
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 14486,
+              "value": 0.02819222005208333,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    411,
+                    51,
+                    768,
+                    782
+                  ],
+                  "currentRect": [
+                    411,
+                    51,
+                    768,
+                    782
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 14506,
+              "value": 0.008801318359375001,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    411,
+                    51,
+                    768,
+                    782
+                  ],
+                  "currentRect": [
+                    411,
+                    51,
+                    768,
+                    782
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 14761,
+              "value": 0.526,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 14792,
+              "value": 0.295875,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 14827,
+              "value": 0.098625,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 14859,
+              "value": 0.0493125,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "older": {
+          "count": 1128,
+          "first": "Synthetic prompt 43",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 1128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "startTime": 17067,
+              "value": 0.526,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                },
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 17111,
+              "value": 0.34518750000000004,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 17166,
+              "value": 0.1137783203125,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 17211,
+              "value": 0.0493125,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 17256,
+              "value": 0.0195644775390625,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "history": [
+        {
+          "t": 13046,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 80
+          }
+        },
+        {
+          "t": 13237,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 80,
+            "first": "Synthetic prompt 1091",
+            "last": "Synthetic reply 1170",
+            "positioned": 0,
+            "imported": 80,
+            "hasMore": true,
+            "nextOffset": 80,
+            "totalMessages": 1170,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1091",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 13247,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 48,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1091",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 13387,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 48,
+            "first": "Synthetic prompt 1043",
+            "last": "Synthetic reply 1090",
+            "positioned": 0,
+            "imported": 48,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1043",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 23495,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 1000,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1043",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 23771,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 1000,
+            "first": "Synthetic prompt 43",
+            "last": "Synthetic reply 1042",
+            "positioned": 0,
+            "imported": 1000,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 43",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 23854,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 1000,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 43",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 24020,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 42,
+            "first": "Synthetic prompt 1",
+            "last": "Synthetic reply 42",
+            "positioned": 0,
+            "imported": 42,
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        }
+      ],
+      "files": [
+        "index-BbnZG0lt.js",
+        "control-ui-boot-chat-styles-BU8nClwy.js",
+        "control-ui-boot-chat-BJhaf3D1.js",
+        "chat-history-live-stream-CbTEMNxf.js",
+        "chat-history-tool-reconciliation-BTbRdt3G.js",
+        "chat-history-held-gap-F3xZhX8n.js"
+      ]
+    },
+    {
+      "width": 820,
+      "fixture": "fresh",
+      "phases": {
+        "cached": {
+          "count": 8,
+          "first": "Synthetic prompt 1043",
+          "last": "Synthetic reply 1050",
+          "duplicates": 0,
+          "imported": 8,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 8,
+            "totalMessages": 1050
+          },
+          "shifts": [
+            {
+              "startTime": 955,
+              "value": 0.0025562330623306235,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.agent-chat__composer-controls",
+                  "previousRect": [
+                    603,
+                    851,
+                    114,
+                    32
+                  ],
+                  "currentRect": [
+                    423,
+                    851,
+                    294,
+                    32
+                  ]
+                },
+                {
+                  "node": "span.chat-controls__inline-select-label",
+                  "previousRect": [
+                    431,
+                    858,
+                    83,
+                    18
+                  ],
+                  "currentRect": [
+                    450,
+                    858,
+                    172,
+                    18
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 1208,
+              "value": 0.0006018157181571816,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.agent-chat__composer-trail",
+                  "previousRect": [
+                    151,
+                    851,
+                    636,
+                    32
+                  ],
+                  "currentRect": [
+                    171,
+                    851,
+                    616,
+                    32
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "awayRoute": {
+          "count": null,
+          "first": null,
+          "last": null,
+          "duplicates": null,
+          "imported": null,
+          "pagination": null,
+          "shifts": [
+            {
+              "startTime": 2241,
+              "value": 0.06444444444444444,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "main.content.content--settings-page.content--settings-wide",
+                  "previousRect": [
+                    0,
+                    0,
+                    820,
+                    900
+                  ],
+                  "currentRect": [
+                    0,
+                    58,
+                    820,
+                    842
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "navigation": {
+          "count": 128,
+          "first": "Synthetic prompt 1043",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 128,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "startTime": 4257,
+              "value": 0.06444444444444444,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "main.content.content--chat.content--workbench",
+                  "previousRect": [
+                    0,
+                    58,
+                    820,
+                    842
+                  ],
+                  "currentRect": [
+                    0,
+                    0,
+                    820,
+                    900
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 5030,
+              "value": 0.7766341463414634,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                },
+                {
+                  "node": null,
+                  "previousRect": [
+                    44,
+                    748,
+                    732,
+                    89
+                  ],
+                  "currentRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 5083,
+              "value": 0.6883577235772358,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    694
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 5130,
+              "value": 0.05536738425925926,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    694
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    694
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 5171,
+              "value": 0.6060535631210479,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    694
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    694
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 5198,
+              "value": 0.0917810298102981,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    694
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    694
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 5230,
+              "value": 0.0917810298102981,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    694
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    694
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "arrival": {
+          "count": 128,
+          "first": "Synthetic prompt 1043",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 128,
+            "totalMessages": 1170
+          },
+          "shifts": []
+        },
+        "backscroll": {
+          "count": 1128,
+          "first": "Synthetic prompt 43",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 1128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "startTime": 13997,
+              "value": 0.7062113821138212,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    44,
+                    125,
+                    732,
+                    712
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 14024,
+              "value": 0.17759017615176154,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    44,
+                    61,
+                    732,
+                    776
+                  ],
+                  "currentRect": [
+                    44,
+                    61,
+                    732,
+                    776
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 14044,
+              "value": 0.05919672538392051,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    44,
+                    61,
+                    732,
+                    776
+                  ],
+                  "currentRect": [
+                    44,
+                    61,
+                    732,
+                    776
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 14061,
+              "value": 0.01848060298102981,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    44,
+                    61,
+                    732,
+                    776
+                  ],
+                  "currentRect": [
+                    44,
+                    61,
+                    732,
+                    776
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 14332,
+              "value": 0.7766341463414634,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 14362,
+              "value": 0.6213073170731708,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 14394,
+              "value": 0.20710243902439024,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 14426,
+              "value": 0.10355121951219512,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "older": {
+          "count": 1128,
+          "first": "Synthetic prompt 43",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 1128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "startTime": 16601,
+              "value": 0.7766341463414634,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                },
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 16626,
+              "value": 0.7248585365853659,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 16653,
+              "value": 0.23892286585365854,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 16672,
+              "value": 0.10355121951219512,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 16694,
+              "value": 0.04108340701219512,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ],
+                  "currentRect": [
+                    44,
+                    54,
+                    732,
+                    783
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "history": [
+        {
+          "t": 16686,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 80
+          }
+        },
+        {
+          "t": 17074,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 80,
+            "first": "Synthetic prompt 1091",
+            "last": "Synthetic reply 1170",
+            "positioned": 0,
+            "imported": 80,
+            "hasMore": true,
+            "nextOffset": 80,
+            "totalMessages": 1170,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1091",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 17092,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 48,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1091",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 17326,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 48,
+            "first": "Synthetic prompt 1043",
+            "last": "Synthetic reply 1090",
+            "positioned": 0,
+            "imported": 48,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1043",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 26401,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 1000,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1043",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 26650,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 1000,
+            "first": "Synthetic prompt 43",
+            "last": "Synthetic reply 1042",
+            "positioned": 0,
+            "imported": 1000,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 43",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 26748,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 1000,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 43",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 26906,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 42,
+            "first": "Synthetic prompt 1",
+            "last": "Synthetic reply 42",
+            "positioned": 0,
+            "imported": 42,
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        }
+      ],
+      "files": [
+        "index-BbnZG0lt.js",
+        "control-ui-boot-chat-styles-BU8nClwy.js",
+        "control-ui-boot-chat-BJhaf3D1.js",
+        "chat-history-live-stream-CbTEMNxf.js",
+        "chat-history-tool-reconciliation-BTbRdt3G.js",
+        "chat-history-held-gap-F3xZhX8n.js"
+      ]
+    },
+    {
+      "width": 1280,
+      "fixture": "fresh",
+      "phases": {
+        "cached": {
+          "count": 8,
+          "first": "Synthetic prompt 1043",
+          "last": "Synthetic reply 1050",
+          "duplicates": 0,
+          "imported": 8,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 8,
+            "totalMessages": 1050
+          },
+          "shifts": [
+            {
+              "startTime": 607,
+              "value": 0.0023776601155598956,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-pane__header-trailing",
+                  "previousRect": [
+                    494,
+                    0,
+                    747,
+                    44
+                  ],
+                  "currentRect": [
+                    568,
+                    0,
+                    672,
+                    44
+                  ]
+                },
+                {
+                  "node": "div.agent-chat__composer-controls",
+                  "previousRect": [
+                    988,
+                    847,
+                    114,
+                    32
+                  ],
+                  "currentRect": [
+                    901,
+                    847,
+                    201,
+                    32
+                  ]
+                },
+                {
+                  "node": "div.session-menu.chat-header-session-menu",
+                  "previousRect": [
+                    462,
+                    8,
+                    28,
+                    28
+                  ],
+                  "currentRect": [
+                    536,
+                    8,
+                    28,
+                    28
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 729,
+              "value": 0.0007231709798177084,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.agent-chat__composer-controls",
+                  "previousRect": [
+                    901,
+                    847,
+                    201,
+                    32
+                  ],
+                  "currentRect": [
+                    793,
+                    847,
+                    309,
+                    32
+                  ]
+                },
+                {
+                  "node": "span.chat-controls__inline-select-label",
+                  "previousRect": [
+                    801,
+                    854,
+                    83,
+                    18
+                  ],
+                  "currentRect": [
+                    820,
+                    854,
+                    172,
+                    18
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 958,
+              "value": 0.004686111111111111,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.sidebar-recent-session.session-row-host.sidebar-recent-session--single-line",
+                  "previousRect": [
+                    60,
+                    50,
+                    241,
+                    32
+                  ],
+                  "currentRect": [
+                    60,
+                    498,
+                    241,
+                    32
+                  ]
+                },
+                {
+                  "node": "span.sidebar-recent-session__name.hover-marquee.hover-marquee--overflowing",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    100,
+                    504,
+                    189,
+                    20
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "awayRoute": {
+          "count": null,
+          "first": null,
+          "last": null,
+          "duplicates": null,
+          "imported": null,
+          "pagination": null,
+          "shifts": []
+        },
+        "navigation": {
+          "count": 128,
+          "first": "Synthetic prompt 1043",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 128,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "startTime": 4173,
+              "value": 0.5253333333333333,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    411,
+                    45,
+                    768,
+                    788
+                  ],
+                  "currentRect": [
+                    411,
+                    45,
+                    768,
+                    788
+                  ]
+                },
+                {
+                  "node": null,
+                  "previousRect": [
+                    411,
+                    792,
+                    768,
+                    41
+                  ],
+                  "currentRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4211,
+              "value": 0.49866666666666665,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    748
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4261,
+              "value": 0.028202180989583332,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    748
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    748
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4286,
+              "value": 0.30870218098958335,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    748
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    748
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4306,
+              "value": 0.04675,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    748
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    748
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 4327,
+              "value": 0.04675,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    748
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    748
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "arrival": {
+          "count": 128,
+          "first": "Synthetic prompt 1043",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 128,
+            "totalMessages": 1170
+          },
+          "shifts": []
+        },
+        "backscroll": {
+          "count": 1128,
+          "first": "Synthetic prompt 43",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 1128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "startTime": 13514,
+              "value": 0.4786666666666667,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    411,
+                    115,
+                    768,
+                    718
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 13546,
+              "value": 0.08457666015625,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    411,
+                    51,
+                    768,
+                    782
+                  ],
+                  "currentRect": [
+                    411,
+                    51,
+                    768,
+                    782
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 13567,
+              "value": 0.02819222005208333,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    411,
+                    51,
+                    768,
+                    782
+                  ],
+                  "currentRect": [
+                    411,
+                    51,
+                    768,
+                    782
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 13584,
+              "value": 0.008801318359375001,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    411,
+                    51,
+                    768,
+                    782
+                  ],
+                  "currentRect": [
+                    411,
+                    51,
+                    768,
+                    782
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 13828,
+              "value": 0.526,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 13885,
+              "value": 0.295875,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 13920,
+              "value": 0.098625,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 13950,
+              "value": 0.0493125,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "older": {
+          "count": 1128,
+          "first": "Synthetic prompt 43",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 1128,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "startTime": 16131,
+              "value": 0.526,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                },
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 16166,
+              "value": 0.34518750000000004,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 16204,
+              "value": 0.1137783203125,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 16235,
+              "value": 0.0493125,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 16268,
+              "value": 0.0195644775390625,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ],
+                  "currentRect": [
+                    411,
+                    44,
+                    768,
+                    789
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "history": [
+        {
+          "t": 13158,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 80
+          }
+        },
+        {
+          "t": 13335,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 80,
+            "first": "Synthetic prompt 1091",
+            "last": "Synthetic reply 1170",
+            "positioned": 0,
+            "imported": 80,
+            "hasMore": true,
+            "nextOffset": 80,
+            "totalMessages": 1170,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1091",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 13343,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 48,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1091",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 13471,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 48,
+            "first": "Synthetic prompt 1043",
+            "last": "Synthetic reply 1090",
+            "positioned": 0,
+            "imported": 48,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1043",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 22863,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 1000,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1043",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 23104,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 1000,
+            "first": "Synthetic prompt 43",
+            "last": "Synthetic reply 1042",
+            "positioned": 0,
+            "imported": 1000,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 43",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 23188,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 1000,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 43",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 23356,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 42,
+            "first": "Synthetic prompt 1",
+            "last": "Synthetic reply 42",
+            "positioned": 0,
+            "imported": 42,
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        }
+      ],
+      "files": [
+        "index-BbnZG0lt.js",
+        "control-ui-boot-chat-styles-BU8nClwy.js",
+        "control-ui-boot-chat-BJhaf3D1.js",
+        "chat-history-live-stream-CbTEMNxf.js",
+        "chat-history-tool-reconciliation-BTbRdt3G.js",
+        "chat-history-held-gap-F3xZhX8n.js"
+      ]
+    },
+    {
+      "width": 400,
+      "fixture": "fresh",
+      "phases": {
+        "cached": {
+          "count": 8,
+          "first": "Synthetic prompt 1043",
+          "last": "Synthetic reply 1050",
+          "duplicates": 0,
+          "imported": 8,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 8,
+            "totalMessages": 1050
+          },
+          "shifts": []
+        },
+        "awayRoute": {
+          "count": null,
+          "first": null,
+          "last": null,
+          "duplicates": null,
+          "imported": null,
+          "pagination": null,
+          "shifts": [
+            {
+              "startTime": 10912,
+              "value": 0.6813333333333333,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "navigation": {
+          "count": 144,
+          "first": "Synthetic prompt 1027",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 144,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 144,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "startTime": 11570,
+              "value": 0.07145719907407408,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 11679,
+              "value": 0.6165238657407407,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 11725,
+              "value": 0.1816888888888889,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 11787,
+              "value": 0.09084444444444445,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 12216,
+              "value": 0.7644,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                },
+                {
+                  "node": null,
+                  "previousRect": [
+                    32,
+                    784,
+                    336,
+                    89
+                  ],
+                  "currentRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 12279,
+              "value": 0.6813333333333333,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 12340,
+              "value": 0.07145719907407408,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 12409,
+              "value": 0.6165238657407407,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 12447,
+              "value": 0.1816888888888889,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 12482,
+              "value": 0.09084444444444445,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "arrival": {
+          "count": 144,
+          "first": "Synthetic prompt 1027",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 144,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 144,
+            "totalMessages": 1170
+          },
+          "shifts": []
+        },
+        "backscroll": {
+          "count": 1144,
+          "first": "Synthetic prompt 27",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 1144,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "startTime": 21326,
+              "value": 0.7578666666666667,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    32,
+                    61,
+                    336,
+                    812
+                  ],
+                  "currentRect": [
+                    32,
+                    61,
+                    336,
+                    812
+                  ]
+                },
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    32,
+                    125,
+                    336,
+                    748
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 22021,
+              "value": 0.7644,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 22069,
+              "value": 0.71344,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 22169,
+              "value": 0.20384,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 22213,
+              "value": 0.10192,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "older": {
+          "count": 1144,
+          "first": "Synthetic prompt 27",
+          "last": "Synthetic reply 1170",
+          "duplicates": 0,
+          "imported": 1144,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "totalMessages": 1170
+          },
+          "shifts": [
+            {
+              "startTime": 23958,
+              "value": 0.7644,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                },
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 24005,
+              "value": 0.71344,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 24073,
+              "value": 0.2623378333333333,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 24121,
+              "value": 0.10941802083333334,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 24174,
+              "value": 0.10192,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-block",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 24215,
+              "value": 0.021750895833333332,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "history": [
+        {
+          "t": 24053,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 16,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1043",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 25751,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 16,
+            "first": "Synthetic prompt 1027",
+            "last": "Synthetic reply 1042",
+            "positioned": 0,
+            "imported": 16,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1027",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 27106,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 80
+          }
+        },
+        {
+          "t": 27384,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 80,
+            "first": "Synthetic prompt 1091",
+            "last": "Synthetic reply 1170",
+            "positioned": 0,
+            "imported": 80,
+            "hasMore": true,
+            "nextOffset": 80,
+            "totalMessages": 1170,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1091",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 27429,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 64,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1091",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 27619,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 64,
+            "first": "Synthetic prompt 1027",
+            "last": "Synthetic reply 1090",
+            "positioned": 0,
+            "imported": 64,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1027",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 36876,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 1000,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 1027",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 37460,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 1000,
+            "first": "Synthetic prompt 27",
+            "last": "Synthetic reply 1026",
+            "positioned": 0,
+            "imported": 1000,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 27",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 37589,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 1000,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Synthetic prompt 27",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 38033,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 26,
+            "first": "Synthetic prompt 1",
+            "last": "Synthetic reply 26",
+            "positioned": 0,
+            "imported": 26,
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        }
+      ],
+      "files": [
+        "index-BbnZG0lt.js",
+        "control-ui-boot-chat-styles-BU8nClwy.js",
+        "control-ui-boot-chat-BJhaf3D1.js",
+        "chat-history-tool-reconciliation-BTbRdt3G.js",
+        "chat-history-live-stream-CbTEMNxf.js",
+        "chat-history-held-gap-F3xZhX8n.js"
+      ]
+    },
+    {
+      "width": 400,
+      "fixture": "native",
+      "phases": {
+        "cached": {
+          "count": 8,
+          "first": "Native row 2353",
+          "last": "Native row 2360",
+          "duplicates": 0,
+          "imported": 0,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": false,
+            "hasOlderCursor": true,
+            "nextOffset": 8,
+            "totalMessages": 210
+          },
+          "shifts": []
+        },
+        "arrival": {
+          "count": 218,
+          "first": "Native row 2353",
+          "last": "Native row 2570",
+          "duplicates": 0,
+          "imported": 0,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": true,
+            "hasOlderCursor": false,
+            "nextOffset": 218,
+            "totalMessages": 420
+          },
+          "shifts": [
+            {
+              "startTime": 8621,
+              "value": 0.6813333333333333,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "secondArrival": {
+          "count": 428,
+          "first": "Native row 2353",
+          "last": "Native row 2780",
+          "duplicates": 0,
+          "imported": 0,
+          "pagination": {
+            "hasMore": true,
+            "needsBoundary": true,
+            "hasOlderCursor": false,
+            "nextOffset": 428,
+            "totalMessages": 630
+          },
+          "shifts": [
+            {
+              "startTime": 20766,
+              "value": 0.6813333333333333,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    730
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "backscroll": {
+          "count": 630,
+          "first": "Native row 2151",
+          "last": "Native row 2780",
+          "duplicates": 0,
+          "imported": 0,
+          "pagination": {
+            "hasMore": false,
+            "needsBoundary": false,
+            "hasOlderCursor": false,
+            "totalMessages": 630
+          },
+          "shifts": [
+            {
+              "startTime": 27840,
+              "value": 0.7644,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-row.chat-virtual-row--first",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                },
+                {
+                  "node": "div.chat-bubble",
+                  "previousRect": [
+                    32,
+                    518,
+                    104,
+                    254
+                  ],
+                  "currentRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "node": "div.chat-bubble",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    32,
+                    234,
+                    103,
+                    254
+                  ]
+                },
+                {
+                  "node": "div.chat-bubble",
+                  "previousRect": [
+                    32,
+                    234,
+                    103,
+                    254
+                  ],
+                  "currentRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "node": "div.chat-bubble",
+                  "previousRect": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "currentRect": [
+                    32,
+                    518,
+                    103,
+                    254
+                  ]
+                }
+              ]
+            },
+            {
+              "startTime": 27875,
+              "value": 0.7644,
+              "hadRecentInput": false,
+              "sources": [
+                {
+                  "node": "div.chat-virtual-track",
+                  "previousRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ],
+                  "currentRect": [
+                    32,
+                    54,
+                    336,
+                    819
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "older": {
+          "count": 630,
+          "first": "Native row 2151",
+          "last": "Native row 2780",
+          "duplicates": 0,
+          "imported": 0,
+          "pagination": {
+            "hasMore": false,
+            "needsBoundary": false,
+            "hasOlderCursor": false,
+            "totalMessages": 630
+          },
+          "shifts": []
+        }
+      },
+      "history": [
+        {
+          "t": 17147,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 1000,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Native row 2491",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 17178,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 340,
+            "first": "Native row 2151",
+            "last": "Native row 2490",
+            "positioned": 340,
+            "imported": 0,
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 29150,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 1000,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Native row 2701",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 29189,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 550,
+            "first": "Native row 2151",
+            "last": "Native row 2700",
+            "positioned": 550,
+            "imported": 0,
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 35584,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 1,
+            "messageId": "Native row 2353",
+            "sessionId": "<redacted>"
+          }
+        },
+        {
+          "t": 35820,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 1,
+            "first": "Native row 2353",
+            "last": "Native row 2353",
+            "positioned": 1,
+            "imported": 0,
+            "olderCursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Native row 2353",
+              "sessionId": "<session-id>"
+            },
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        },
+        {
+          "t": 35835,
+          "dir": "c2s",
+          "params": {
+            "sessionKey": "<redacted>",
+            "limit": 1000,
+            "cursor": {
+              "kind": "history-page",
+              "direction": "older",
+              "anchor": "Native row 2353",
+              "sessionId": "<session-id>"
+            }
+          }
+        },
+        {
+          "t": 35860,
+          "dir": "s2c",
+          "payload": {
+            "payloadFrom": "direct",
+            "messages": 202,
+            "first": "Native row 2151",
+            "last": "Native row 2352",
+            "positioned": 202,
+            "imported": 0,
+            "sessionId": "<session-id>"
+          },
+          "ok": true
+        }
+      ],
+      "files": [
+        "index-BbnZG0lt.js",
+        "control-ui-boot-chat-styles-BU8nClwy.js",
+        "control-ui-boot-chat-BJhaf3D1.js",
+        "chat-history-live-stream-CbTEMNxf.js",
+        "chat-history-tool-reconciliation-BTbRdt3G.js",
+        "chat-history-held-gap-F3xZhX8n.js"
+      ]
+    }
+  ]
+}
